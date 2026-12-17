@@ -236,8 +236,13 @@ function drawBoard() {
       groups.get(k).push(x);
     });
     const order = [...groups.entries()].sort((a, b) => b[1].length - a[1].length || b[1][0].score - a[1][0].score);
-    h += `<div class="fsecsum">${order.map(([k, l]) => `<span>${esc(k)} <b>${l.length}</b></span>`).join("")}</div>`;
-    h += order.map(([k, l]) => `<div class="fsec"><div class="fsec-h">${esc(k)} <b>${l.length}</b></div><div class="focus">${l.map(fcard).join("")}</div></div>`).join("");
+    // 한 섹터 = 한 줄. 줄 안에 종목이 옆으로 이어진다 (점수 높은 순)
+    const item = x => {
+      const m = maOf(x.s), tip = [m.why, ...x.why].join(" · ");
+      return `<span class="fr-it" data-t="${esc(x.s.ticker)}" title="${esc(tip)}"><span class="fr-nm">${esc(x.s.name)}</span>${chgB(x.s)}<span class="fr-k k-${MA_INFO[m.kind].tone}">${MA_INFO[m.kind].icon}${esc(m.kind)}</span></span>`;
+    };
+    h += `<div class="frows">` + order.map(([k, l]) =>
+      `<div class="frow"><div class="fr-sec">${esc(k)}<b>${l.length}</b></div><div class="fr-list">${l.map(item).join("")}</div></div>`).join("") + `</div>`;
   }
 
   h += `<div class="bgrid">` + BOARD_KINDS.map(k => {
@@ -254,7 +259,7 @@ function drawBoard() {
   const nMix = scored.filter(x => maOf(x.s).kind === "혼조").length;
   h += `<div class="bfoot">방향이 섞인 ${nMix}종목은 뺐어요 · 누르면 아래 종목 상세가 열려요 · 분류 뜻은 '읽는 법'</div>`;
   $("board").innerHTML = h;
-  document.querySelectorAll("#board .fcard, #board .brow").forEach(e => e.onclick = () => openStock(e.dataset.t));
+  document.querySelectorAll("#board .fcard, #board .brow, #board .fr-it").forEach(e => e.onclick = () => openStock(e.dataset.t));
   document.querySelectorAll("#focus-seg span").forEach(e => e.onclick = () => { state.focusView = e.textContent; localStorage.setItem("focusView", state.focusView); drawBoard(); });
   document.querySelectorAll("#board .bmore").forEach(e => e.onclick = () => { state.boardMore[e.dataset.k] = !state.boardMore[e.dataset.k]; drawBoard(); });
 }
