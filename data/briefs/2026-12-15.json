@@ -1,0 +1,784 @@
+{
+ "date": "2026-12-15",
+ "slots": {
+  "us": {
+   "slot": "us",
+   "label": "07:00 미국장",
+   "collected_at": "2026-12-15T08:09+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "나스닥",
+     "value": 23308.75,
+     "chg": -1.18,
+     "date": "2026-12-14"
+    },
+    {
+     "name": "S&P 500",
+     "value": 6984.58,
+     "chg": -1.15,
+     "date": "2026-12-14"
+    },
+    {
+     "name": "다우존스",
+     "value": 48499.55,
+     "chg": -1.01,
+     "date": "2026-12-14"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1324.03,
+     "chg": -0.14,
+     "date": "2026-12-14"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "韓 증시 경계심 우위…비반도체 순환매 장세 전망[굿모닝 증시]",
+     "source": "아시아경제",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXOEVLWExtdG9QRkNrazBfZm42c1FLTjhuUER3UzhMSHZOeFpvUGZIc091UFBiZlFVLXRCUjJlTGJUTW5oSVoybHE0RFkzeng3S0JHRDlLaGlDOTBsZk1sdw?oc=5",
+     "time": "2026-12-15T08:03+09:00"
+    },
+    {
+     "title": "뉴욕증시, 기술주 부진에 하락⋯유가, 공급차질 불안에 상승 [글로벌마켓 모닝 브리핑]",
+     "source": "이투데이",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16RER0OU9YQkJoQXFPYzNIU3Qwa3VJSmhRVWVXYmVhZUI0b1pCRGtFY0UzNHl2SE5ha05adEVaWFl0ZThJYTVlQ19DeXVGZV9Bcm9nY3lPUmNrQVlaWjlfaDJDZHlLdVk1NHEyOA?oc=5",
+     "time": "2026-12-15T07:57+09:00"
+    },
+    {
+     "title": "뉴욕증시, AI 투자·고금리 우려에 하락 마감...오라클 '호실적' 시간외 상승",
+     "source": "조세일보",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkS0RxS19jYzRnWl9rdDhETFg5Vk1jdzJJMmgxQnJUOF9PbUVCdE9tVGZOeDV5Z2NCTEdsOGh1ZWVzWXBvMFFRYXVwNTRoV2s4TXotTS1JbnhXdUNMVXFKQWNlRzFOOTVBbEtsV2hDUQ?oc=5",
+     "time": "2026-12-15T07:56+09:00"
+    },
+    {
+     "title": "뉴욕증시 1%대 하락…오라클 장 마감 후 강세 [월가 업&다운]",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lWHluMzFrSFhmcUdoZWlRSzlEZjl0R0VkekszMzljR2R2YnljVkdxSnlDZlBiSEk1R0RTemh2ME9LQUw1MnBzdFpYUUFGaVNQZUR5Zy1VSlBnQQ?oc=5",
+     "time": "2026-12-15T07:53+09:00"
+    },
+    {
+     "title": "[오늘 증시 전망] 코스피 5,130선 회복에도 외국인 매도 지속…미국 생산자물가 발표 주목",
+     "source": "업코리아",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xeEJWbXRpYWJ6VHhhck5mb0FpVWpmdENEOVJHTUpPSjJrV1A5aFk0dTJHNm1XeEJvM01ha2xkaTZPamlrQzBDcGhpTFAtenI5UXZoMDhKQlJUcEc3UU1qM1prc0V0alJXODVYRU13?oc=5",
+     "time": "2026-12-15T07:53+09:00"
+    },
+    {
+     "title": "스티펠 \"내년 美증시 상고하저…연말 S&P500 7,000 전망\"",
+     "source": "KB Think",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UaW1qeFlqd00yNUZ3VGRvamJSazJyZzAtU1p2SW5JaGlHNTk1eDI4dG1RT3NMdjUwRWN6THZQNUVCdEJKSUVxeExnX0FIcWhJT2RlTktQc0dJMXhYZFhVNFRqYWs5UW5ma1lzM0xaUU53Zw?oc=5",
+     "time": "2026-12-15T07:45+09:00"
+    },
+    {
+     "title": "[오늘의 글로벌마켓] 뉴욕증시, AI 관련 부담 여전...3대지수 1%대 하락세",
+     "source": "오피니언뉴스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CaTNvSEdUdlczaFFwa0RQMzB5dEo4UmhGVHpReXlCRThHQVlzaS1Ha25QY2dLNkJpMzh2YUZCa29QYjFZak8yQkE4dDN1c0NPOTRmQlZmTGlUdi1pdW1jNWJ6RlZ4X0xGdHZnSVBTNHkxQQ?oc=5",
+     "time": "2026-12-15T07:44+09:00"
+    },
+    {
+     "title": "[오늘의 증시]美 기술주 급락에 코스피도 하락 출발하나…오라클 호실적은 긍정적",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtaXBBRFRzcW9FeFlhQWlMeHppZXNFZlcwSVlRSUdRMmY1VkZReGMxYlhBVlQ3WTNqQVNYMHdCcVY1MXdTNG5jUmY1QVFuZkNfNHozbFFncHFScVZ4SFRCQ9IBeEFVX3lxTE85elphT1lkNjZHRHlOMk9WbktwSVhBUVFuX1NDQTNvcl9UeS10UE8zMEEwampxTVJrRFpQMlBtbnBIeG1GWldmSmVnNFhXTV9MbFBqS3VyRm1sQ3BlQmJycVNrWEVNYjVvbTBUOVBTeWkzclc1cngzTg?oc=5",
+     "time": "2026-12-15T07:42+09:00"
+    },
+    {
+     "title": "[개장] 뉴욕증시 하락, 기술주에 이어 은행주도 '휘청'..엔비디아 3%↓",
+     "source": "알파경제",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BYTdoLWdMaDhFS0NhTnprNUV3NWxaakwyeGcyd2lsendSVXdLdFB3dHkzYzd2X2ZTb2hfajJrcEhaeDFzNXhITWl3YkUtY1lUcUQ2UUdvMzhKQlhxbVV1cmpvSWlXLW1mejdaSkxB?oc=5",
+     "time": "2026-12-15T07:39+09:00"
+    },
+    {
+     "title": "뉴욕증시, AI 투자 불안·고금리 부담에 급락…3대 지수 1%대 하락",
+     "source": "산경투데이",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xUHd0QzhBa1FDUmVrNURtS0puOXhCcGI1dHlQaU9FVWgxZGJ2T1hDRTNhSV9IcGQyb1BPOUs4OHlVdHhieFBoajYxd3pBa1JPV2dNYmdCQWJlcmk0TlhDaXlnRkRFcGtpMmJfSVFKbkzSAXRBVV95cUxQSk12S3lXQ1g1WnRydFhLcHlaWDRobnIwSnJ0V1JIN3hKLWR5WkJKNkFHMlc4NFBOUzFmU2ZPTFJ5OFllOUtTQkh6dWNzTnlKS09WaHJxRnRYM1czSlc4aHB1eUJ6RWVtM281cndnRWxxR0cxUQ?oc=5",
+     "time": "2026-12-15T07:38+09:00"
+    },
+    {
+     "title": "나스닥 1.4% 오르다 하락 마감… AI 투자·고금리 우려에 뉴욕증시 3대 지수 1%대 하락",
+     "source": "조선일보",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUVE4NHNvNDdzSXo5S0F3R0xqalVTS3RfTmp0ekNQODAxNkV0cTctTk9TSU1LS3FxRVo5eGFPcWFScmxBaV9tOTIxWjlmVjJGN25DbW1GVGZTanpfbFcwS1B1QmhXVERVM1h6OTRuWkx2VWxxempQdHgyTzdHNVZRV3hzZlpGbjVq?oc=5",
+     "time": "2026-12-15T07:31+09:00"
+    },
+    {
+     "title": "뉴욕증시 3대지수 1%대 하락…AI·고금리 우려 지속",
+     "source": "스페셜타임스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95ZVVkZEZkX3loTmdXOGh4MGFlYXhIWjVxQkRmbEU3VVY4X2ppSlpraGpjNVdqeEhmVjd6S0NJWVNOMi1DNzMzSDdWZ2d3NHNTU1c2akxINlRzZmpqa0VuVlE0aF8wcjZwcTdiTzhnR05IRms?oc=5",
+     "time": "2026-12-15T07:22+09:00"
+    },
+    {
+     "title": "서학개미 숨통 트이나…월가 \"내년 S&P500 8500 뛴다\"",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdk9XRXlYWHFWd2h0V08yRl9XMEpydkl0X280NzJIWEdfdm9PUDB0U1JaQm1wcGhlSFhWUnNaekQwOGRTVHZBcHhPVDdKeExNRFktNkY0V3ZOZ2tFUkN3bWpCc3NqaGc0TFJ1Q05maUZzWmZYZGg5QXdCTmxCd21FWQ?oc=5",
+     "time": "2026-12-15T07:22+09:00"
+    },
+    {
+     "title": "[뉴욕증시 마감] AI 투자·고금리 장기화 우려에 일제히 하락…나스닥 1.2%↓",
+     "source": "아주경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91VUVMWmZRUUdmdE04SUFNN0R6VDlxMWktcXFoa1ZmbzI4d0hoZ1J3V0JWSEhha3F3ejB6aFBTMWRVNHg5d1piLXB0MkhuWndDYWZGMV81bXlqUdIBWEFVX3lxTFBQNXo1UnQwdEJRTGNqeGhmQWJ0Nm9GamtLRXBxc3AtNEVNQVRKRUxJdEtaNm1nQ3FqZ29ZZGNCemJIc2kyMjBId3FEdmVOMDFtenNLV2FfVVg?oc=5",
+     "time": "2026-12-15T07:20+09:00"
+    },
+    {
+     "title": "비트코인 시세·리플 하락…미국증시 나스닥 반등 실패, 오늘 밤 PPI 발표",
+     "source": "톱스타뉴스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wT0Fid2RZWVFpVFowdGItbEFCLUpJV2dTOTJKemUwaWVtOHQ5TU9jdlh3WnEyZV9zY1J0ZEU3Z2N2ZXdDamV3MWw5T2NPalZWWGRjb0J6am5BbmtEMDQxc1BldVlabmNEVGlUNml3eUlrUQ?oc=5",
+     "time": "2026-12-15T07:16+09:00"
+    }
+   ]
+  },
+  "mid": {
+   "slot": "mid",
+   "label": "10:30 한국장",
+   "collected_at": "2026-12-15T12:13+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 4955.19,
+     "chg": -3.43,
+     "date": "2026-12-15",
+     "src": "네이버",
+     "status": "OPEN"
+    },
+    {
+     "name": "코스닥",
+     "value": 724.42,
+     "chg": -1.33,
+     "date": "2026-12-15",
+     "src": "네이버",
+     "status": "OPEN"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1334.25,
+     "chg": 0.83,
+     "date": "2026-12-15"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "[장중수급포착] 앱클론, 외국인/기관 동시 순매수… 주가 +6.42%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LcUt6Mll5amZVMUZvYXBXS1dEZkpZMUd0Y2JTYzc5RkVWdFQ5UGl4WWZDQzhvaWx0ZW14elFGdllwR0RBSXRYNDVPNG1GamtacXZrQUhMM1hrX1hR?oc=5",
+     "time": "2026-12-15T11:30+09:00"
+    },
+    {
+     "title": "[장중수급포착] 쏘닉스, 외국인/기관 동시 순매수… 주가 +10.80%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EYWg5Q2pOb0tGdllTZWcya3h1MlZsTTNKTVBPSWl5TkZSLTJFcHFyblRyOUh5TWtaSnFQcGIxaDZvTzIwbkkzM3J6Q2dtVXpwMDRTOVc3dDdvZnpL?oc=5",
+     "time": "2026-12-15T11:30+09:00"
+    },
+    {
+     "title": "[장중수급포착] 에이치브이엠, 외국인/기관 동시 순매수… 주가 +6.73%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GbVEwX1FCUE1jcmRDS25BNDBYeERKWVFBMlhQRWdwTWh4SEZjejZzY2lXZlp4QUk0akpJVzEySjIwZEpIUHdBVHNabVdNYnJtaHhYeWRGbnl2MnBB?oc=5",
+     "time": "2026-12-15T11:30+09:00"
+    },
+    {
+     "title": "[장중수급포착] 디에스엠, 외국인/기관 동시 순매수… 주가 +8.03%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrMzNpMzQ0NEtTUFZLcjdUZDJtTnpZRDdDSFdoUU5oQ1ZKRWZscFlXSXh5STctck9RVnlnNW5aT2pYc3FEcDZBbnk4YW1NS1hVd3VXOU5FZUo5Zm12?oc=5",
+     "time": "2026-12-15T11:30+09:00"
+    },
+    {
+     "title": "[장중수급포착] 오픈놀, 외국인 6일 연속 순매수행진... 주가 +5.96%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGZTdBTlFZamxxT0tjdTFRRmcwZ1lsTHdkMnZocGJIRWNVVVdQbm5hY0xyejY1WHhDSjNYYktWaHBEMUhuMTJGVFBiQnBSWVBJZ3VXTUZ2d3lBZXNz?oc=5",
+     "time": "2026-12-15T11:30+09:00"
+    },
+    {
+     "title": "[특징주] 신한·하나 7%대 급락…시장금리 하락이 원인",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NaXFhUkp0THd6OGxad05MUzFnZGg0SC11SlJrZUFKZjh5dzlZd2lWZzdyeVVtUGFVLXJkODRyN005cmw1MEN3RDIzRzFqbXdVUkcwN2hIZU9hNUtiWlREYWRVOTFDMjZf?oc=5",
+     "time": "2026-12-15T11:19+09:00"
+    },
+    {
+     "title": "코스피 오전 장중 5000선 하회…외국인 1조원대 순매도",
+     "source": "제주교통복지신문",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpMVNuazVPb0g2S3JrWGE4ckdsMk83VWxCdEtlSGhxLUd3Wk00U2J4SHdEcUh5aGs4TlNJMU1LMnpBeHl6QXg3R2U4Sl81bGRGV1BsZHFCTjFjbnZ5ekZwRw?oc=5",
+     "time": "2026-12-15T11:17+09:00"
+    },
+    {
+     "title": "[오전시황]코스피 5000선 붕괴…SK하이닉스 4%·하나금융지주 8% 급락",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iZUl0dTZuSGRTWEFoNTN4RElVU1hwVFlJa1RWYk8tMzljaVNCMlRtR29jTXdqYjY5dS0wY2lkQU9lUU1HVHRIelhOcHN2UGRKeVRNUWRmdmFFUQ?oc=5",
+     "time": "2026-12-15T10:29+09:00"
+    },
+    {
+     "title": "코스피, 외국인 1조 매도에 2%대 하락…5000 붕괴 [fn오전시황]",
+     "source": "파이낸셜뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqRzR3UWxvRmJlWkgtSUY2VDdzUzdTWWpzeDhScWdEMEhDNXozV0RWcGJIR283NTRSMGJhVzVOMG9XSUdsRFJQTE10MXFOTzJMbnE0WnJnUHNGZw?oc=5",
+     "time": "2026-12-15T10:16+09:00"
+    },
+    {
+     "title": "[장중수급포착] RF머트리얼즈, 외국인/기관 동시 순매수… 주가 +1.64%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13dGxTTWwwS19BbkRKOTZNbUFvWjZ3MEo1VGVETlYyWk5sYW94ZjZsOExZZ1dqa0Q4NGN3WURKNjczUUdsT2luRGpmankyQTNuM1NFY2JFVGljX2tt?oc=5",
+     "time": "2026-12-15T10:15+09:00"
+    },
+    {
+     "title": "[장중수급포착] 큐리언트, 외국인/기관 동시 순매수… 주가 +8.20%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tNEwwcnNOQ3dwYXBEZzZkYmR2dm5QanoyazNucXU0UTNPVWROek1ZbnF6cnRPNXpUVk9IVGlqVUNKN3lIaDhJZ1paRlhfZjlLTk8tRW1tMXZfUFUz?oc=5",
+     "time": "2026-12-15T10:15+09:00"
+    },
+    {
+     "title": "[장중수급포착] 케이씨텍, 외국인/기관 동시 순매수… 주가 +5.44%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuVm9lUGZXeFE2QVR0SUEwZTFYS0wyek9JdXk2amh1bzZPeWQ3SHlSYlBBWlI1Wi1JXzhaZU9RYVBvS3Y3MjhxSFFlSWZYQ3IwbzBjVU5BNF9XTDNN?oc=5",
+     "time": "2026-12-15T10:15+09:00"
+    },
+    {
+     "title": "[장중수급포착] HD현대에너지솔루션, 외국인/기관 동시 순매수… 주가 +2.07%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hdjNoRVVEWEJmTHFtTnNIaldCb0syYTNDdDNzYmpGRWsxTFNQem5yS05aaU9EQzhzTVRwdTFhaVpqLS1xM1hUVkFSX3l3X2ZvV3pRYVoxazhhOGRW?oc=5",
+     "time": "2026-12-15T10:15+09:00"
+    },
+    {
+     "title": "[장중수급포착] 루닛, 외국인/기관 동시 순매수… 주가 +6.22%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VV3pLSFlLbS1SU3lweWJPekxTUXR6c2h5eUNHQWVWZXJDRU9kNUJVdW1WTzB2d0syUUQ0QXBlVUV5ZFcwMnMwQXMwTFRuNEVsYkE5aTdTaGVPVmZs?oc=5",
+     "time": "2026-12-15T10:15+09:00"
+    },
+    {
+     "title": "오전에 팔아라? 뒷심 부족한 코스피",
+     "source": "파이낸셜뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wUzRrYy13MlBuX0JsM3VYYnZsdnVwTERWQmFaek1vclFna25LQUlBNUlNRy1SODR5dmV0MlFBSmZtUWlHT2JqU2JtNDdCY0JPTWR2OEllbHIwZw?oc=5",
+     "time": "2026-12-14T18:17+09:00"
+    }
+   ],
+   "strong_sectors": [
+    {
+     "name": "소프트웨어",
+     "chg": 3.24,
+     "amt": 10902,
+     "top": [
+      "엔키화이트햇",
+      "안랩",
+      "인텔리빅스"
+     ]
+    },
+    {
+     "name": "IT서비스",
+     "chg": 2.59,
+     "amt": 6159,
+     "top": [
+      "삼성에스디에스",
+      "빅웨이브로보틱스",
+      "LG씨엔에스"
+     ]
+    },
+    {
+     "name": "기계",
+     "chg": 2.0,
+     "amt": 3497,
+     "top": [
+      "레인보우로보틱스",
+      "에이엘로봇",
+      "두산에너빌리티"
+     ]
+    },
+    {
+     "name": "통신장비",
+     "chg": 1.67,
+     "amt": 1888,
+     "top": [
+      "RFHIC",
+      "아이씨티케이",
+      "대한광통신"
+     ]
+    },
+    {
+     "name": "우주항공과국방",
+     "chg": 1.09,
+     "amt": 2290,
+     "top": [
+      "하나에어로",
+      "한화에어로스페이스",
+      "한화시스템"
+     ]
+    }
+   ],
+   "weak_sectors": [
+    {
+     "name": "은행",
+     "chg": -8.61,
+     "amt": 5153,
+     "top": [
+      "하나금융지주",
+      "KB금융",
+      "신한지주"
+     ]
+    },
+    {
+     "name": "석유와가스",
+     "chg": -3.72,
+     "amt": 1766,
+     "top": [
+      "S-Oil",
+      "SK",
+      "GS"
+     ]
+    },
+    {
+     "name": "생물공학",
+     "chg": -3.43,
+     "amt": 1645,
+     "top": [
+      "에이비엘바이오",
+      "알테오젠",
+      "디앤디파마텍"
+     ]
+    }
+   ],
+   "leaders": [
+    {
+     "name": "엔키화이트햇",
+     "code": "0091L0",
+     "chg": 4.53,
+     "amt": 5893,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "매드업",
+     "code": "0039P0",
+     "chg": 22.91,
+     "amt": 1339,
+     "industry": "광고"
+    },
+    {
+     "name": "에스피지",
+     "code": "058610",
+     "chg": 5.91,
+     "amt": 865,
+     "industry": "전기제품"
+    },
+    {
+     "name": "삼현",
+     "code": "437730",
+     "chg": 1.34,
+     "amt": 821,
+     "industry": "자동차부품"
+    },
+    {
+     "name": "삼성에스디에스",
+     "code": "018260",
+     "chg": 1.26,
+     "amt": 808,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "인텔리빅스",
+     "code": "420610",
+     "chg": 20.85,
+     "amt": 794,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "빅웨이브로보틱스",
+     "code": "0035S0",
+     "chg": 0.68,
+     "amt": 790,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "레인보우로보틱스",
+     "code": "277810",
+     "chg": 3.72,
+     "amt": 717,
+     "industry": "기계"
+    },
+    {
+     "name": "주성엔지니어링",
+     "code": "036930",
+     "chg": 0.14,
+     "amt": 673,
+     "industry": "반도체와반도체장비"
+    },
+    {
+     "name": "하나에어로",
+     "code": "271160",
+     "chg": 10.62,
+     "amt": 615,
+     "industry": "우주항공과국방"
+    }
+   ],
+   "hot": [
+    {
+     "name": "매드업",
+     "code": "0039P0",
+     "chg": 22.91,
+     "amt": 1339,
+     "industry": "광고"
+    },
+    {
+     "name": "인텔리빅스",
+     "code": "420610",
+     "chg": 20.85,
+     "amt": 794,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "RFHIC",
+     "code": "218410",
+     "chg": 5.46,
+     "amt": 520,
+     "industry": "통신장비"
+    },
+    {
+     "name": "쿠콘",
+     "code": "294570",
+     "chg": 20.77,
+     "amt": 435,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "루닛",
+     "code": "328130",
+     "chg": 7.18,
+     "amt": 345,
+     "industry": "건강관리기술"
+    }
+   ],
+   "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
+   "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
+  },
+  "close": {
+   "slot": "close",
+   "label": "18:00 한국장 마감",
+   "collected_at": "2026-12-15T19:38+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5010.04,
+     "chg": -2.36,
+     "date": "2026-12-15",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "코스닥",
+     "value": 740.52,
+     "chg": 0.86,
+     "date": "2026-12-15",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1339.4,
+     "chg": 1.22,
+     "date": "2026-12-15"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "코스피 2.36% 내린 5,010 마감…장 막판 반등으로 5,000선 사수",
+     "source": "공감신문",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01Nm1YYWF6NGdCb2VtNHl2V2ZfQTZRTEQzVHhid0ZOZWEwV1NodjhVXzdnTDZERUtQNlhZMXVLY0k3SmxDUHBYUWMtZVhJMFVhYmJqcVVlN0hSTEx2MXotRExyMDUwd2p0?oc=5",
+     "time": "2026-12-15T18:36+09:00"
+    },
+    {
+     "title": "[베트남 특징주] 빈홈즈, 4650억 규모 채권 발행 추진",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CWXFYRFM2V0xoSzBCUl8ycjEtaTI5M0c3OVlOYWxCNDNmeHVmaEJKRVplSkNycVB1ZUo0ZkRibjlwUWlDMDVTcHdvZ0pKNTI5eTZ4LXl3aEt0WHZi?oc=5",
+     "time": "2026-12-15T18:33+09:00"
+    },
+    {
+     "title": "[베트남 특징주] 베트남서 10년간 외인 18.5조 원 이탈…아시아 4개국 합친 규모",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96VzRLeW1STDJ3dE1mRWFPMUpudkJPaVA5T2J6YWtjN2luQ1F4anJYUUttNEtvQ2JaZEN2cjAwLTZ0Z3BxSU1WSmJfODNYaVJRbWxKemlBM01ZTWg0?oc=5",
+     "time": "2026-12-15T18:30+09:00"
+    },
+    {
+     "title": "코스피, 외인 매도세에 2%대 하락 마감...금융株 ‘급락’도",
+     "source": "한국증권신문",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTdEJqblg1LXNwTEY0Q0lIWW5EeGdydmN0by1VRUVRd0FMbGh4Y1YydXBIQV9XNjZKVGstUGN4M1M0TE5Pdzl6TlM2R1VVRXNsdFpLcWtCeTNVUGNOQVpyRks5RGRhaFM4VFA0?oc=5",
+     "time": "2026-12-15T18:23+09:00"
+    },
+    {
+     "title": "[특징주] 알지노믹스, AI 접목 RNA 치료제 개발 기대에 강세",
+     "source": "바이오타임즈",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91X0Nrb0VndEVCaWdnRnBLSFBVczlwYVRxYXR2OGZ5ZGVlVER4cWJ4VXR2RGhnMk1xUnVwek5CX0FNdm53TkhubGxkelZoRGsxb2hjTm1LRzVnMF9pcHoxZy1BSE50RFk4QXhWSw?oc=5",
+     "time": "2026-12-15T18:18+09:00"
+    },
+    {
+     "title": "[마감시황] 코스피 2.36% 급락, 5010.04 마감…간신히 5000선 사수",
+     "source": "폴리뉴스 Polinews",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03ZjZ3bVZiOXI1ODFXelJlbXNNYTFBSTQyWjFvak1aNDlSUlRmSnFtSUlQWURXUWdfR0NvSzBPemx2X0psNG1UZllyd2hOTFB4NDRqOEJIMHlMa3Ywb2hySmlkdW15N1NhMEFKYlN3?oc=5",
+     "time": "2026-12-15T17:38+09:00"
+    },
+    {
+     "title": "코스피 장중 4900선 붕괴 후 5010 마감...美 긴축 우려에 외국인 2조8000억원 순매도",
+     "source": "위키리크스한국",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OSE1EQzgzMlRGUjIydnJPUWRJU2FTZ1U3S3JzRW9ILXl5dEF1X2Y1Q3pXbmM3c1dLcWI3dmlIbUdqVFIyUU9HMFQxME9WT1JFTDJaeURrdlhra2ZFUDhKdHlDekRhbkI5QjRRNmF6YUw?oc=5",
+     "time": "2026-12-15T17:22+09:00"
+    },
+    {
+     "title": "[인도 특징주] 기관, 국영 방산주 BEL 낙관...탄탄한 수주·건전한 재무 상태가 전망 뒷받침",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Bb3pvelhGU2RTU3M5TWpEOFdvdThZTHBmcUplT2Nfb0tmTjF5ZXJjamJJVGZEd2NyejN5LXN5Yi1HZHdpTTJsbmg1MVVkZ3R5aFJwNnJlSi1icTlp?oc=5",
+     "time": "2026-12-15T17:13+09:00"
+    },
+    {
+     "title": "[1215마감체크] 코스피, 외국인 2.8조 매도에 2% 급락...5000선 턱걸이",
+     "source": "인포스탁데일리",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wLVJ4OE5mZFd6ZmlETXdqc18xQ0RlQ1JRZE40Z1JlelNlajNwRVp5ZXJKWmJfbmwxaXJjV3ZMT1BLQmZnRktmMXI0TlNfcFF4bXA1djZiS0REMjZpcUQwSS1XZmFUNnhaUXVsc0lnZkxCTFVxbEE?oc=5",
+     "time": "2026-12-15T17:06+09:00"
+    },
+    {
+     "title": "[마감시황] 외국인 8거래일째 매도…코스피 5010선 마감",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Db3hsUWVoSnU3NEN0MktzMk5vQm9FMUZzX1pLUzNyTHBBOHU1OFplVTBoakJQZHV3RjdLX0ZERGdVaUU3ZVB3d1NzQ05ubHdYdWpZcmIyU2habkF3SkcwdVI4YTR3a3Ux?oc=5",
+     "time": "2026-12-15T17:00+09:00"
+    },
+    {
+     "title": "코스피, 2.36% 하락한 5,010.04 마감…장중 4,900선 밑돌아",
+     "source": "BBS",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lTjNuUUxSY0U0T3pkMFFyaEZZLUE2ZW11TXBoSUF5SWNaWXlUTVk5elRYdTlBZWg4X0tvcnEyTVkxNzRJU1ljNXk0cUF3ekJRbDc4cWMxV1ppSC04NDZrdjM4dDJaNF9oaE9r?oc=5",
+     "time": "2026-12-15T16:57+09:00"
+    },
+    {
+     "title": "코스피 2.36% 급락 5010선 마감…외국인 8일째 팔자 10조원 육박",
+     "source": "스페셜타임스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HbmdDNVZsS3BWNzk2TDRtN2g4YmtnZmMtNTBQNXJnWXhoLTVyaFdQT19aNDBpdXYwWmdCREljckJSZm1TNWE0VjBMUTkzbnpoUjB6ZXhQeDloSDg3WjhIelV1d0FnUVYwdWNxWloxUkdydkk?oc=5",
+     "time": "2026-12-15T16:50+09:00"
+    },
+    {
+     "title": "[인도 특징주] '동전주' 바티아 커뮤니케이션, 올해만 108% 폭등…52주 신고가",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEamlPNzdOSXNnbTh6ZjVJUFdnMTRnNEE0dU01MHJVb3ZaRzJkNnhxT2VPTlgya3FWY2ZJT0xHaGJOdUVPNUlXWkJEMXhaYjZnNjR4TmlTcnhndHR5?oc=5",
+     "time": "2026-12-15T16:49+09:00"
+    },
+    {
+     "title": "코스피, 2.36% 내린 5010 마감...오라클 수익성 우려 및 EWY 분배락 영향",
+     "source": "오피니언뉴스",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96WlRvRjl3YmZOOUt3SnRsWTNLX080TTI2MVNLVHNaTnVmT2hvRS1PdXQ0NUp1TUhMc241cllKMGZOUVlURDRxV05uZTJEY01ILTltWnVOVGFZcjAxeUZFRGlHNGUxbnlLUDNMcXhZYzM?oc=5",
+     "time": "2026-12-15T16:44+09:00"
+    },
+    {
+     "title": "코스피, 간신히 5000 사수...2.4% 하락 5010 마감",
+     "source": "파이낸셜포스트",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UdnNqOUtuZW5sak1uRmdjbGhDdlpzMVc4RFZEQlllY0xwbjFGSGcyem9aVlh0TktVcDF6YmRkbzR2OXJuajBld0FoZjlpczVTRm5DX2tHRnM2QzU2QXduMnlTSFRWZV9OenBER1FWa0l1b3hv?oc=5",
+     "time": "2026-12-15T16:38+09:00"
+    }
+   ],
+   "strong_sectors": [
+    {
+     "name": "IT서비스",
+     "chg": 8.86,
+     "amt": 13202,
+     "top": [
+      "삼성에스디에스",
+      "LG씨엔에스",
+      "코나아이"
+     ]
+    },
+    {
+     "name": "기계",
+     "chg": 4.97,
+     "amt": 7065,
+     "top": [
+      "레인보우로보틱스",
+      "두산에너빌리티",
+      "에이엘로봇"
+     ]
+    },
+    {
+     "name": "통신장비",
+     "chg": 4.19,
+     "amt": 3137,
+     "top": [
+      "RFHIC",
+      "아이씨티케이",
+      "대한광통신"
+     ]
+    },
+    {
+     "name": "생물공학",
+     "chg": 1.97,
+     "amt": 3453,
+     "top": [
+      "에이비엘바이오",
+      "알테오젠",
+      "디앤디파마텍"
+     ]
+    },
+    {
+     "name": "자동차부품",
+     "chg": 1.97,
+     "amt": 5807,
+     "top": [
+      "현대모비스",
+      "삼현",
+      "한국타이어앤테크놀로지"
+     ]
+    }
+   ],
+   "weak_sectors": [
+    {
+     "name": "은행",
+     "chg": -6.65,
+     "amt": 10473,
+     "top": [
+      "하나금융지주",
+      "KB금융",
+      "신한지주"
+     ]
+    },
+    {
+     "name": "항공사",
+     "chg": -5.73,
+     "amt": 1660,
+     "top": [
+      "대한항공",
+      "한진칼",
+      "제주항공"
+     ]
+    },
+    {
+     "name": "손해보험",
+     "chg": -3.79,
+     "amt": 2998,
+     "top": [
+      "삼성화재",
+      "DB손해보험",
+      "현대해상"
+     ]
+    }
+   ],
+   "leaders": [
+    {
+     "name": "안랩",
+     "code": "053800",
+     "chg": 3.19,
+     "amt": 2195,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "현대모비스",
+     "code": "012330",
+     "chg": 0.77,
+     "amt": 1691,
+     "industry": "자동차부품"
+    },
+    {
+     "name": "매드업",
+     "code": "0039P0",
+     "chg": 19.87,
+     "amt": 1680,
+     "industry": "광고"
+    },
+    {
+     "name": "레인보우로보틱스",
+     "code": "277810",
+     "chg": 7.98,
+     "amt": 1663,
+     "industry": "기계"
+    },
+    {
+     "name": "삼성에스디에스",
+     "code": "018260",
+     "chg": 2.7,
+     "amt": 1586,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "원익홀딩스",
+     "code": "030530",
+     "chg": 9.6,
+     "amt": 1386,
+     "industry": "반도체와반도체장비"
+    },
+    {
+     "name": "LG씨엔에스",
+     "code": "064400",
+     "chg": 1.3,
+     "amt": 1347,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "삼현",
+     "code": "437730",
+     "chg": 6.22,
+     "amt": 1320,
+     "industry": "자동차부품"
+    },
+    {
+     "name": "코나아이",
+     "code": "052400",
+     "chg": 22.46,
+     "amt": 1276,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "주성엔지니어링",
+     "code": "036930",
+     "chg": 2.54,
+     "amt": 1271,
+     "industry": "반도체와반도체장비"
+    }
+   ],
+   "hot": [
+    {
+     "name": "레인보우로보틱스",
+     "code": "277810",
+     "chg": 7.98,
+     "amt": 1663,
+     "industry": "기계"
+    },
+    {
+     "name": "원익홀딩스",
+     "code": "030530",
+     "chg": 9.6,
+     "amt": 1386,
+     "industry": "반도체와반도체장비"
+    },
+    {
+     "name": "삼현",
+     "code": "437730",
+     "chg": 6.22,
+     "amt": 1320,
+     "industry": "자동차부품"
+    },
+    {
+     "name": "코나아이",
+     "code": "052400",
+     "chg": 22.46,
+     "amt": 1276,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "에스피지",
+     "code": "058610",
+     "chg": 7.2,
+     "amt": 1197,
+     "industry": "전기제품"
+    },
+    {
+     "name": "쿠콘",
+     "code": "294570",
+     "chg": 29.96,
+     "amt": 880,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "RFHIC",
+     "code": "218410",
+     "chg": 8.74,
+     "amt": 854,
+     "industry": "통신장비"
+    },
+    {
+     "name": "엘리스",
+     "code": "0158S0",
+     "chg": 12.13,
+     "amt": 651,
+     "industry": "IT서비스"
+    }
+   ],
+   "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
+   "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
+  }
+ }
+}

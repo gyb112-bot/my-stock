@@ -1,0 +1,570 @@
+{
+ "date": "2026-12-08",
+ "slots": {
+  "us": {
+   "slot": "us",
+   "label": "07:00 미국장",
+   "collected_at": "2026-12-08T07:53+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "나스닥",
+     "value": 23826.04,
+     "chg": -1.49,
+     "date": "2026-12-07"
+    },
+    {
+     "name": "S&P 500",
+     "value": 7222.54,
+     "chg": -1.02,
+     "date": "2026-12-07"
+    },
+    {
+     "name": "다우존스",
+     "value": 50420.61,
+     "chg": -0.67,
+     "date": "2026-12-07"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1312.32,
+     "chg": -0.31,
+     "date": "2026-12-07"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "[글로벌 마켓시황] 3대 지수 일제히 하락…반도체 투자심리 크게 위축",
+     "source": "SBS 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91UkNHX1lqYmdVcGhnaUtveFVUZXJ4ZktlSUpoTkJvVC02M0Y0RHhTMGZWa3NNZS1aM3psbjRMaDUzMzFkNnlYaktpbmwxbm5fS1ZVa1NORndqTGFLX0ljZDNoMW82cEFVYkHSAWZBVV95cUxNT3Vfd0VHWUFTMExKNlFCQlZ6WEFJWmRRR2tjUnM1cGhZa0V4WHR6WkFQRUlveUNDUTh5M2tPc0VKTTJBenRQYUt1T0JQZ1dKekRGQnNlVjgwN1dFN1Y0NDI0YlVOdUE?oc=5",
+     "time": "2026-12-08T07:42+09:00"
+    },
+    {
+     "title": "[오늘의 글로벌마켓] 뉴욕증시, 대형 기술주 급락...3대지수 하락세",
+     "source": "오피니언뉴스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RMTNBRVdyNHBqQWVORWNjMzFxSUZxQkpBdkxFV0k2czRTN3JwWC1iT0l0a2J3c2xGcUsxNkYzMlVUaXBPYUVhSFQ1dUJJNmM4bTNGQmpEWi1yMU0tdmRCcGV4RTNLeWlCTzRnY3dod3g1QQ?oc=5",
+     "time": "2026-12-08T07:39+09:00"
+    },
+    {
+     "title": "뉴욕증시 일제히 하락…테슬라 10.36%·엔비디아 5.72% 급락에 나스닥 휘청",
+     "source": "제민일보",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjS01mcnkxU2hSTjVFWXdUN2JKMHVBQjg1UG9lLWM1YkZtQWN3ckljWHN0Z3l0ek1DaG00ejB5NFJaVG9iRUdidTlRVXUzbmtTZnNxdFVUaDRiLXZ4bzZWbF92VXAxUQ?oc=5",
+     "time": "2026-12-08T07:28+09:00"
+    },
+    {
+     "title": "[뉴욕증시 마감] 테슬라·엔비디아 급락에 일제히 하락…나스닥 1.49%↓",
+     "source": "아주경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14Ul9mRmgweENQcjV1bmJDZWtTOE5ZMEc2X0hrZ2VJNmRhYzcxOC1wS1JMaEtxTU0tQ3JfdnZXMXhEdDZWX1BUSmdwSjVackN1eUc2THpiR2pUd9IBWEFVX3lxTE9Sa1N1c0ZpUnZOU3lIQk1KWFMteklBeXpOa0lMc0NwUDlxN0FsaUhtcmd5dDNpNUx0TTRCa1RTdjNsWWRIbHhfX0xUOFNFY003WlRDT0dmblc?oc=5",
+     "time": "2026-12-08T07:19+09:00"
+    },
+    {
+     "title": "[증시키워드] 美 반도체 또 급락…삼전·SK하닉 약세 속 보안주로 쏠린 눈",
+     "source": "이투데이",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzam4tUTczRElrZHBBbjFxYm9xdjktVGdGODY1R3pqOWpnakk0d2Q5QWVWQTFtTFpiX28tVjV1eEo0c2hOTGtlT1ZNcWF6VEhYa1ZDVQ?oc=5",
+     "time": "2026-12-08T07:15+09:00"
+    },
+    {
+     "title": "\"미국 압승\"…SK하이닉스 ADR, 국내 주가보다 40% 비싸",
+     "source": "www.ebn.co.kr",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LZG5YWWozRlB4M0dhUmMtZEUtZC1lcVNEemVfem9zMTlqRXRxSDc1T3QwTk83ZHlTWGlqZ3h1alh0ck80NzBlbHlESmh2MVhuTHZNY3pjLUVrblA3dEpoV1FScEdHY2dV?oc=5",
+     "time": "2026-12-08T07:05+09:00"
+    },
+    {
+     "title": "미국증시 하락…테슬라 10% 급락, 엔비디아·SK하이닉스 동반 약세",
+     "source": "톱스타뉴스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9meDY5b01iQ2FvTU52aTRWOVVYeGk3dV9pMHluZlcxeDBQLXNiOF9GTDlnbkFwRmY3cGw1c2NLS0dxMEZvd09GTEI1bllncllRQTZSalVVajZvWGZmQkZNVjg0ZFZDajl4UHY0TjR5TlNDZw?oc=5",
+     "time": "2026-12-08T07:02+09:00"
+    },
+    {
+     "title": "뉴욕증시, 엔비디아發 불안·테슬라 쇼크 속 일제히 하락 마감",
+     "source": "Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR1RxT1F5eHFPQU9TR2FFTkZnVWM5Sng2Q3lmRjVaZVN6REpQV1BuVG5DY21VSTFfN1hHSVF3djE2MFNHSjJXQ1NnZkFjQkZFaDFXM1NmbnNJRy1mTERYSUE3TmxqbHA3TDNRR244YXZwYi1jU2w5Zm5xaEVFT3A0UUFHMmVuMGlXb2c3dVc5NXdGOG5iTnpkR3IzQ0k5UdIBsgFBVV95cUxOYmZhSi1vV2FWZktyQ1dXV3Ewa2JLV25yOEt2SGpLSzA4cmxDS0RJM3hDQXhuTTBlYXl5OFBLdndFcUpWLXZQZTg4QWpCcVJnVk1mNWRheGM5dnNEMVFLcUZ2TnVSN3ljWnNvZW1yZUJwMFF0NzZ3eU4xelhjTTJwZDI5TVNvWXk2UEJTVV9IbmQtTkVCRzdhNTFVTkQzSDhOeVFKUmRFT1dTNk8za3g4ZUNR?oc=5",
+     "time": "2026-12-08T06:52+09:00"
+    },
+    {
+     "title": "[뉴욕증시]일제히 하락 마감…엔비디아·테슬라 투매에 나스닥 1.5% ↓",
+     "source": "아시아경제",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rWHBmQ0JKZWZNNV90aTdjTjRyS0docVlRUFZ5cVF5REpqVkJSU3dlLTdLX3lza3BsOEFBeHI3dVg5NXVYaUpMMGk0dTl6MzJ6MzlIbnYyWDVrR2lwNm9oVA?oc=5",
+     "time": "2026-12-08T06:47+09:00"
+    },
+    {
+     "title": "뉴욕증시 반도체지수 이틀 새 10% 하락, S&P500 낙폭의 4배",
+     "source": "비즈중앙",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52N3FGeEJDOUVYanBpVXd3RE9QX0NuVVdWeGRlS1ptZFpxSG1uallpOWhFMVZUNzA1OVZyRXBIWmlrUHRqRUk2eU1fSThEUFpyLURJNHp0bXI5bmxkbE1fSFRHVWZ2MXFOelkxeWFfYU8?oc=5",
+     "time": "2026-12-08T06:40+09:00"
+    },
+    {
+     "title": "뉴욕증시, 테슬라·엔비디아 급락 속 하락 마감…나스닥 1.49%↓",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2b2JBNGN3MXBSQTJLU2x4RWRpM1gwMWtSWmdQT3FNY2xBOVd5SW16Wk9GNGVBOFJKZ1cxSWFnQWZ1dDNEWklaS3h5Uklwek15NTZ3Z1Z2cHc2MUxrUHRVUg?oc=5",
+     "time": "2026-12-08T06:39+09:00"
+    },
+    {
+     "title": "뉴욕증시 기술주 투매 확산…국내 반도체·전력기기 수혜주도 시험대",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JcC1MV0QwR2RYYlBDSlk1M0lpT3lsMXVwTTN3X0hrSWpzVjZpUVdLT3ktNy0tMTN5YWJabURzVlhERWJCQkZ0YTBTZmp6cEphRGJaQ2VqbUt4Ql9XcWxaOTJmcG1uMV9oanc2d2JZSnpGcjDSAXdBVV95cUxQV19IWTNDQ1NWS3otY0xaQ1pyYVZscW5iYk9Pem1hajdyMW1JcVZjMDd3Yk9jUTFrRU01UkRLNWdyT0NvcVhfS1ZrNXBRX2xpd3Q5Qk5sWHBpOUJIb241Si1zMWVSVmVHa1k2WDg1bnJzNWs4MTFVdw?oc=5",
+     "time": "2026-12-08T06:39+09:00"
+    },
+    {
+     "title": "테슬라·스페이스X 합병 협상 결렬…대형 기술주 악재에 뉴욕증시 하락",
+     "source": "www.theconnectmoney.com",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qelp2ZE01d043S3ZXaDJHQjRuVm9GN0ZMcHNmbndnNDZmT1Bfel9sbTFpUXUyY05XU0JnY0tFRUpXNmwyWUFKdnFZczIwWXRfdW44Y243c0NUZHlWTVByLQ?oc=5",
+     "time": "2026-12-08T06:22+09:00"
+    },
+    {
+     "title": "뉴욕증시, 엔비디아·테슬라 동반 급락에 하락 마감…나스닥 1.5%↓",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nR2Z0RmlmWHJXWnJwdHBXc1dmM0VBNDJjZWRRTlU5U0QwOEEwdUpGTmNBaURTT2VlUGpFR0w4OTUwNUkyOXRnMmhDNGpQZ0JLNGRTR3laS2RUdF91?oc=5",
+     "time": "2026-12-08T06:16+09:00"
+    },
+    {
+     "title": "[뉴욕증시 마감] 테슬라·엔비디아 동반 하락에 증시 휘청…나스닥 1.49%↓",
+     "source": "블록미디어",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUeW1rT1BwSjVYeDdmWXUxOHlaYjFhVGNsZVBSdkdSazI1R0FmV1BGdHJKblpvWmtHdkQtLUFESksyZEhLaTdtVEdtRkt2Mk92cmd5dnVzN3M?oc=5",
+     "time": "2026-12-08T06:11+09:00"
+    }
+   ]
+  },
+  "mid": {
+   "slot": "mid",
+   "label": "10:30 한국장",
+   "collected_at": "2026-12-08T11:39+09:00",
+   "notes": [
+    "주도 업종·종목 못 받음: KeyError: 'n'"
+   ],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5223.94,
+     "chg": -0.34,
+     "date": "2026-12-07"
+    },
+    {
+     "name": "코스닥",
+     "value": 707.27,
+     "chg": -0.58,
+     "date": "2026-12-07"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1315.38,
+     "chg": -0.04,
+     "date": "2026-12-08"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "[장중수급포착] 현대지에프홀딩스, 외국인/기관 동시 순매수… 주가 +8.83%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3RWt3QzdXWlo2ak81bU1rNXRPZ1lUVkpxNURJMkRnSFdabzJOUERfcWtqSzVwSFdITWk0VExtcnJvWldPM0VramZzTEZKUFZ5NEg4b1o5QVpDZGpD?oc=5",
+     "time": "2026-12-08T11:30+09:00"
+    },
+    {
+     "title": "[장중수급포착] 에코프로비엠, 외국인/기관 동시 순매수… 주가 +7.92%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wV3BOMDN4S0FSa1VyRzNVTEVuTDg4TGlBS3J2bXJ6TExBY1NrNmdMSUJ2WDZMc2ZONzh0M2ZHZFlfSGhSU3ZCZlNCb2JBNGdlajRJb0Njb3hTTVhn?oc=5",
+     "time": "2026-12-08T11:30+09:00"
+    },
+    {
+     "title": "[장중수급포착] 현대오토에버, 외국인/기관 동시 순매수… 주가 +6.57%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FM2FNaDFpMlJEU2FJOWthb25ObnJGWnEyempWZHpwX2s5b2FlaHZzRUZQcXB0MWxwLWVycHZNYWIxak0xajdmYVlfLWVUR3FjQ0ZMWU1KNmwtODBx?oc=5",
+     "time": "2026-12-08T11:30+09:00"
+    },
+    {
+     "title": "[ET특징주] 황상연 대표이사 자진 사임… 한미약품·사이언스 동반 하락",
+     "source": "전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBSSk1MZzdmS09EVnprM0R3dWFQaUJDZC13dndXc003YTNZejRTV3lfcDV2SjgxSTZhY1FFS1Iwd3VoOEU2a2RaR3lFN0EtZw?oc=5",
+     "time": "2026-12-08T11:22+09:00"
+    },
+    {
+     "title": "[ET특징주] 코오롱티슈진, '골관절염 치료제' 美 임상 3상 실패에 하한가",
+     "source": "전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfZnpReHgtTmRzOUdSYlVaTk5XeW0tU0Y2VTRqQ1lZSHBqU3NVeXVsRDhyV19ab1F6Qmtzek5CTUZoUG5YbUc5OXNjYjI5Zw?oc=5",
+     "time": "2026-12-08T11:11+09:00"
+    },
+    {
+     "title": "[장중수급포착] 레이크머티리얼즈, 외국인/기관 동시 순매수… 주가 +5.45%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lM1FmNWRxUlVCanNLUEJjOGlKcFY1a3BSXzgyRzZ3TEJHRFJCaGl2QTFiTG9hTjUzb0lRUVROMkZDSlFiRDZzbnZmS1FZRGwxeUJVbEZQalZxNEFB?oc=5",
+     "time": "2026-12-08T10:17+09:00"
+    },
+    {
+     "title": "[장중수급포착] 현대퓨처넷, 외국인/기관 동시 순매수… 주가 +3.53%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6SWpZSFMtVVlJanotSW1XRFFuci1pNzdRaFRIcVJtLUk2Ukw2SnRzenVBWmRzMWJoNWsyeXFpdEVCYzF0TVBuNmFDUkNXOFlEcGUyTDhEQXFIa0FO?oc=5",
+     "time": "2026-12-08T10:17+09:00"
+    },
+    {
+     "title": "[장중수급포착] 에이플러스에셋, 외국인/기관 동시 순매수… 주가 +2.39%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZLURJN1ZLdWJJZC1GX0xDbTVZT1QxN2xiVFJ0djNKRFRyZXFsRE4xN19fbEpuOTJOZ0tudjRpZ1MyU3J5cVBuWnFBUTE2LUoxRzZIRjZGOGlBWEdM?oc=5",
+     "time": "2026-12-08T10:17+09:00"
+    },
+    {
+     "title": "[장중수급포착] 오리온홀딩스, 외국인/기관 동시 순매수… 주가 +8.51%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByb1g1eUVFN1VzZVRhTkdpd1FQRy1Jc0NkS0JqN3VJd0VlcmlZUHVnTVQ5QldqS0lvRHY0SzFUci1UYVl4Y0kybGpZMWpwcl84VnNfVDBjYVhTdk9k?oc=5",
+     "time": "2026-12-08T10:17+09:00"
+    },
+    {
+     "title": "[장중수급포착] 하림지주, 외국인/기관 동시 순매수… 주가 +3.67%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrRVB3Q005REdoaXotX3B1U3ZQamtHY0dJNjhvNG9vN2VtQmNYQ2FwX09JejNhVDZOWks4SHJ4emRsNy15V211NktkcmoweV9UcTFpR0p0bzMzR0ox?oc=5",
+     "time": "2026-12-08T10:17+09:00"
+    },
+    {
+     "title": "[장중수급포착] 한일시멘트, 외국인/기관 동시 순매수… 주가 +3.86%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fQktFVHhwZ09BWDJSaGZfRUZoZzRHWEpUTmZjUWNOd05mdWQyR2lnOTBzbVo4ZmlfMkpIQlgyUmJPT2ZJeW9tYU9GazJ6MTdEVkU2QmRzYXNmeHR6?oc=5",
+     "time": "2026-12-08T10:17+09:00"
+    },
+    {
+     "title": "[장중수급포착] 포스코퓨처엠, 외국인/기관 동시 순매수… 주가 +4.93%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YWENObnlfMXQ1UWRDaWRyU3pNb3lRLUJOelNNNnhIbnhsU3YwM3BWQkxTYVBJY0tiWTR0R2ZrdkMyX2l1NDZlS2tEYXYyNlBDRUNmRW44MENOT3At?oc=5",
+     "time": "2026-12-08T10:17+09:00"
+    },
+    {
+     "title": "AI산업 불안 재점화…삼전닉스 내림세에 코스피 1%대 하락[개장시황]",
+     "source": "뉴스1",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wNF9VQm1jZWNVM1paQlRkakYxMmk2cVY4WHpicE0tWmh6LW1MRXBnTFcyMWtBdHlQNjhaR2xDV2lGYkxIckVwR1RReTAwTW95NHJSeURaOTU2aVk?oc=5",
+     "time": "2026-12-08T09:20+09:00"
+    }
+   ]
+  },
+  "close": {
+   "slot": "close",
+   "label": "18:00 한국장 마감",
+   "collected_at": "2026-12-08T19:02+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5328.41,
+     "chg": 2.0,
+     "date": "2026-12-08"
+    },
+    {
+     "name": "코스닥",
+     "value": 729.53,
+     "chg": 3.15,
+     "date": "2026-12-08"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1320.63,
+     "chg": 0.36,
+     "date": "2026-12-08"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "[포토] 코스피 2% 반등 마감…코스닥도 3%대 상승",
+     "source": "파이낸스투데이",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UZ2lKOFdpTlUzbzNNQTVRZ3p2Z3Y3eXlRS2hKREQtVzJqenk4dThiQWdKalNzaWxjSnlRWW00c1hvclNKOElOQVNxX2RoTE1mZXV2eFFsd0Z4OWItSkgycHhvd3p3c05GSy04VQ?oc=5",
+     "time": "2026-12-08T18:30+09:00"
+    },
+    {
+     "title": "[인도 특징주] 타타손즈 IPO, 印 사상 최대 규모 기대...그룹 계열사 지분 매각 추진",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WSTlxbkVSSnU5LWVkQkdfYVF6MUZ1T2FKV1BTY0hVRGRHRURLWkFOdjlza1VpVkRNeUtraVlfd29TVkhJZTBBRmZsU0NQN2dRYmZURGNTNXpzbGpV?oc=5",
+     "time": "2026-12-08T18:13+09:00"
+    },
+    {
+     "title": "[특징주] 코오롱티슈진, 美 3상 두 차례 연속 실패에 하한가…개발비·CB 부담 확대",
+     "source": "바이오타임즈",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OUUs5QzlzOC1ZZ3FPNWRxS2VlM1dfM19OaW5vLWhEWGhwNnNhTC1XbHRNMTJXWXB2MDNsZGN4cGJoazZ0MU9kcEpENkdsY3g0VV9qWVZ4MGVNWTE4bzZ4UGVjQVBoN1VrNGVNYQ?oc=5",
+     "time": "2026-12-08T18:10+09:00"
+    },
+    {
+     "title": "[마감시황] 코스피·코스닥 동반 상승...코스피 5300선 회복",
+     "source": "한양경제",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GNU9vOFFoQUxmbHFhUWxJSW01N1BMUEhUQ0Q5Nm1sbjRBcE1KcTR4REpqYWVmTFRBNmtEUi1sSmNvdG5UV3A3NnJUek1VLXBVTVNwLXhhSlBLc3FvaHJVMVFfQ21QVm10LVhjdVlNOVNmZw?oc=5",
+     "time": "2026-12-08T17:50+09:00"
+    },
+    {
+     "title": "[마감시황] 코스피, 장중 200p 넘게 반등... 철강·이차전지 강세에 5300선 회복",
+     "source": "시장경제신문",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxTzg1R0ZyeE5vRWRsQm5QTHR1b1RPeDlzTF9ycEN4VlYtUWJHS09VTGZSYnREcktTQnVtbGQ5d296SEptaHoxS0V2ek5HWG0xeTZDakJGSHQ2UHhJX1FZbHhybzRIZkRqdTRZZEtTdzA?oc=5",
+     "time": "2026-12-08T17:45+09:00"
+    },
+    {
+     "title": "[마감] 코스피, 비반도체 순환매에 2.00% 상승…5300선 회복 By 알파경제 alphabiz",
+     "source": "Investing.com 한국어",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xZm5Md1NnNkdyelIwcGgzUjR6UDlZRHlkZWMxZ2xISGc0U1VtUkUxMHo3SERlQ0xmNHhFR2JVb1AyMENEOVQtZjdETU9kLVJvOGtBNGpZMFh3eWZwNWJMNEp6WjROMlQ2TC15Wm9pU1o?oc=5",
+     "time": "2026-12-08T17:26+09:00"
+    },
+    {
+     "title": "코스피, 장 초반 2% 하락 딛고 5328 마감",
+     "source": "코리아리포트",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzX2QxRjZUc1RDcnZuWnlhVjk5UGt0WEJqWXN4cF9EMVpDX0syYmFEQ3IySUNjQXdQMEpIcWxDQTdYVGZnZ21NR1pjR1BGV1FQSlZoZTlzSnEzTHlzanZoZmsxWUNicjZpU1pReGRVWDU?oc=5",
+     "time": "2026-12-08T17:21+09:00"
+    },
+    {
+     "title": "[인도 특징주] 블루칩, RBI 금리 인상 이후 반등세 이어간다",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YMXpKWGpfeWNXMFpwbXlPVnNmT0hSNExFQnl4dTEyS01JYjdvQkFzb29wQ0tTaFp1YXVoMDdXZ3VGSTRTS2lzellCVEx4R1VkU0hDNlg4SzBjc1hG?oc=5",
+     "time": "2026-12-08T17:18+09:00"
+    },
+    {
+     "title": "톱텐 모두 오른 코스피, 2% 상승한 5328.41 마감...코스닥도 3% ↑",
+     "source": "오피니언뉴스",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxOVo2U0pfTGdFb2F2S3pLaVpHU0JGZGtld0ExOG83ZlB4bks0ZWRma05ZSzk2WVVXMmpTWm45RjV3eEtzLWJWRnZucHJtTlJuajFzWnNoRldGX3YxTnJnM0E0RmJVcjhmQnNwRnhDQXc?oc=5",
+     "time": "2026-12-08T17:17+09:00"
+    },
+    {
+     "title": "[마감 시황] 코스피, 美 기술주 급락에도 2% 상승…외국인 1조원 순매도에 반등 지속성은 '미지수'",
+     "source": "폴리뉴스 Polinews",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55X1cwMWV6R3hqaTdPSkV6bmR4U3BRUTNnYkN4bUhFb2ZWLUhUWmRqWENza0RhdDdCT1ozcUFSTDFCQ01QdUJyamJNS0wwVGRyZzlSMUphR2NzYWkwczhiT0Vqd3RZQWZYV1Z3blpR?oc=5",
+     "time": "2026-12-08T17:08+09:00"
+    },
+    {
+     "title": "[마감시황] 코스피 2% 반등…기관 매수에 비반도체 순환매",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSbXN1M2Y3M0lwM1VsUGk4THRQbVhVcnVPeVdJZ1k4dEFwR19LeWlMVzB2RUdYckZidTBZWHVLNUJidXhubWRSSm5qYVhCZ0ZvR3EzRjBiNFhIUUQ2RnktVTBBZDRGaTQ?oc=5",
+     "time": "2026-12-08T17:00+09:00"
+    },
+    {
+     "title": "[마감시황]기관 매수에 코스피 5300선 탈환…반도체 숨고르기, 이차전지 급등",
+     "source": "아주경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uLXAyaHVWcE80djYzTVdOYmlxRjZrVlRpNXhZTXI5NkNfeWNhNXI2X2xpWGxkc2ItOEh6QXNQekpqM2FaeXZLY2syYXpDVktEU2tlb3lWcFpHd9IBWEFVX3lxTFBkVTU2T3dQajM3RWJRdllrUGstY05DdTcyR1B5ZW8wOXJaVTJFNEk4SmdtSGt3QzZFN2x4NkdyUzVGT1FsVU1SNmN2UWFzRFRDamdqSTVRYzM?oc=5",
+     "time": "2026-12-08T17:00+09:00"
+    },
+    {
+     "title": "외국인 1조원 매도에도 코스피 5328 마감…반도체·이차전지주 반등",
+     "source": "https://www.theconnectmoney.com/",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLdTNXYnJlVXhVbFZvSW9nTjI3RVVZQlpIRnZqSHRrNzhvMnhEYnQ2SFRCM0F2Sm1vRmMzNEdzc25HQlBqVE0yYks3WU9DYlBTVDlDS044V0VFU2E4dnBDOQ?oc=5",
+     "time": "2026-12-08T16:58+09:00"
+    },
+    {
+     "title": "[ETF 특징주] 美 ETF 올해 자금 유입 2조달러 눈앞...반도체·비트코인은 이탈",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0blBObUpWYzBwbHZkRkVnM1FjYTdpS3d2NFZVWEdqclk3N2c2czFkc09nU2N6MHpFWGlWbzZmdWR0UGU3YUE2WVVDV3NiUWJHYjlxU1Izc3JJZDlW?oc=5",
+     "time": "2026-12-08T16:34+09:00"
+    },
+    {
+     "title": "[특징주] 자본시장대전환위 활동 개시에 주주환원 기대감↑…지주사 강세(종합)",
+     "source": "연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MZUwyNWJvTS1Fb0FzSGlOaFM1akR0M1lqWEN5TnkyelZpTFJjaWNPWWwwQzQxZXlJNGg1TXRtTEtEYk5CTGpnU0hIN2ZQYUxlUWhVQlF2ZzZUNGPSAWBBVV95cUxPN0dsdGV4d1RlcEszcm9ScG0wVlE3Z0EtNkktQU5Cand1NDc0Vks2a1EtTzZzWm00U3dxbllLaFpyZDdPWVRPNUx1OHVQSndDaEVpbnczdEl5eFo0VkxEZTk?oc=5",
+     "time": "2026-12-08T16:31+09:00"
+    }
+   ],
+   "strong_sectors": [
+    {
+     "name": "기타 정보 서비스업",
+     "chg": 23.29,
+     "amt": 1573,
+     "top": [
+      "이글루",
+      "KTcs",
+      "KTis"
+     ]
+    },
+    {
+     "name": "컴퓨터 프로그래밍, 시스템 통합 및 관리업",
+     "chg": 14.67,
+     "amt": 10288,
+     "top": [
+      "에스피소프트",
+      "삼성에스디에스",
+      "LG씨엔에스"
+     ]
+    },
+    {
+     "name": "기초 화학물질 제조업",
+     "chg": 9.86,
+     "amt": 3261,
+     "top": [
+      "이수스페셜티케미컬",
+      "원익홀딩스",
+      "LG화학"
+     ]
+    },
+    {
+     "name": "1차 철강 제조업",
+     "chg": 9.5,
+     "amt": 2044,
+     "top": [
+      "POSCO홀딩스",
+      "현대제철",
+      "세아베스틸지주"
+     ]
+    },
+    {
+     "name": "항공기,우주선 및 부품 제조업",
+     "chg": 8.79,
+     "amt": 2421,
+     "top": [
+      "하나에어로",
+      "한화에어로스페이스",
+      "한국항공우주"
+     ]
+    }
+   ],
+   "weak_sectors": [
+    {
+     "name": "의약품 제조업",
+     "chg": -2.0,
+     "amt": 1509,
+     "top": [
+      "한미약품",
+      "삼천당제약",
+      "한올바이오파마"
+     ]
+    },
+    {
+     "name": "기초 의약물질 제조업",
+     "chg": -1.79,
+     "amt": 3239,
+     "top": [
+      "펩트론",
+      "삼성바이오로직스",
+      "셀트리온"
+     ]
+    },
+    {
+     "name": "소프트웨어 개발 및 공급업",
+     "chg": 1.14,
+     "amt": 17238,
+     "top": [
+      "한국정보인증",
+      "지니언스",
+      "안랩"
+     ]
+    }
+   ],
+   "leaders": [
+    {
+     "name": "SK하이닉스",
+     "code": "000660",
+     "chg": 2.67,
+     "amt": 38901,
+     "industry": "반도체 제조업"
+    },
+    {
+     "name": "삼성전자",
+     "code": "005930",
+     "chg": 0.81,
+     "amt": 22468,
+     "industry": "통신 및 방송 장비 제조업"
+    },
+    {
+     "name": "삼성전기",
+     "code": "009150",
+     "chg": 0.94,
+     "amt": 6605,
+     "industry": "전자부품 제조업"
+    },
+    {
+     "name": "SK스퀘어",
+     "code": "402340",
+     "chg": 0.52,
+     "amt": 3664,
+     "industry": "기타 금융업"
+    },
+    {
+     "name": "한국정보인증",
+     "code": "053300",
+     "chg": 0.46,
+     "amt": 3636,
+     "industry": "소프트웨어 개발 및 공급업"
+    },
+    {
+     "name": "에스피소프트",
+     "code": "443670",
+     "chg": 29.95,
+     "amt": 3408,
+     "industry": "컴퓨터 프로그래밍, 시스템 통합 및 관리업"
+    },
+    {
+     "name": "에이엘로봇",
+     "code": "471800",
+     "chg": 21.95,
+     "amt": 2873,
+     "industry": "특수 목적용 기계 제조업"
+    },
+    {
+     "name": "삼성에스디에스",
+     "code": "018260",
+     "chg": 6.49,
+     "amt": 2548,
+     "industry": "컴퓨터 프로그래밍, 시스템 통합 및 관리업"
+    },
+    {
+     "name": "LG씨엔에스",
+     "code": "064400",
+     "chg": 4.65,
+     "amt": 2299,
+     "industry": "컴퓨터 프로그래밍, 시스템 통합 및 관리업"
+    },
+    {
+     "name": "삼성SDI",
+     "code": "006400",
+     "chg": 7.13,
+     "amt": 2223,
+     "industry": "일차전지 및 이차전지 제조업"
+    }
+   ],
+   "hot": [
+    {
+     "name": "에스피소프트",
+     "code": "443670",
+     "chg": 29.95,
+     "amt": 3408,
+     "industry": "컴퓨터 프로그래밍, 시스템 통합 및 관리업"
+    },
+    {
+     "name": "에이엘로봇",
+     "code": "471800",
+     "chg": 21.95,
+     "amt": 2873,
+     "industry": "특수 목적용 기계 제조업"
+    },
+    {
+     "name": "삼성에스디에스",
+     "code": "018260",
+     "chg": 6.49,
+     "amt": 2548,
+     "industry": "컴퓨터 프로그래밍, 시스템 통합 및 관리업"
+    },
+    {
+     "name": "삼성SDI",
+     "code": "006400",
+     "chg": 7.13,
+     "amt": 2223,
+     "industry": "일차전지 및 이차전지 제조업"
+    },
+    {
+     "name": "주성엔지니어링",
+     "code": "036930",
+     "chg": 6.25,
+     "amt": 1656,
+     "industry": "특수 목적용 기계 제조업"
+    },
+    {
+     "name": "삼성물산",
+     "code": "028260",
+     "chg": 6.08,
+     "amt": 1511,
+     "industry": "기타 전문 도매업"
+    },
+    {
+     "name": "POSCO홀딩스",
+     "code": "005490",
+     "chg": 8.43,
+     "amt": 1452,
+     "industry": "1차 철강 제조업"
+    },
+    {
+     "name": "LG에너지솔루션",
+     "code": "373220",
+     "chg": 7.45,
+     "amt": 1301,
+     "industry": "일차전지 및 이차전지 제조업"
+    }
+   ],
+   "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
+  }
+ }
+}
