@@ -172,13 +172,12 @@ html{scroll-behavior:smooth} section.card{scroll-margin-top:100px}
 .ftitle{font-weight:800;font-size:15px;margin:2px 0 8px;color:var(--text)} .ftitle small{font-weight:400;font-size:12px;color:var(--muted);margin-left:6px}
 .fhead{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px} .fhead .ftitle{margin:2px 0}
 .fseg span{font-size:12px;padding:4px 10px}
-.frows{border:1px solid #ffd59e;border-radius:14px;background:#fffaf2;margin-bottom:16px;overflow:hidden}
-.frow{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-top:1px solid #ffe7c4} .frow:first-child{border-top:0}
-.fr-sec{flex:0 0 92px;font-size:13px;font-weight:700;color:var(--text);padding-top:3px;word-break:keep-all} .fr-sec b{color:#ff8a00;margin-left:4px}
-@media(min-width:700px){.fr-sec{flex-basis:130px}}
-.fr-list{flex:1;display:flex;flex-wrap:wrap;gap:6px;min-width:0}
-.fr-it{display:inline-flex;align-items:center;gap:5px;background:#fff;border:1px solid var(--line);border-radius:9px;padding:4px 8px;font-size:13px;cursor:pointer;white-space:nowrap}
-.fr-it:hover{border-color:#ff8a00} .fr-nm{font-weight:600} .fr-k{font-size:11.5px;font-weight:700}
+.frows{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin-bottom:16px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.frow{flex:0 0 auto;min-width:132px;background:#fffaf2;border:1px solid #ffd59e;border-radius:14px;padding:9px 10px;display:flex;flex-direction:column;gap:6px}
+.fr-sec{font-size:13px;font-weight:700;color:var(--text);white-space:nowrap;padding:0 2px 5px;border-bottom:1px solid #ffe7c4} .fr-sec b{color:#ff8a00;margin-left:4px}
+.fr-list{display:flex;flex-direction:column;gap:6px}
+.fr-it{display:flex;flex-direction:column;gap:1px;background:#fff;border:1px solid var(--line);border-radius:9px;padding:6px 8px;font-size:13px;cursor:pointer;white-space:nowrap}
+.fr-it:hover{border-color:#ff8a00} .fr-nm{font-weight:600} .fr-it b{font-size:12.5px} .fr-k{font-size:11.5px;font-weight:700}
 .focus{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;margin-bottom:16px}
 .fcard{background:#fffaf2;border:1px solid #ffd59e;border-radius:14px;padding:11px 12px;cursor:pointer;min-width:0}
 .fcard:hover{border-color:#ff8a00}
