@@ -66,6 +66,19 @@ git push
 ```
 처음 push 때 GitHub 로그인 창이 뜨면 로그인. 1~2분 뒤 사이트 새로고침.
 
+## 7. 한 번에 하기: `run_flows.bat` (5번·6번 자동)
+프로젝트 폴더의 `run_flows.bat`을 **더블클릭**하면 git pull → 수급 받기 → `data/flows.json`만 올리기를 한 번에 한다.
+- 기록은 `data/logs/flows_날짜.log` (GitHub에 안 올라감)
+- 6번의 `git config` 두 줄과 첫 GitHub 로그인은 미리 해 둬야 한다
+
+### 평일 저녁 자동 실행 (작업 스케줄러)
+PowerShell에 한 줄 (시각·폴더는 바꿔서). 그 시각에 PC가 켜져 있고 로그인돼 있어야 돈다:
+```
+schtasks /create /tn "my-stock 수급" /tr "\"E:\gyb\my-stock\run_flows.bat\" auto" /sc weekly /d MON,TUE,WED,THU,FRI /st 18:30
+```
+- 지금 바로 한 번 시험: `schtasks /run /tn "my-stock 수급"`
+- 끄기: `schtasks /delete /tn "my-stock 수급" /f`
+
 ## 오류가 나면
 - "IP가 토스에 등록되지 않았어요" → 0번 다시
 - "토스 키가 맞지 않거나 토큰이 만료됐어요" → `.env` 값 앞뒤 공백 확인, 최신 재발급 값인지 확인
