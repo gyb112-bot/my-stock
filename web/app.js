@@ -6,7 +6,8 @@ const state = {
   mkt: localStorage.getItem("mkt") || "전체", filter: "전체", sort: localStorage.getItem("sort") || "기본",
   tab: localStorage.getItem("tab") || "관심",
   board: localStorage.getItem("board") || "전체", boardMore: {},
-  focusView: localStorage.getItem("focusView") || "섹터별", charts: null, chartsLoading: false,
+  focusView: localStorage.getItem("focusView") || "섹터별",
+  flowSpan: localStorage.getItem("flowSpan") || "5일", charts: null, chartsLoading: false,
 };
 const bigWon = v => v == null ? "—" : v >= 1e12 ? `${(v / 1e12).toLocaleString("ko-KR", { maximumFractionDigits: v >= 1e14 ? 0 : 1 })}조` : `${Math.round(v / 1e8).toLocaleString("ko-KR")}억`;
 const firstSentence = t => (t || "").split(/(?<=\.)\s/)[0];
@@ -552,7 +553,105 @@ function recentDays(n) {
   for (let i = n - 1; i >= 0; i--) out.push(new Date(t - i * 86400e3).toISOString().slice(0, 10));
   return out;
 }
-function drawAll() { drawTop(); drawBoard(); drawDates(); drawBrief(); drawList(); drawGuide(); drawScore(); drawNotes(); }
+
+// ── 섹터 흐름: 돈이 들어오는/빠지는 섹터, 대장주가 먼저 움직이는지 ─────────────
+// 추천이 아니라 '어느 섹터가 요즘 강한지'를 한눈에 보는 표. 숫자는 모두 자료에서 계산.
+const FLOW_RULE = {   // 기간별 기준 (%·%p). 오늘은 작게, 20일은 크게
+  "오늘": { big: 2, gap: 2, rel: 1 }, "5일": { big: 3, gap: 3, rel: 2 }, "20일": { big: 6, gap: 6, rel: 4 },
+  breadthIn: 0.6, breadthOut: 0.4,   // 20일선 위 종목 비율
+};
+// 대장주는 같은 시장 안에서 정한다 (국내끼리, 미국끼리). 미국·한국은 장 시간이 달라 섞어 비교하면 틀린다
+function leadState(L, F, R) {
+  if (F == null) return null;
+  if (L >= R.big && L - F >= R.gap) return "대장주 먼저 출발";
+  if (L >= R.big && F >= R.big) return "함께 오르는 중";
+  if (F >= R.big && L - F <= -R.gap) return "작은 종목이 먼저";
+  if (L <= -R.big && L - F <= -R.gap) return "대장주 먼저 하락";
+  if (L <= -R.big && F <= -R.big) return "함께 내리는 중";
+  return "잠잠";
+}
+const LEAD_ORDER = ["대장주 먼저 출발", "대장주 먼저 하락", "작은 종목이 먼저", "함께 오르는 중", "함께 내리는 중", "잠잠"];
+function sectorFlows(span) {
+  const key = span === "오늘" ? "chg" : span === "20일" ? "chg20" : "chg5";
+  const R = FLOW_RULE[span] || FLOW_RULE["5일"];
+  const byT = Object.fromEntries((state.latest?.stocks || []).map(s => [s.ticker, s]));
+  const avg = a => { const v = a.filter(x => x != null && isFinite(x)); return v.length ? v.reduce((p, q) => p + q, 0) / v.length : null; };
+  const allRet = avg((state.latest?.stocks || []).filter(s => s.stats).map(s => s.stats[key]));
+  return { allRet, key, R, rows: (state.latest?.sectors || []).map(sec => {
+    const ss = sec.tickers.map(t => byT[t]).filter(s => s?.stats && s.stats[key] != null);
+    if (!ss.length) return null;
+    const groups = ["KR", "US"].map(mk => {
+      const g = ss.filter(s => s.market === mk).sort((a, b) => (b.marcap || 0) - (a.marcap || 0));
+      if (!g.length) return null;
+      const leader = g[0], rest = g.slice(1);
+      const L = leader.stats[key], F = rest.length ? avg(rest.map(s => s.stats[key])) : null;
+      return { mk, leader, rest, L, F, state: leadState(L, F, R) };
+    }).filter(Boolean);
+    const states = groups.map(g => g.state).filter(Boolean);
+    const lead = LEAD_ORDER.find(x => states.includes(x)) || "비교 불가";
+    const leadMk = groups.find(g => g.state === lead)?.mk;
+    const ret = avg(ss.map(s => s.stats[key]));
+    const above = ss.filter(s => (s.stats.ma?.gap20 ?? 0) > 0).length;
+    // 국내 종목 외국인+기관 5일 순매수 (주식 수 × 오늘 가격 ≈ 금액, 억원)
+    let money = null, nMoney = 0;
+    for (const s of ss) {
+      const f = flowOf(s);
+      if (s.market !== "KR" || !f?.["외국인"] || !f?.["기관"]) continue;
+      money = (money || 0) + ((f["외국인"].sum5 || 0) + (f["기관"].sum5 || 0)) * s.stats.price / 1e8; nMoney++;
+    }
+    const rel = allRet == null ? null : ret - allRet, breadth = above / ss.length;
+    const hasFlow = nMoney >= 1;
+    let money_state = "중립";
+    if (rel != null && rel >= R.rel && breadth >= FLOW_RULE.breadthIn) money_state = !hasFlow || money >= 0 ? "돈 들어오는 중" : "강세 · 외인·기관은 매도";
+    else if (rel != null && rel <= -R.rel && breadth <= FLOW_RULE.breadthOut) money_state = !hasFlow || money <= 0 ? "돈 빠지는 중" : "약세 · 외인·기관은 매수";
+    return { name: sec.name, n: ss.length, ret, rel, above, breadth, groups, lead, leadMk, money, nMoney, money_state };
+  }).filter(Boolean) };
+}
+function drawFlow() {
+  if (!$("flow")) return;
+  const spans = ["오늘", "5일", "20일"];
+  if (!spans.includes(state.flowSpan)) state.flowSpan = "5일";
+  $("flow-seg").innerHTML = spans.map(k => `<span class="${k === state.flowSpan ? "on" : ""}">${k}</span>`).join("");
+  document.querySelectorAll("#flow-seg span").forEach(e => e.onclick = () => { state.flowSpan = e.textContent; localStorage.setItem("flowSpan", state.flowSpan); drawFlow(); });
+  const { allRet, rows, key, R } = sectorFlows(state.flowSpan);
+  if (!rows.length) { $("flow").innerHTML = `<div class="bempty">섹터 자료가 없어요.</div>`; return; }
+  rows.sort((a, b) => (b.rel ?? -99) - (a.rel ?? -99));
+  const span = state.flowSpan === "오늘" ? "오늘" : `최근 ${state.flowSpan}`;
+  const fd = state.flows?.collected_at ? ` · 수급 ${state.flows.collected_at.replace("T", " ").slice(5, 16)}` : " · 수급 자료 없음";
+  $("flow-sub").textContent = `${span} 섹터 평균 수익률을 전체 ${(state.latest?.stocks || []).length}종목 평균(${pct(allRet, 1)})과 비교 · 위일수록 강한 섹터${fd} · 추천이 아니라 흐름 요약이에요`;
+  const ins = rows.filter(r => r.money_state === "돈 들어오는 중"), outs = rows.filter(r => r.money_state === "돈 빠지는 중");
+  const leadFirst = rows.filter(r => r.lead === "대장주 먼저 출발");
+  const mkName = m => m === "KR" ? "국내" : "미국";
+  const maxAbs = Math.max(...rows.map(r => Math.abs(r.rel ?? 0)), 1);
+  const nm = list => list.length ? list.map(r => `<b>${esc(r.name)}</b>`).join(" · ") : `<span class="sub" style="margin:0">없음</span>`;
+  let h = `<div class="fl-sum">
+    <div><span class="fl-dot in"></span>돈 들어오는 중 ${nm(ins)}</div>
+    <div><span class="fl-dot out"></span>돈 빠지는 중 ${nm(outs)}</div>
+    <div><span class="fl-dot lead"></span>대장주 먼저 출발 ${nm(leadFirst)}</div></div>`;
+  const leadCls = { "대장주 먼저 출발": "lead", "함께 오르는 중": "in", "작은 종목이 먼저": "mid", "대장주 먼저 하락": "out", "함께 내리는 중": "out", "잠잠": "calm", "비교 불가": "calm" };
+  const moneyCls = { "돈 들어오는 중": "in", "돈 빠지는 중": "out", "강세 · 외인·기관은 매도": "mix", "약세 · 외인·기관은 매수": "mix", "중립": "calm" };
+  const stock = s => `<span class="fl-st" data-t="${esc(s.ticker)}">${esc(s.name)} <b class="${cls(s.stats[key])}">${pct(s.stats[key], 1)}</b></span>`;
+  h += `<div class="fl-rows">` + rows.map(r => {
+    const w = Math.min(50, Math.abs(r.rel ?? 0) / maxAbs * 50);
+    const bar = `<div class="fl-bar"><span class="fl-mid"></span><span class="fl-fill ${(r.rel ?? 0) >= 0 ? "pos" : "neg"}" style="${(r.rel ?? 0) >= 0 ? "left:50%" : `left:${50 - w}%`};width:${w}%"></span></div>`;
+    const money = r.money == null ? "" : ` · 외인+기관 5일 <b class="${cls(r.money)}">${r.money >= 0 ? "+" : ""}${Math.round(r.money).toLocaleString()}억</b>`;
+    return `<div class="fl-row" data-sec="${esc(r.name)}">
+      <div class="fl-top"><span class="fl-name">${esc(r.name)}</span><span class="fl-tag ${moneyCls[r.money_state]}">${esc(r.money_state)}</span>${r.lead === "잠잠" || r.lead === "비교 불가" ? "" : `<span class="fl-tag ${leadCls[r.lead]}">${r.leadMk && r.groups.length > 1 ? mkName(r.leadMk) + " " : ""}${esc(r.lead)}</span>`}<span class="fl-ret ${cls(r.ret)}">${pct(r.ret, 1)}</span></div>
+      ${bar}
+      <div class="fl-meta">전체보다 <b class="${cls(r.rel)}">${r.rel >= 0 ? "+" : ""}${(r.rel ?? 0).toFixed(1)}%p</b> · 20일선 위 ${r.above}/${r.n}${money}</div>
+      ${r.groups.map(g => `<div class="fl-lead"><span class="fl-lab">${r.groups.length > 1 ? mkName(g.mk) + " " : ""}대장</span>${stock(g.leader)}${g.rest.length ? `<span class="fl-lab">나머지 ${g.rest.length}개 평균</span><b class="${cls(g.F)}">${pct(g.F, 1)}</b>` : ""}</div>`).join("")}
+    </div>`;
+  }).join("") + `</div>`;
+  h += `<div class="bfoot">대장 = 같은 시장(국내끼리·미국끼리) 안 시가총액 1위 · '대장주 먼저 출발' = ${state.flowSpan} 동안 대장이 ${R.big}% 이상 오르고 나머지 평균보다 ${R.gap}%p 이상 앞섬 · '돈 들어오는 중' = 섹터 평균이 전체보다 ${R.rel}%p 이상 강하고 20일선 위 종목이 ${FLOW_RULE.breadthIn * 100}% 이상이며, 국내 종목의 외인+기관 5일 순매수가 마이너스가 아님 · 외인+기관 금액은 순매수 주식 수 × 오늘 가격으로 낸 대략값 · 미국 종목은 날짜가 하루 늦어요 · 섹터를 누르면 아래 종목 목록이 열려요</div>`;
+  $("flow").innerHTML = h;
+  document.querySelectorAll("#flow .fl-st").forEach(e => e.onclick = ev => { ev.stopPropagation(); openStock(e.dataset.t); });
+  document.querySelectorAll("#flow .fl-row").forEach(e => e.onclick = () => {
+    state.tab = e.dataset.sec; state.open = null; state.filter = "전체"; localStorage.setItem("tab", state.tab); drawList();
+    $("sec-list").scrollIntoView({ block: "start", behavior: "smooth" });
+  });
+}
+
+function drawAll() { drawTop(); drawBoard(); drawFlow(); drawDates(); drawBrief(); drawList(); drawGuide(); drawScore(); drawNotes(); }
 (async function init() {
   [state.latest, state.index, state.score, state.flows] = await Promise.all([getJSON("../data/latest.json"), getJSON("../data/index.json"), getJSON("../data/score.json"), getJSON("../data/flows.json")]);
   if (!state.latest) { document.querySelector(".wrap").innerHTML = `<section class="card"><h2>자료가 아직 없어요</h2><p class="sub">GitHub 자동 수집이 한 번 돌면 채워져요.</p></section>`; return; }

@@ -299,13 +299,15 @@ def collect_watchlist():
     except Exception as e:
         notes.append(f"회사 홈페이지 목록 못 받음: {type(e).__name__}")
     caps, usdkrw = market_caps(notes)
+    # 시가총액을 못 받은 종목은 지난번 값을 쓴다 (대장주 판단이 하루하루 흔들리지 않게)
+    prev_caps = {s["ticker"]: s.get("marcap") for s in (load(DATA / "latest.json", {}) or {}).get("stocks", [])}
     charts = {}
 
     def one(w):
         item = {k: w[k] for k in ("name", "ticker", "market")}
         item["notes"] = []
         item["about"] = ABOUT.get(w["ticker"], "")
-        item["marcap"] = caps.get(w["ticker"])
+        item["marcap"] = caps.get(w["ticker"]) or prev_caps.get(w["ticker"])
         try:
             df = daily(w["ticker"])
             item["stats"] = stock_stats(df)
