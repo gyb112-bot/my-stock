@@ -72,12 +72,12 @@ git push
 - 6번의 `git config` 두 줄과 첫 GitHub 로그인은 미리 해 둬야 한다
 
 ### 평일 저녁 자동 실행 (작업 스케줄러)
-PowerShell에 한 줄 (시각·폴더는 바꿔서). 그 시각에 PC가 켜져 있고 로그인돼 있어야 돈다:
+PowerShell에 한 줄 (시각·폴더는 바꿔서, 폴더 경로에 띄어쓰기가 없어야 함). 그 시각에 PC가 켜져 있고 로그인돼 있어야 돈다:
 ```
-schtasks /create /tn "my-stock 수급" /tr "\"E:\gyb\my-stock\run_flows.bat\" auto" /sc weekly /d MON,TUE,WED,THU,FRI /st 18:30
+schtasks /create /tn "my-stock-flows" /tr "E:\gyb\my-stock\run_flows.bat auto" /sc weekly /d MON,TUE,WED,THU,FRI /st 18:30
 ```
-- 지금 바로 한 번 시험: `schtasks /run /tn "my-stock 수급"`
-- 끄기: `schtasks /delete /tn "my-stock 수급" /f`
+- 지금 바로 한 번 시험: `schtasks /run /tn "my-stock-flows"`
+- 끄기: `schtasks /delete /tn "my-stock-flows" /f`
 
 ## 오류가 나면
 - "IP가 토스에 등록되지 않았어요" → 0번 다시
