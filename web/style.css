@@ -170,6 +170,11 @@ html{scroll-behavior:smooth} section.card{scroll-margin-top:100px}
 @keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.mq-in,.led{animation:none}}
 .ftitle{font-weight:800;font-size:15px;margin:2px 0 8px;color:var(--text)} .ftitle small{font-weight:400;font-size:12px;color:var(--muted);margin-left:6px}
+.fhead{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px} .fhead .ftitle{margin:2px 0}
+.fseg span{font-size:12px;padding:4px 10px}
+.fsecsum{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px} .fsecsum span{font-size:12px;background:#fff3e0;color:#b45309;border-radius:999px;padding:3px 9px} .fsecsum b{margin-left:2px}
+.fsec-h{font-size:13px;font-weight:700;color:var(--text);margin:2px 0 6px;padding-left:8px;border-left:3px solid #ff8a00} .fsec-h b{color:#ff8a00;margin-left:4px}
+.fsec .focus{margin-bottom:12px}
 .focus{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;margin-bottom:16px}
 .fcard{background:#fffaf2;border:1px solid #ffd59e;border-radius:14px;padding:11px 12px;cursor:pointer;min-width:0}
 .fcard:hover{border-color:#ff8a00}

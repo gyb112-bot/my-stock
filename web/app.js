@@ -5,7 +5,8 @@ const state = {
   date: null, slot: null, open: null, allNews: false,
   mkt: localStorage.getItem("mkt") || "전체", filter: "전체", sort: localStorage.getItem("sort") || "기본",
   tab: localStorage.getItem("tab") || "관심",
-  board: localStorage.getItem("board") || "전체", boardMore: {}, charts: null, chartsLoading: false,
+  board: localStorage.getItem("board") || "전체", boardMore: {},
+  focusView: localStorage.getItem("focusView") || "섹터별", charts: null, chartsLoading: false,
 };
 const bigWon = v => v == null ? "—" : v >= 1e12 ? `${(v / 1e12).toLocaleString("ko-KR", { maximumFractionDigits: v >= 1e14 ? 0 : 1 })}조` : `${Math.round(v / 1e8).toLocaleString("ko-KR")}억`;
 const firstSentence = t => (t || "").split(/(?<=\.)\s/)[0];
@@ -210,13 +211,34 @@ function drawBoard() {
   const mqHTML = mq.map(x => `<span>${MA_INFO[maOf(x.s).kind].icon} ${esc(x.s.name)} ${chgB(x.s)} ${esc(maOf(x.s).kind)}</span>`).join("");
   $("board-marquee").innerHTML = mq.length ? `<div class="mq-in">${mqHTML}${mqHTML}</div>` : "";
 
-  let h = `<div class="ftitle">🔥 오늘 집중 <small>이평선 + 수급·거래량이 같은 방향</small></div>`;
-  h += focus.length ? `<div class="focus">${focus.map(x => {
+  const fcard = x => {
     const m = maOf(x.s);
     return `<div class="fcard" data-t="${esc(x.s.ticker)}"><div class="fc-top"><span class="fc-nm">${esc(x.s.name)}</span>${chgB(x.s)}</div>
       <div class="fc-kind k-${MA_INFO[m.kind].tone}">${MA_INFO[m.kind].icon} ${esc(m.kind)}</div>
       <div class="fc-why">${esc(m.why)}</div>${x.why.length ? `<div class="fc-tags">${x.why.map(w => `<span>${esc(w)}</span>`).join("")}</div>` : ""}</div>`;
-  }).join("")}</div>` : `<div class="bempty">오늘은 여러 신호가 함께 맞는 종목이 없어요. 아래 분류를 보세요.</div>`;
+  };
+  const views = ["섹터별", "점수순"];
+  if (!views.includes(state.focusView)) state.focusView = "섹터별";
+  let h = `<div class="fhead"><div class="ftitle">🔥 오늘 집중 <small>이평선 + 수급·거래량이 같은 방향</small></div>` +
+    `<div class="seg fseg" id="focus-seg">${views.map(k => `<span class="${k === state.focusView ? "on" : ""}">${k}</span>`).join("")}</div></div>`;
+  if (!focus.length) {
+    h += `<div class="bempty">오늘은 여러 신호가 함께 맞는 종목이 없어요. 아래 분류를 보세요.</div>`;
+  } else if (state.focusView === "점수순") {
+    h += `<div class="focus">${focus.map(fcard).join("")}</div>`;
+  } else {
+    // 섹터별: 3점 이상 전부를 첫 번째 섹터로 묶는다 (한 종목은 한 번만). 종목 많은 섹터부터
+    const secs = state.latest?.sectors || [];
+    const secOf = t => secs.find(x => x.tickers.includes(t))?.name || "기타";
+    const groups = new Map();
+    scored.filter(x => x.score >= 3).sort(byScore).forEach(x => {
+      const k = secOf(x.s.ticker);
+      if (!groups.has(k)) groups.set(k, []);
+      groups.get(k).push(x);
+    });
+    const order = [...groups.entries()].sort((a, b) => b[1].length - a[1].length || b[1][0].score - a[1][0].score);
+    h += `<div class="fsecsum">${order.map(([k, l]) => `<span>${esc(k)} <b>${l.length}</b></span>`).join("")}</div>`;
+    h += order.map(([k, l]) => `<div class="fsec"><div class="fsec-h">${esc(k)} <b>${l.length}</b></div><div class="focus">${l.map(fcard).join("")}</div></div>`).join("");
+  }
 
   h += `<div class="bgrid">` + BOARD_KINDS.map(k => {
     const list = scored.filter(x => maOf(x.s).kind === k).sort(byScore);
@@ -233,6 +255,7 @@ function drawBoard() {
   h += `<div class="bfoot">방향이 섞인 ${nMix}종목은 뺐어요 · 누르면 아래 종목 상세가 열려요 · 분류 뜻은 '읽는 법'</div>`;
   $("board").innerHTML = h;
   document.querySelectorAll("#board .fcard, #board .brow").forEach(e => e.onclick = () => openStock(e.dataset.t));
+  document.querySelectorAll("#focus-seg span").forEach(e => e.onclick = () => { state.focusView = e.textContent; localStorage.setItem("focusView", state.focusView); drawBoard(); });
   document.querySelectorAll("#board .bmore").forEach(e => e.onclick = () => { state.boardMore[e.dataset.k] = !state.boardMore[e.dataset.k]; drawBoard(); });
 }
 // 전광판에서 누른 종목을 아래 목록에서 펼친다
