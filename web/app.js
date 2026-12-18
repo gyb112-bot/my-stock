@@ -9,7 +9,7 @@ const state = {
   focusView: localStorage.getItem("focusView") || "섹터별",
   flowSpan: localStorage.getItem("flowSpan") || "5일",
   flowView: localStorage.getItem("flowView") || "지도", mapMkt: localStorage.getItem("mapMkt") || "국내",
-  mapSize: localStorage.getItem("mapSize") || "시총", charts: null, chartsLoading: false,
+  mapSize: localStorage.getItem("mapSize") || "시총", mapWhat: localStorage.getItem("mapWhat") || "돈의 양", charts: null, chartsLoading: false,
 };
 const bigWon = v => v == null ? "—" : v >= 1e12 ? `${(v / 1e12).toLocaleString("ko-KR", { maximumFractionDigits: v >= 1e14 ? 0 : 1 })}조` : `${Math.round(v / 1e8).toLocaleString("ko-KR")}억`;
 const firstSentence = t => (t || "").split(/(?<=\.)\s/)[0];
@@ -680,6 +680,92 @@ function drawMap(key) {
   });
 }
 
+// ── 돈의 양: 거래대금(얼마나 거래됐나) + 외인·기관 순매수 금액(들어왔나 빠졌나) — 국내만 ──
+const won2 = v => { if (v == null || !isFinite(v)) return "—"; const a = Math.abs(v), sg = v < 0 ? "-" : "";
+  return a >= 1e12 ? sg + (a / 1e12).toFixed(a >= 1e13 ? 0 : 1) + "조" : sg + Math.round(a / 1e8).toLocaleString() + "억"; };
+const sgnWon = v => (v > 0 ? "+" : "") + won2(v);
+function moneyOf(s, span) {   // 한 종목의 기간 거래대금·평소·외인기관 순매수(원)
+  const n = span === "오늘" ? 1 : span === "20일" ? 20 : 5, fdays = span === "오늘" ? 1 : span === "20일" ? 10 : 5;
+  const a = s.stats?.amt, amt = a?.["d" + n], base = a?.["b" + n] != null ? a["b" + n] * n : null;
+  const days = (flowOf(s)?.days || []).slice(0, fdays);
+  const ok = days.length && days.some(d => d["외국인"] != null || d["기관"] != null);
+  const net = ok ? days.reduce((t, d) => t + ((d["외국인"] || 0) + (d["기관"] || 0)) * s.stats.price, 0) : null;
+  return { amt, base, net, fdays: days.length };
+}
+function sectorMoney(span) {
+  const byT = Object.fromEntries((state.latest?.stocks || []).map(s => [s.ticker, s]));
+  const key = span === "오늘" ? "chg" : span === "20일" ? "chg20" : "chg5";
+  const kr = (state.latest?.stocks || []).filter(s => s.market === "KR" && s.stats);
+  const allRet = kr.length ? kr.reduce((t, s) => t + (s.stats[key] ?? 0), 0) / kr.length : 0;
+  let total = 0;
+  const rows = (state.latest?.sectors || []).map(sec => {
+    const ss = sec.tickers.map(t => byT[t]).filter(s => s?.market === "KR" && s.stats);
+    if (!ss.length) return null;
+    const ms = ss.map(s => ({ s, ...moneyOf(s, span) }));
+    const amt = ms.reduce((t, m) => t + (m.amt || 0), 0), base = ms.reduce((t, m) => t + (m.base || 0), 0);
+    const nets = ms.filter(m => m.net != null), net = nets.length ? nets.reduce((t, m) => t + m.net, 0) : null;
+    const ret = ss.reduce((t, s) => t + (s.stats[key] ?? 0), 0) / ss.length;
+    total += amt;
+    return { name: sec.name, ms, amt, base, ratio: base ? amt / base : null, net, ret, rel: ret - allRet };
+  }).filter(r => r && r.amt);
+  rows.forEach(r => { r.share = total ? r.amt / total : 0; });
+  return { rows, total };
+}
+function moneyTag(r) {
+  if (r.net == null) return ["", ""];
+  if (Math.abs(r.net) < r.amt * 0.01) return ["", "거의 그대로"];   // 거래대금의 1% 미만이면 의미 없는 크기
+  const hot = r.ratio != null && r.ratio >= 1.2, cold = r.ratio != null && r.ratio < 0.85;
+  if (r.net > 0 && hot) return ["in", "돈 몰리는 중"];
+  if (r.net > 0 && r.rel <= 0) return ["nx", "값은 아직, 돈이 먼저"];
+  if (r.net > 0) return ["in2", "들어오는 중"];
+  if (r.net < 0 && hot) return ["out", "거래 늘며 빠지는 중"];
+  if (r.net < 0 && cold) return ["out2", "관심 식는 중"];
+  return ["out2", "빠지는 중"];
+}
+function drawMoney(span) {
+  const { rows, total } = sectorMoney(span);
+  const fd = span === "오늘" ? "오늘" : span === "20일" ? "최근 10일" : "최근 5일";
+  const sorted = [...rows].sort((a, b) => (b.net ?? -Infinity) - (a.net ?? -Infinity));
+  const mx = Math.max(1, ...rows.map(r => Math.abs(r.net || 0)));
+  let h = `<div class="mn">`;
+  for (const r of sorted) {
+    const [cls, tag] = moneyTag(r), w = r.net == null ? 0 : Math.sqrt(Math.abs(r.net) / mx) * 50;   // 제곱근: 작은 섹터도 보이게
+    h += `<div class="mn-r" data-sec="${esc(r.name)}"><span class="mn-n">${esc(r.name)}</span>` +
+      `<span class="mn-bar"><i class="${r.net >= 0 ? "p" : "m"}" style="width:${w}%;${r.net >= 0 ? "left:50%" : `right:50%`}"></i></span>` +
+      `<span class="mn-v ${r.net > 0 ? "up" : r.net < 0 ? "dn" : ""}">${r.net == null ? "수급 없음" : sgnWon(r.net)}</span>` +
+      `<span class="mn-a">${won2(r.amt)} · ${r.ratio == null ? "" : `평소 ×${r.ratio.toFixed(1)}`}</span>` +
+      `<span class="mn-t ${cls}">${tag}</span></div>`;
+  }
+  h += `</div><div class="mn-f">· <b>±억</b> = ${fd} 외국인+기관이 산 금액 − 판 금액 (주식 수 × 지금 가격으로 어림). +면 큰손 돈이 들어온 것, −면 빠진 것 (막대는 작은 섹터도 보이게 줄여 그렸어요, 정확한 크기는 숫자로)<br>` +
+    `· 오른쪽 = 그 섹터에서 거래된 돈(거래대금)과 평소(그 전 기간 하루 평균) 대비 몇 배인지. ×1.2 이상이면 평소보다 돈이 몰려 북적이는 것<br>` +
+    `· 시장 전체로 보면 누가 사면 누가 판 것(외인·기관 순매수 ≈ 개인 순매도)이라, '돈이 몰린다' = 거래가 몰리고 큰손이 사는 쪽이라는 뜻이에요 · 이름을 누르면 아래 목록에서 그 섹터가 열려요</div>`;
+  // 지도: 네모 크기 = 거래대금, 색 = 외인·기관 순매수 ÷ 거래대금
+  const box = $("flow"), W = Math.max(280, box.clientWidth || 600), H = Math.round(W < 600 ? W * 1.3 : W * 0.55);
+  h += `<div class="tm" style="height:${H}px">`;
+  const secs = rows.map(r => ({ ...r, v: r.amt })).sort((a, b) => b.v - a.v);
+  for (const sr of squarify(secs, 0, 0, W, H)) {
+    const sx = sr.x + 1, sy = sr.y + 1, sw = sr.w - 2, sh = sr.h - 2, head = sw > 46 && sh > 34 ? 15 : 0;
+    h += `<div class="tm-sec" style="left:${sx}px;top:${sy}px;width:${sw}px;height:${sh}px">` +
+      (head ? `<div class="tm-sh" data-sec="${esc(sr.name)}">${esc(sr.name)} <b>${(sr.share * 100).toFixed(0)}% · ${sr.net == null ? "" : sgnWon(sr.net)}</b></div>` : "");
+    const tiles = squarify(sr.ms.filter(m => m.amt).map(m => ({ m, v: m.amt })).sort((a, b) => b.v - a.v), 0, head, sw, sh - head);
+    for (const t of tiles) {
+      const m = t.m, r = m.net == null ? null : m.net / m.amt * 100, big = t.w > 64 && t.h > 40, mid = t.w > 38 && t.h > 24;
+      const fs = Math.max(10, Math.min(20, Math.sqrt(t.w * t.h) / 5.5));
+      h += `<div class="tm-t" data-t="${esc(m.s.ticker)}" title="${esc(m.s.name)} · 거래대금 ${won2(m.amt)} · 외인+기관 ${m.net == null ? "없음" : sgnWon(m.net)}" style="left:${t.x}px;top:${t.y}px;width:${t.w}px;height:${t.h}px;background:${heatColor(r, 10)}">` +
+        (mid ? `<span class="tm-n" style="font-size:${big ? fs : 10}px">${esc(m.s.name)}</span><span class="tm-v" style="font-size:${big ? Math.max(10, fs * 0.72) : 9.5}px">${m.net == null ? "—" : sgnWon(m.net)}</span>` : "") + `</div>`;
+    }
+    h += `</div>`;
+  }
+  h += `</div><div class="tm-leg">${[-10, -5, 0, 5, 10].map(x => `<span style="background:${heatColor(x, 10)}">${x > 0 ? "+" : ""}${x}%</span>`).join("")}</div>` +
+    `<div class="bfoot">지도: 네모 크기 = ${span === "오늘" ? "오늘" : "최근 " + (span === "20일" ? "20일" : "5일")} 거래대금(돈이 얼마나 오갔나, 국내 관심·섹터 종목 합계 ${won2(total)}) · 섹터 이름 옆 % = 전체 거래대금 중 그 섹터 몫 · 색 = 외인+기관 순매수가 거래대금의 몇 %인지 (빨강 = 큰손이 삼, 파랑 = 큰손이 팖)</div>`;
+  box.innerHTML = h;
+  box.querySelectorAll(".tm-t").forEach(e => e.onclick = () => openStock(e.dataset.t));
+  box.querySelectorAll(".tm-sh, .mn-r").forEach(e => e.onclick = () => {
+    state.tab = e.dataset.sec; state.open = null; state.filter = "전체"; localStorage.setItem("tab", state.tab); drawList();
+    $("sec-list").scrollIntoView({ block: "start", behavior: "smooth" });
+  });
+}
+
 function drawFlow() {
   if (!$("flow")) return;
   const spans = ["오늘", "5일", "20일"];
@@ -693,6 +779,13 @@ function drawFlow() {
   segs("flowview-seg", ["지도", "목록"], state.flowView, v => { state.flowView = v; localStorage.setItem("flowView", v); });
   const isMap = state.flowView === "지도";
   $("mapmkt-seg").style.display = $("mapsize-seg").style.display = isMap ? "" : "none";
+  segs("mapwhat-seg", ["돈의 양", "등락률"], state.mapWhat, v => { state.mapWhat = v; localStorage.setItem("mapWhat", v); });
+  $("mapwhat-seg").style.display = isMap ? "" : "none";
+  if (isMap && state.mapWhat === "돈의 양") {
+    $("mapmkt-seg").style.display = $("mapsize-seg").style.display = "none";
+    $("flow-sub").textContent = `섹터별로 돈이 얼마나 오갔고(거래대금), 외국인·기관 돈이 들어왔는지(+) 빠졌는지(−) · 국내 종목만 (해외는 수급 자료가 없어요)`;
+    drawMoney(state.flowSpan); return;
+  }
   segs("mapmkt-seg", ["국내", "해외", "전체"], state.mapMkt, v => { state.mapMkt = v; localStorage.setItem("mapMkt", v); });
   segs("mapsize-seg", ["시총", "같은 크기"], state.mapSize, v => { state.mapSize = v; localStorage.setItem("mapSize", v); });
   const { allRet, rows, key, R } = sectorFlows(state.flowSpan);
