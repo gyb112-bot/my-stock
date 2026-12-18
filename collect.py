@@ -100,7 +100,20 @@ def stock_stats(df):
         "spark": [r1(x, 4) for x in c.iloc[-30:]],
         "box": box_range(df),
         "ma": ma_trend(df),
+        "amt": money_traded(df),
     }
+
+
+def money_traded(df):
+    """거래대금(종가×거래량, 그 나라 돈 단위). d = 최근 n일 합계, b = 그 전 기간의 하루 평균 (평소)"""
+    a = df["Close"] * df["Volume"]
+    out = {}
+    for n, base in ((1, 20), (5, 20), (20, 60)):
+        if len(a) < n + base:
+            continue
+        out[f"d{n}"] = round(float(a.iloc[-n:].sum()))
+        out[f"b{n}"] = round(float(a.iloc[-n - base:-n].mean()))
+    return out or None
 
 
 # ── 이평선(이동평균선) 분석 ─────────────────────────────────
