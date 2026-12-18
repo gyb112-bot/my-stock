@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:19+09:00",
+ "updated": "2026-12-18T15:59+09:00",
  "summary": {
   "추천": {
    "n": 0,
@@ -24,7 +24,7 @@
    "ref_date": "2026-12-16",
    "status": "대기",
    "ret3": null,
-   "max3": null,
+   "max3": 6.46,
    "hit": null,
    "dir_hit": null
   },
@@ -37,7 +37,7 @@
    "ref_date": "2026-12-16",
    "status": "대기",
    "ret3": null,
-   "max3": null,
+   "max3": 3.74,
    "hit": null,
    "dir_hit": null
   },
@@ -63,7 +63,7 @@
    "ref_date": "2026-12-16",
    "status": "대기",
    "ret3": null,
-   "max3": null,
+   "max3": 12.49,
    "hit": null,
    "dir_hit": null
   },
@@ -76,7 +76,7 @@
    "ref_date": "2026-12-16",
    "status": "대기",
    "ret3": null,
-   "max3": null,
+   "max3": 12.72,
    "hit": null,
    "dir_hit": null
   },

@@ -128,29 +128,29 @@
   "mid": {
    "slot": "mid",
    "label": "장중 한국장",
-   "collected_at": "2026-12-18T15:19+09:00",
+   "collected_at": "2026-12-18T15:58+09:00",
    "notes": [],
    "indices": [
     {
      "name": "코스피",
-     "value": 5121.07,
-     "chg": -0.63,
+     "value": 5150.48,
+     "chg": -0.06,
      "date": "2026-12-18",
      "src": "네이버",
-     "status": "OPEN"
+     "status": "CLOSE"
     },
     {
      "name": "코스닥",
-     "value": 745.4,
-     "chg": 0.26,
+     "value": 746.92,
+     "chg": 0.47,
      "date": "2026-12-18",
      "src": "네이버",
-     "status": "OPEN"
+     "status": "CLOSE"
     },
     {
      "name": "달러 환율",
-     "value": 1340.88,
-     "chg": -0.91,
+     "value": 1342.75,
+     "chg": -0.77,
      "date": "2026-12-18"
     }
    ],
@@ -226,49 +226,43 @@
      "source": "뉴스핌",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ncXJxWGVuSlgtcktCdVpZZHVBMlJ0XzFuX0Q0bXo0OHZVY1B5OUttYlFOU3B0MUpHazlEWHJmUVlzMWwyY2RmeTZhRGdRZ1FKUFlob0JjNHMyUk1X?oc=5",
      "time": "2026-12-18T11:30+09:00"
-    },
-    {
-     "title": "외국인 팔자 vs 기관 사자...코스피 '상승 vs 하락' 힘겨루기 [fn오전시황]",
-     "source": "파이낸셜뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DTFdaY2t6VzV1a055WUZXQVNBWkNMd0Y4S1dsRGluZkstbl84ajRUdlRJMk5vb3NYOHdNc2lvLWZiMURxemJEbF8xNUJOY3IzYVRuUzAxWlpaQQ?oc=5",
-     "time": "2026-12-18T11:15+09:00"
     }
    ],
    "strong_sectors": [
     {
-     "name": "증권",
-     "chg": 11.38,
-     "amt": 2049,
+     "name": "통신장비",
+     "chg": 9.93,
+     "amt": 3780,
      "top": [
-      "다우데이타",
-      "키움증권",
-      "미래에셋증권"
+      "우리넷",
+      "대한광통신",
+      "한국첨단소재"
      ]
     },
     {
-     "name": "통신장비",
-     "chg": 9.31,
-     "amt": 3696,
+     "name": "증권",
+     "chg": 8.95,
+     "amt": 2634,
      "top": [
-      "우리넷",
-      "한국첨단소재",
-      "대한광통신"
+      "다우데이타",
+      "메리츠금융지주",
+      "한국금융지주"
      ]
     },
     {
      "name": "생물공학",
-     "chg": 7.58,
-     "amt": 3632,
+     "chg": 8.06,
+     "amt": 3986,
      "top": [
-      "넥스아이",
+      "에이비엘바이오",
       "알테오젠",
-      "에이비엘바이오"
+      "넥스아이"
      ]
     },
     {
      "name": "자동차부품",
-     "chg": 4.55,
-     "amt": 6066,
+     "chg": 4.49,
+     "amt": 6590,
      "top": [
       "현대모비스",
       "삼현",
@@ -277,8 +271,8 @@
     },
     {
      "name": "건설",
-     "chg": 4.24,
-     "amt": 2857,
+     "chg": 4.28,
+     "amt": 3199,
      "top": [
       "삼성E&A",
       "현대건설",
@@ -288,164 +282,164 @@
    ],
    "weak_sectors": [
     {
+     "name": "화장품",
+     "chg": -3.17,
+     "amt": 1838,
+     "top": [
+      "에이피알",
+      "코스맥스",
+      "아모레퍼시픽"
+     ]
+    },
+    {
      "name": "석유와가스",
-     "chg": -3.1,
-     "amt": 1508,
+     "chg": -2.8,
+     "amt": 2131,
      "top": [
       "SK",
-      "GS",
-      "SK이노베이션"
+      "SK이노베이션",
+      "GS"
      ]
     },
     {
      "name": "IT서비스",
-     "chg": -1.4,
-     "amt": 6261,
+     "chg": -1.21,
+     "amt": 7000,
      "top": [
       "LG씨엔에스",
       "삼성에스디에스",
       "에스피소프트"
      ]
-    },
-    {
-     "name": "전기제품",
-     "chg": -1.29,
-     "amt": 2698,
-     "top": [
-      "삼성SDI",
-      "LG에너지솔루션",
-      "에스피지"
-     ]
     }
    ],
    "leaders": [
     {
+     "name": "SK하이닉스",
+     "code": "000660",
+     "chg": 0.08,
+     "amt": 36615,
+     "industry": "반도체와반도체장비"
+    },
+    {
      "name": "다비오",
      "code": "0012G0",
-     "chg": 197.0,
-     "amt": 16142,
+     "chg": 180.0,
+     "amt": 16268,
      "industry": "소프트웨어"
     },
     {
-     "name": "엔키화이트햇",
-     "code": "0091L0",
-     "chg": 0.25,
-     "amt": 6293,
-     "industry": "소프트웨어"
+     "name": "삼성전기",
+     "code": "009150",
+     "chg": 0.1,
+     "amt": 5845,
+     "industry": "전자장비와기기"
     },
     {
      "name": "안랩",
      "code": "053800",
-     "chg": 5.68,
-     "amt": 2967,
+     "chg": 5.52,
+     "amt": 3287,
      "industry": "소프트웨어"
     },
     {
      "name": "현대모비스",
      "code": "012330",
      "chg": 5.64,
-     "amt": 2818,
+     "amt": 3164,
      "industry": "자동차부품"
     },
     {
      "name": "삼성E&A",
      "code": "028050",
      "chg": 4.97,
-     "amt": 1970,
+     "amt": 2174,
      "industry": "건설"
     },
     {
-     "name": "윈스테크넷",
-     "code": "136540",
-     "chg": 5.06,
-     "amt": 1400,
-     "industry": "소프트웨어"
+     "name": "하나금융지주",
+     "code": "086790",
+     "chg": 2.53,
+     "amt": 1908,
+     "industry": "은행"
     },
     {
-     "name": "현대차",
-     "code": "005380",
-     "chg": 3.02,
-     "amt": 1363,
-     "industry": "자동차"
+     "name": "NAVER",
+     "code": "035420",
+     "chg": 1.14,
+     "amt": 1894,
+     "industry": "양방향미디어와서비스"
     },
     {
      "name": "두산에너빌리티",
      "code": "034020",
-     "chg": 4.51,
-     "amt": 1221,
+     "chg": 3.28,
+     "amt": 1748,
      "industry": "기계"
     },
     {
-     "name": "HD현대중공업",
-     "code": "329180",
-     "chg": 6.37,
-     "amt": 1107,
-     "industry": "조선"
-    },
-    {
-     "name": "LS ELECTRIC",
-     "code": "010120",
-     "chg": 2.31,
-     "amt": 963,
-     "industry": "전기장비"
+     "name": "현대차",
+     "code": "005380",
+     "chg": 2.83,
+     "amt": 1726,
+     "industry": "자동차"
     }
    ],
    "hot": [
     {
      "name": "다비오",
      "code": "0012G0",
-     "chg": 197.0,
-     "amt": 16142,
+     "chg": 180.0,
+     "amt": 16268,
      "industry": "소프트웨어"
     },
     {
      "name": "현대모비스",
      "code": "012330",
      "chg": 5.64,
-     "amt": 2818,
+     "amt": 3164,
      "industry": "자동차부품"
     },
     {
      "name": "우리넷",
      "code": "115440",
-     "chg": 21.74,
-     "amt": 933,
+     "chg": 22.18,
+     "amt": 949,
      "industry": "통신장비"
+    },
+    {
+     "name": "에이엘로봇",
+     "code": "471800",
+     "chg": 13.38,
+     "amt": 931,
+     "industry": "기계"
     },
     {
      "name": "두산",
      "code": "000150",
-     "chg": 6.37,
-     "amt": 822,
+     "chg": 6.85,
+     "amt": 903,
      "industry": "복합기업"
+    },
+    {
+     "name": "에이비엘바이오",
+     "code": "298380",
+     "chg": 8.68,
+     "amt": 734,
+     "industry": "생물공학"
     },
     {
      "name": "다우데이타",
      "code": "032190",
      "chg": 29.85,
-     "amt": 729,
+     "amt": 730,
      "industry": "증권"
     },
     {
      "name": "넥스아이",
      "code": "493410",
-     "chg": 15.69,
-     "amt": 720,
+     "chg": 16.74,
+     "amt": 725,
      "industry": "생물공학"
-    },
-    {
-     "name": "한컴위드",
-     "code": "054920",
-     "chg": 7.06,
-     "amt": 607,
-     "industry": "비철금속"
-    },
-    {
-     "name": "삼미금속",
-     "code": "012210",
-     "chg": 16.28,
-     "amt": 574,
-     "industry": "기계"
     }
    ],
    "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
