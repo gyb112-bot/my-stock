@@ -127,34 +127,94 @@
   },
   "mid": {
    "slot": "mid",
-   "label": "10:30 한국장",
-   "collected_at": "2026-12-18T09:13+09:00",
+   "label": "장중 한국장",
+   "collected_at": "2026-12-18T09:35+09:00",
    "notes": [],
    "indices": [
     {
      "name": "코스피",
-     "value": 5162.36,
-     "chg": 0.17,
+     "value": 5174.17,
+     "chg": 0.4,
      "date": "2026-12-18",
      "src": "네이버",
      "status": "OPEN"
     },
     {
      "name": "코스닥",
-     "value": 750.81,
-     "chg": 0.99,
+     "value": 750.99,
+     "chg": 1.01,
      "date": "2026-12-18",
      "src": "네이버",
      "status": "OPEN"
     },
     {
      "name": "달러 환율",
-     "value": 1336.28,
-     "chg": -1.25,
+     "value": 1338.18,
+     "chg": -1.11,
      "date": "2026-12-18"
     }
    ],
    "headlines": [
+    {
+     "title": "삼현 외국인 17일 9만8592주 순매수",
+     "source": "비건뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QaFEtOGV2UmQwN21ieXZJRzZDWVpnQXdCU2cyZXdablJwUkU1SjVGaHhiWk5ZX2F5WnZpdHBnaUlWTUc4MlFvMC1vUVBxMlJJeHhoUThRekJfUlJjcmZMSUM1U0R2QQ?oc=5",
+     "time": "2026-12-18T06:15+09:00"
+    },
+    {
+     "title": "17일 아이씨티케이 10.99% 상승…외국인 72억원 순매수",
+     "source": "비건뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03akhyLVg3OEZJZ3RLYkNzamRlY3lGNENiaWlVX3NYZDN3U285TWp4eTQzUzZPcVlOOXIyTWRtZTFQRnFybklwdDI1R1VKN1Y3S00tX0pnV1RBejFSS0JsbmptT1dEUQ?oc=5",
+     "time": "2026-12-18T06:11+09:00"
+    },
+    {
+     "title": "디앤디파마텍 외국인·기관 순매수 105억원",
+     "source": "비건뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5YXhiNVRBSlpIMERieGY4OXVvTEpwUmluZlZQMk4zc3k3eWRMUmdzemZ2bFZPSmVyQ2R4aWJDZWNxZDFTS1hMSUYxOGc3YlBEUHpKcXlsU1lqQlZfWEFNckY3enhhZw?oc=5",
+     "time": "2026-12-18T05:58+09:00"
+    },
+    {
+     "title": "HPSP 기관 순매수, 외국인은 순매도",
+     "source": "비건뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBS0d1ZnNTdmMtM0N0NlB5VnBpREJuR1ZBaDVkSXFObGtsWXBYeGlPS0llcjFuSjVuOG9SdHZQTW02U1kwLXZhOXRsT1RoYTdseVRWWUFYZjd6X0VQRkxJVEZvc2hfQQ?oc=5",
+     "time": "2026-12-18T05:41+09:00"
+    },
+    {
+     "title": "포스코인터내셔널 외국인 58억원 순매수",
+     "source": "비건뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrRXp5d3JobG50aVZTVmRUb0xQdnNZTzlfbFV3dFFTLW5yNWl1MERobHVDTDRaMV95XzZPR2ZGZWVYUlBRQks1anNNQm44TVpyTGNLN1BQS3lVSDJKX0UwTzZSZ19RZw?oc=5",
+     "time": "2026-12-18T05:34+09:00"
+    },
+    {
+     "title": "셀트리온 16~17일 외국인 251억원 순매수",
+     "source": "비건뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZOE12NGVlZlhXQ3pWMzR2ZzhKM2l5cFJTaUtzTFhkeTU2bkFOb3Fhb1dTZGZkdjE3TjJFa0dCY21JYzBtWFZETEhvZndXNjdDazdxT3UyZlBUZVk1c1lEdkg3M1JJQQ?oc=5",
+     "time": "2026-12-18T05:26+09:00"
+    },
+    {
+     "title": "심텍 외국인·기관 순매수 17일 129억원으로 축소",
+     "source": "비건뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9nalNtYURvRzZLVGNMeWtMWXFYbXg2dlljLVFvOVFWOHE3aTBBelotdEhYSGtTNnVldkw0OUE0eS11aHlsUW9pUUtuNEtDSkFwRk5HcDRWSHZDZ0h2S2NpYXZQVnY2UQ?oc=5",
+     "time": "2026-12-18T04:26+09:00"
+    },
+    {
+     "title": "테스 외국인 29억원 순매도…기관은 114억원 순매수",
+     "source": "비건뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0ya2NvdTdHTE9DMmNRUkg3aXktZ2VRUXAyNDUtQWUtRkxHZG9rNjFtMVpIWjY0YlBLazZxSWtUek53aE5nZmJpaF83NHpYU250ZWUxQTdjYVhhU0YwZmplcUl1UUFQdw?oc=5",
+     "time": "2026-12-18T03:54+09:00"
+    },
+    {
+     "title": "에스피지 외국인 79억원 순매수…기관은 55억원 순매도",
+     "source": "비건뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JS0RjQWV6QXlhR2lfY1Y5blRnTm5NSlhEOUtnR0ZtZm82a0hnT2V0OU9xWUlkRm1JbWJJX3BrdUxicXZEM0JDVDMzY2lKaFRqRjl5emRaaDlkeHhKQld4eHdOMmlHUQ?oc=5",
+     "time": "2026-12-18T03:45+09:00"
+    },
+    {
+     "title": "LG씨엔에스 외국인·기관 17일 순매수 396억원",
+     "source": "비건뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SYlJFSnJRcUd2SVN2dS1HWlV4emtfemJPRTF0NURSTnJXYTJmc3Vmdldaa2kwT1B0ZTVvdUI0Z2pjNEFBV3I4NmtCczdIb3RiSGF4VFZUaGFMOFlWTUNwXzltRkkwUQ?oc=5",
+     "time": "2026-12-18T03:26+09:00"
+    },
     {
      "title": "[특징주] 안랩·윈스테크넷 급등…보안주 20%대 동반 강세",
      "source": "자본시장뉴스",
@@ -164,9 +224,19 @@
    ],
    "strong_sectors": [
     {
+     "name": "자동차부품",
+     "chg": 4.47,
+     "amt": 1628,
+     "top": [
+      "현대모비스",
+      "삼현",
+      "한국피아이엠"
+     ]
+    },
+    {
      "name": "소프트웨어",
-     "chg": 6.22,
-     "amt": 2654,
+     "chg": 3.08,
+     "amt": 4585,
      "top": [
       "엔키화이트햇",
       "안랩",
@@ -175,8 +245,8 @@
     },
     {
      "name": "반도체와반도체장비",
-     "chg": -0.17,
-     "amt": 9605,
+     "chg": 0.38,
+     "amt": 14838,
      "top": [
       "SK하이닉스",
       "삼성전자",
@@ -187,8 +257,8 @@
    "weak_sectors": [
     {
      "name": "반도체와반도체장비",
-     "chg": -0.17,
-     "amt": 9605,
+     "chg": 0.38,
+     "amt": 14838,
      "top": [
       "SK하이닉스",
       "삼성전자",
@@ -197,93 +267,117 @@
     },
     {
      "name": "소프트웨어",
-     "chg": 6.22,
-     "amt": 2654,
+     "chg": 3.08,
+     "amt": 4585,
      "top": [
       "엔키화이트햇",
       "안랩",
       "윈스테크넷"
      ]
+    },
+    {
+     "name": "자동차부품",
+     "chg": 4.47,
+     "amt": 1628,
+     "top": [
+      "현대모비스",
+      "삼현",
+      "한국피아이엠"
+     ]
     }
    ],
    "leaders": [
     {
-     "name": "삼성전자",
-     "code": "005930",
-     "chg": 0.11,
-     "amt": 3853,
+     "name": "SK하이닉스",
+     "code": "000660",
+     "chg": 0.41,
+     "amt": 6820,
      "industry": "반도체와반도체장비"
-    },
-    {
-     "name": "엔키화이트햇",
-     "code": "0091L0",
-     "chg": 7.27,
-     "amt": 1276,
-     "industry": "소프트웨어"
     },
     {
      "name": "다비오",
      "code": "0012G0",
-     "chg": 61.0,
-     "amt": 1235,
+     "chg": 116.5,
+     "amt": 3050,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "엔키화이트햇",
+     "code": "0091L0",
+     "chg": 1.63,
+     "amt": 2222,
      "industry": "소프트웨어"
     },
     {
      "name": "삼성전기",
      "code": "009150",
-     "chg": 1.13,
-     "amt": 728,
+     "chg": 1.74,
+     "amt": 1174,
      "industry": "전자장비와기기"
-    },
-    {
-     "name": "안랩",
-     "code": "053800",
-     "chg": 2.27,
-     "amt": 481,
-     "industry": "소프트웨어"
-    },
-    {
-     "name": "SK스퀘어",
-     "code": "402340",
-     "chg": 0.28,
-     "amt": 477,
-     "industry": "반도체와반도체장비"
-    },
-    {
-     "name": "윈스테크넷",
-     "code": "136540",
-     "chg": 7.38,
-     "amt": 422,
-     "industry": "소프트웨어"
     },
     {
      "name": "현대모비스",
      "code": "012330",
-     "chg": 3.59,
-     "amt": 307,
+     "chg": 6.54,
+     "amt": 826,
      "industry": "자동차부품"
     },
     {
-     "name": "레인보우로보틱스",
-     "code": "277810",
-     "chg": 1.99,
-     "amt": 271,
-     "industry": "기계"
+     "name": "SK스퀘어",
+     "code": "402340",
+     "chg": 0.83,
+     "amt": 725,
+     "industry": "반도체와반도체장비"
+    },
+    {
+     "name": "안랩",
+     "code": "053800",
+     "chg": 0.65,
+     "amt": 708,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "윈스테크넷",
+     "code": "136540",
+     "chg": 12.87,
+     "amt": 700,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "삼현",
+     "code": "437730",
+     "chg": 3.18,
+     "amt": 435,
+     "industry": "자동차부품"
     },
     {
      "name": "삼성E&A",
      "code": "028050",
-     "chg": 3.22,
-     "amt": 258,
+     "chg": 3.51,
+     "amt": 390,
      "industry": "건설"
     }
    ],
    "hot": [
     {
-     "name": "엔키화이트햇",
-     "code": "0091L0",
-     "chg": 7.27,
-     "amt": 1276,
+     "name": "다비오",
+     "code": "0012G0",
+     "chg": 116.5,
+     "amt": 3050,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "현대모비스",
+     "code": "012330",
+     "chg": 6.54,
+     "amt": 826,
+     "industry": "자동차부품"
+    },
+    {
+     "name": "윈스테크넷",
+     "code": "136540",
+     "chg": 12.87,
+     "amt": 700,
      "industry": "소프트웨어"
     }
    ],
