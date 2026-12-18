@@ -124,6 +124,171 @@
      "time": "2026-12-18T07:39+09:00"
     }
    ]
+  },
+  "mid": {
+   "slot": "mid",
+   "label": "10:30 한국장",
+   "collected_at": "2026-12-18T09:13+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5162.36,
+     "chg": 0.17,
+     "date": "2026-12-18",
+     "src": "네이버",
+     "status": "OPEN"
+    },
+    {
+     "name": "코스닥",
+     "value": 750.81,
+     "chg": 0.99,
+     "date": "2026-12-18",
+     "src": "네이버",
+     "status": "OPEN"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1336.28,
+     "chg": -1.25,
+     "date": "2026-12-18"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "[특징주] 안랩·윈스테크넷 급등…보안주 20%대 동반 강세",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44YWJCREJTaW9lVHN2UjdOYm92X0p1bU81VElRa1hGbkkwcW1fVFI2RVRKN0puVHhSTnBnVWsxMGlzT1FDYm9udFN1UVVVS0hlQkJUcDBYcEQwUWw5NXZTYTE5anZfeWNE?oc=5",
+     "time": "2026-12-17T17:17+09:00"
+    }
+   ],
+   "strong_sectors": [
+    {
+     "name": "소프트웨어",
+     "chg": 6.22,
+     "amt": 2654,
+     "top": [
+      "엔키화이트햇",
+      "안랩",
+      "윈스테크넷"
+     ]
+    },
+    {
+     "name": "반도체와반도체장비",
+     "chg": -0.17,
+     "amt": 9605,
+     "top": [
+      "SK하이닉스",
+      "삼성전자",
+      "SK스퀘어"
+     ]
+    }
+   ],
+   "weak_sectors": [
+    {
+     "name": "반도체와반도체장비",
+     "chg": -0.17,
+     "amt": 9605,
+     "top": [
+      "SK하이닉스",
+      "삼성전자",
+      "SK스퀘어"
+     ]
+    },
+    {
+     "name": "소프트웨어",
+     "chg": 6.22,
+     "amt": 2654,
+     "top": [
+      "엔키화이트햇",
+      "안랩",
+      "윈스테크넷"
+     ]
+    }
+   ],
+   "leaders": [
+    {
+     "name": "삼성전자",
+     "code": "005930",
+     "chg": 0.11,
+     "amt": 3853,
+     "industry": "반도체와반도체장비"
+    },
+    {
+     "name": "엔키화이트햇",
+     "code": "0091L0",
+     "chg": 7.27,
+     "amt": 1276,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "다비오",
+     "code": "0012G0",
+     "chg": 61.0,
+     "amt": 1235,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "삼성전기",
+     "code": "009150",
+     "chg": 1.13,
+     "amt": 728,
+     "industry": "전자장비와기기"
+    },
+    {
+     "name": "안랩",
+     "code": "053800",
+     "chg": 2.27,
+     "amt": 481,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "SK스퀘어",
+     "code": "402340",
+     "chg": 0.28,
+     "amt": 477,
+     "industry": "반도체와반도체장비"
+    },
+    {
+     "name": "윈스테크넷",
+     "code": "136540",
+     "chg": 7.38,
+     "amt": 422,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "현대모비스",
+     "code": "012330",
+     "chg": 3.59,
+     "amt": 307,
+     "industry": "자동차부품"
+    },
+    {
+     "name": "레인보우로보틱스",
+     "code": "277810",
+     "chg": 1.99,
+     "amt": 271,
+     "industry": "기계"
+    },
+    {
+     "name": "삼성E&A",
+     "code": "028050",
+     "chg": 3.22,
+     "amt": 258,
+     "industry": "건설"
+    }
+   ],
+   "hot": [
+    {
+     "name": "엔키화이트햇",
+     "code": "0091L0",
+     "chg": 7.27,
+     "amt": 1276,
+     "industry": "소프트웨어"
+    }
+   ],
+   "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
+   "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
   }
  }
 }
