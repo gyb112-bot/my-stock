@@ -27,7 +27,7 @@
 (git이 PATH에 없으면 `C:\Program Files\Git\cmd\git.exe`, gh는 `C:\Program Files\GitHub CLI\gh.exe`)
 
 ## 실행
-- 클라우드 자동 수집: `.github/workflows/collect.yml` — 한국 07:00 월~토, 10:30·18:00 월~금 (몇 분~수십 분 늦을 수 있음)
+- 클라우드 자동 수집: `.github/workflows/collect.yml` — 한국 07:00 월~토, 장중 09:07~15:47 20분마다(뉴스는 :47에만)·18:00 월~금 (몇 분~수십 분 늦을 수 있음)
   - 지금 바로 한 번: `gh workflow run collect -f slot=close` (us/mid/close) → 1~3분 뒤 `git pull`
 - 수급(집 PC): `$env:PYTHONIOENCODING='utf-8'; .\.venv\Scripts\python.exe flows.py`
 - 로컬로 확인만: `collect.py` (관심종목 + 지금 시간대), `collect.py us|mid|close` (시간대만), `collect.py all close`

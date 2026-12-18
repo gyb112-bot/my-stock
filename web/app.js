@@ -1,5 +1,5 @@
 // 나만의 증권 — data/*.json 을 읽어 그리기만 한다 (주문 기능 없음)
-const SLOT_ORDER = [["us", "07:00 미국장"], ["mid", "10:30 한국장"], ["close", "18:00 마감"]];
+const SLOT_ORDER = [["us", "07:00 미국장"], ["mid", "장중 한국장"], ["close", "18:00 마감"]];
 const state = {
   latest: null, index: null, briefs: {}, claude: {}, claudeDates: [], flows: null, score: null,
   date: null, slot: null, open: null, allNews: false,
@@ -552,7 +552,7 @@ function drawScore() {
 function drawNotes() {
   const ns = [...(state.latest?.notes || [])];
   ns.push("시세: FinanceDataReader · 뉴스: 구글 뉴스 · 수급: 토스증권 Open API(조회 전용)");
-  ns.push("시세·뉴스는 GitHub가 자동으로 모아요: 07:00(월~토), 10:30·18:00(월~금). PC를 켜 둘 필요 없어요. GitHub 사정으로 몇 분~수십 분 늦을 수 있어요.");
+  ns.push("시세·뉴스는 GitHub가 자동으로 모아요: 07:00(월~토), 장중 09~15시 20분마다·18:00(월~금). PC를 켜 둘 필요 없어요. GitHub 사정으로 몇 분~수십 분 늦을 수 있어요.");
   ns.push("토스 수급과 Claude 요약·평가는 집 PC에서 클로드코드에 말하면 채워요 (API 요금 없음).");
   $("notes").innerHTML = ns.map(n => `<p>${esc(n)}</p>`).join("");
 }

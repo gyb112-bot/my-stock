@@ -4,7 +4,7 @@
 
   python collect.py            관심종목(시세·뉴스) + 지금 시간대 브리핑 + 채점
   python collect.py us         07:00 미국장 브리핑 자료만 다시
-  python collect.py mid        10:30 한국장 중간 자료만 다시
+  python collect.py mid        장중 한국장 자료만 다시
   python collect.py close      18:00 한국장 마감 자료만 다시
   python collect.py all us     관심종목 + 정해 준 시간대 (GitHub 자동 실행용)
 
@@ -23,6 +23,7 @@ Claude 평가·요약은 클로드코드가 data/claude/날짜.json 에 쓴다 (
 import datetime as dt
 import email.utils
 import json
+import os
 import re
 import sys
 import urllib.parse
@@ -41,7 +42,7 @@ from watchlist import WATCHLIST
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
 KST = dt.timezone(dt.timedelta(hours=9))
-SLOTS = {"us": "07:00 미국장", "mid": "10:30 한국장", "close": "18:00 한국장 마감"}
+SLOTS = {"us": "07:00 미국장", "mid": "장중 한국장", "close": "18:00 한국장 마감"}
 
 
 def now():
@@ -339,7 +340,11 @@ def collect_watchlist():
         notes.append(f"회사 홈페이지 목록 못 받음: {type(e).__name__}")
     caps, usdkrw = market_caps(notes)
     # 시가총액을 못 받은 종목은 지난번 값을 쓴다 (대장주 판단이 하루하루 흔들리지 않게)
-    prev_caps = {s["ticker"]: s.get("marcap") for s in (load(DATA / "latest.json", {}) or {}).get("stocks", [])}
+    prev = (load(DATA / "latest.json", {}) or {}).get("stocks", [])
+    prev_caps = {s["ticker"]: s.get("marcap") for s in prev}
+    # 장중 20분마다 도는 빠른 수집(QUICK=1)은 뉴스를 다시 받지 않고 지난번 것을 쓴다 (구글 뉴스가 막지 않게)
+    quick = os.environ.get("QUICK") == "1"
+    prev_news = {s["ticker"]: s.get("news") or [] for s in prev}
     charts = {}
 
     def one(w):
@@ -356,7 +361,7 @@ def collect_watchlist():
             item["notes"].append(f"시세 못 받음: {type(e).__name__}")
         q = w.get("query") or (f'"{w["name"]}"' if w["market"] == "KR" else f'{w["name"]} 주가')
         try:
-            item["news"] = news(q)
+            item["news"] = prev_news.get(w["ticker"], []) if quick else news(q)
         except Exception as e:
             item["news"] = []
             item["notes"].append(f"뉴스 못 받음: {type(e).__name__}")
