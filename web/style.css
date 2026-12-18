@@ -282,3 +282,4 @@ html{scroll-behavior:smooth} section.card{scroll-margin-top:100px}
 .mn-n small{font-weight:500;color:var(--muted);font-size:11px}
 .score-big .main{grid-column:1/-1;background:#fff4e5} .score-big .main b{font-size:26px}
 .mn-t.mix{color:#b45309}
+.mn-warn{font-size:12px;background:#fff7e6;border:1px solid #ffd59e;border-radius:8px;padding:6px 10px;margin-bottom:8px;color:#8a5300}

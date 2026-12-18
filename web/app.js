@@ -738,10 +738,12 @@ function moneyTag(r, small = 0.01) {
 }
 function drawMoney(span) {
   const { rows, total } = sectorMoney(span);
-  const fd = span === "오늘" ? "오늘" : span === "20일" ? "최근 10일" : "최근 5일";
+  const fdate = Object.values(state.flows?.stocks || {}).map(x => x.date).filter(Boolean).sort().pop();
+  const fd = `${fdate ? md(fdate) + "까지 " : ""}${span === "오늘" ? "하루" : span === "20일" ? "10일" : "5일"}`;
+  const stale = fdate && fdate < (state.latest?.stocks || []).filter(s => s.market === "KR" && s.stats).map(s => s.stats.date).sort().pop();
   const sorted = [...rows].sort((a, b) => (b.net ?? -Infinity) - (a.net ?? -Infinity));
   const mx = Math.max(1, ...rows.map(r => Math.abs(r.net || 0)));
-  let h = `<div class="mn">`;
+  let h = stale ? `<div class="mn-warn">외인·기관 수급은 ${md(fdate)}까지 자료예요 (집 PC에서 run_flows.bat를 돌리면 최신으로 바뀌어요). 거래대금은 최신이에요.</div><div class="mn">` : `<div class="mn">`;
   for (const r of sorted) {
     const [cls, tag] = moneyTag(r), w = r.net == null ? 0 : Math.sqrt(Math.abs(r.net) / mx) * 50;   // 제곱근: 작은 섹터도 보이게
     h += `<div class="mn-r" data-sec="${esc(r.name)}"><span class="mn-n">${esc(r.name)}</span>` +
