@@ -698,7 +698,8 @@ const won2 = v => { if (v == null || !isFinite(v)) return "—"; const a = Math.
 const sgnWon = v => (v > 0 ? "+" : "") + won2(v);
 function moneyOf(s, span) {   // 한 종목의 기간 거래대금·평소·외인기관 순매수(원)
   const n = span === "오늘" ? 1 : span === "20일" ? 20 : 5, fdays = span === "오늘" ? 1 : span === "20일" ? 10 : 5;
-  const a = s.stats?.amt, amt = a?.["d" + n], base = a?.["b" + n] != null ? a["b" + n] * n : null;
+  const a = s.stats?.amt, amt = a?.["d" + n];
+  const base = a?.["b" + n] != null ? a["b" + n] * (n - 1 + (a.frac ?? 1)) : null;   // 장중이면 오늘은 지난 만큼만
   const days = (flowOf(s)?.days || []).slice(0, fdays);
   const ok = days.length && days.some(d => d["외국인"] != null || d["기관"] != null);
   const net = ok ? days.reduce((t, d) => t + ((d["외국인"] || 0) + (d["기관"] || 0)) * s.stats.price, 0) : null;
@@ -730,6 +731,7 @@ function moneyTag(r, small = 0.01) {
   if (r.net > 0 && hot) return ["in", "돈 몰리는 중"];
   if (r.net > 0 && r.rel <= 0) return ["nx", "값은 아직, 돈이 먼저"];
   if (r.net > 0) return ["in2", "들어오는 중"];
+  if (r.net < 0 && r.rel > 0) return ["mix", "값은 강세, 큰손은 파는 중"];
   if (r.net < 0 && hot) return ["out", "거래 늘며 빠지는 중"];
   if (r.net < 0 && cold) return ["out2", "관심 식는 중"];
   return ["out2", "빠지는 중"];

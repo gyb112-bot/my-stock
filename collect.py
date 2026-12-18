@@ -114,6 +114,18 @@ def money_traded(df):
             continue
         out[f"d{n}"] = round(float(a.iloc[-n:].sum()))
         out[f"b{n}"] = round(float(a.iloc[-n - base:-n].mean()))
+    # 한국장 장중에 모으면 오늘 거래대금은 아직 덜 쌓였다 → 하루 중 몇 %가 지났는지(frac) 적어 두고 화면이 '평소'를 그만큼 줄여 비교
+    t = now()
+    if out and df.index[-1].strftime("%Y-%m-%d") == t.strftime("%Y-%m-%d") and t.hour < 16:
+        mins = (t.hour - 9) * 60 + t.minute
+        # 장 시작 직후에 거래가 몰리는 보통의 모양으로 어림 (분 → 하루 거래대금 중 쌓인 몫)
+        curve = [(0, 0.0), (30, 0.2), (60, 0.3), (120, 0.45), (180, 0.55), (240, 0.65), (300, 0.75), (360, 0.87), (390, 1.0)]
+        frac = 1.0
+        for (m0, f0), (m1, f1) in zip(curve, curve[1:]):
+            if mins <= m1:
+                frac = f0 + (f1 - f0) * max(0, mins - m0) / (m1 - m0)
+                break
+        out["frac"] = round(min(1.0, max(0.05, frac)), 3)
     return out or None
 
 
