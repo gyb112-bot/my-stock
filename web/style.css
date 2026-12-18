@@ -279,3 +279,4 @@ html{scroll-behavior:smooth} section.card{scroll-margin-top:100px}
 .bsplit .bgrid{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
 @media(max-width:820px){.bsplit{grid-template-columns:1fr}}
 .bsplit .bg{display:none} .bsplit .brow{grid-template-columns:minmax(0,1fr) auto}
+.mn-n small{font-weight:500;color:var(--muted);font-size:11px}
