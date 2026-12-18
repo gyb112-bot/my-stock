@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:35+09:00",
+ "updated": "2026-12-18T10:31+09:00",
  "summary": {
   "추천": {
    "n": 0,
@@ -24,7 +24,7 @@
    "ref_date": "2026-12-16",
    "status": "대기",
    "ret3": null,
-   "max3": 6.45,
+   "max3": null,
    "hit": null,
    "dir_hit": null
   },
@@ -37,7 +37,7 @@
    "ref_date": "2026-12-16",
    "status": "대기",
    "ret3": null,
-   "max3": 3.74,
+   "max3": null,
    "hit": null,
    "dir_hit": null
   },
@@ -50,7 +50,7 @@
    "ref_date": "2026-12-16",
    "status": "대기",
    "ret3": null,
-   "max3": 12.31,
+   "max3": null,
    "hit": null,
    "dir_hit": null
   },
@@ -63,7 +63,7 @@
    "ref_date": "2026-12-16",
    "status": "대기",
    "ret3": null,
-   "max3": 12.48,
+   "max3": null,
    "hit": null,
    "dir_hit": null
   },
@@ -76,7 +76,7 @@
    "ref_date": "2026-12-16",
    "status": "대기",
    "ret3": null,
-   "max3": 12.72,
+   "max3": null,
    "hit": null,
    "dir_hit": null
   },
@@ -89,7 +89,7 @@
    "ref_date": "2026-12-17",
    "status": "대기",
    "ret3": null,
-   "max3": -0.55,
+   "max3": 0.06,
    "hit": null,
    "dir_hit": null
   },
@@ -102,7 +102,7 @@
    "ref_date": "2026-12-17",
    "status": "대기",
    "ret3": null,
-   "max3": -0.88,
+   "max3": 1.77,
    "hit": null,
    "dir_hit": null
   },
@@ -115,7 +115,7 @@
    "ref_date": "2026-12-17",
    "status": "대기",
    "ret3": null,
-   "max3": 0.1,
+   "max3": 2.52,
    "hit": null,
    "dir_hit": null
   },
@@ -154,7 +154,7 @@
    "ref_date": "2026-12-17",
    "status": "대기",
    "ret3": null,
-   "max3": -1.73,
+   "max3": -1.0,
    "hit": null,
    "dir_hit": null
   },
@@ -167,7 +167,7 @@
    "ref_date": "2026-12-17",
    "status": "대기",
    "ret3": null,
-   "max3": -0.26,
+   "max3": -0.2,
    "hit": null,
    "dir_hit": null
   },
@@ -206,7 +206,7 @@
    "ref_date": "2026-12-17",
    "status": "대기",
    "ret3": null,
-   "max3": 3.08,
+   "max3": 4.05,
    "hit": null,
    "dir_hit": null
   },
@@ -232,7 +232,7 @@
    "ref_date": "2026-12-17",
    "status": "대기",
    "ret3": null,
-   "max3": 2.25,
+   "max3": 2.63,
    "hit": null,
    "dir_hit": null
   },
@@ -245,7 +245,7 @@
    "ref_date": "2026-12-17",
    "status": "대기",
    "ret3": null,
-   "max3": 0.94,
+   "max3": 2.03,
    "hit": null,
    "dir_hit": null
   },
@@ -284,7 +284,7 @@
    "ref_date": "2026-12-17",
    "status": "대기",
    "ret3": null,
-   "max3": 1.0,
+   "max3": 1.27,
    "hit": null,
    "dir_hit": null
   },
