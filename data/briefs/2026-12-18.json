@@ -128,7 +128,7 @@
   "mid": {
    "slot": "mid",
    "label": "장중 한국장",
-   "collected_at": "2026-12-18T15:58+09:00",
+   "collected_at": "2026-12-18T16:46+09:00",
    "notes": [],
    "indices": [
     {
@@ -149,12 +149,18 @@
     },
     {
      "name": "달러 환율",
-     "value": 1342.75,
-     "chg": -0.77,
+     "value": 1343.8,
+     "chg": -0.69,
      "date": "2026-12-18"
     }
    ],
    "headlines": [
+    {
+     "title": "[증시 브리핑] 코스닥, 외국인 기관 순매수에 상승 마감",
+     "source": "센머니",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIUGlmS0xFelJVUDE0d3RKVzh3Vkg4WEkwTXJsQVpwS1lENGNFY292b25sUE5kaW5BeGtoS3NvVTZqTlFVWkhvYnM1Mk5ZQVFjSnVvZDhCcHJsd214MEc0bXN5Y2FTa0RxdUtNcw?oc=5",
+     "time": "2026-12-18T15:32+09:00"
+    },
     {
      "title": "국장 26% 빠질 때 44% 뛴 삼성E&A⋯외국인 순매수 1위",
      "source": "아이뉴스24",
@@ -220,19 +226,13 @@
      "source": "뉴스핌",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11ZktGbThZVU1oWWthS2pidlZISXUzQmdsZV9qbkxUSU5ncHhueVpaODJYSV9TTW1XMThwdTZCY1NYT3RXb1lJUnNNRVZfUXBVYTQ4T3N5cTJWTGdO?oc=5",
      "time": "2026-12-18T11:30+09:00"
-    },
-    {
-     "title": "[장중수급포착] 비에이치아이, 외국인/기관 동시 순매수… 주가 +5.23%",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ncXJxWGVuSlgtcktCdVpZZHVBMlJ0XzFuX0Q0bXo0OHZVY1B5OUttYlFOU3B0MUpHazlEWHJmUVlzMWwyY2RmeTZhRGdRZ1FKUFlob0JjNHMyUk1X?oc=5",
-     "time": "2026-12-18T11:30+09:00"
     }
    ],
    "strong_sectors": [
     {
      "name": "통신장비",
-     "chg": 9.93,
-     "amt": 3780,
+     "chg": 11.34,
+     "amt": 3956,
      "top": [
       "우리넷",
       "대한광통신",
@@ -241,8 +241,8 @@
     },
     {
      "name": "증권",
-     "chg": 8.95,
-     "amt": 2634,
+     "chg": 9.27,
+     "amt": 2637,
      "top": [
       "다우데이타",
       "메리츠금융지주",
@@ -251,8 +251,8 @@
     },
     {
      "name": "생물공학",
-     "chg": 8.06,
-     "amt": 3986,
+     "chg": 7.91,
+     "amt": 4012,
      "top": [
       "에이비엘바이오",
       "알테오젠",
@@ -261,8 +261,8 @@
     },
     {
      "name": "자동차부품",
-     "chg": 4.49,
-     "amt": 6590,
+     "chg": 4.61,
+     "amt": 6618,
      "top": [
       "현대모비스",
       "삼현",
@@ -271,8 +271,8 @@
     },
     {
      "name": "건설",
-     "chg": 4.28,
-     "amt": 3199,
+     "chg": 4.57,
+     "amt": 3218,
      "top": [
       "삼성E&A",
       "현대건설",
@@ -283,8 +283,8 @@
    "weak_sectors": [
     {
      "name": "화장품",
-     "chg": -3.17,
-     "amt": 1838,
+     "chg": -3.04,
+     "amt": 1845,
      "top": [
       "에이피알",
       "코스맥스",
@@ -293,8 +293,8 @@
     },
     {
      "name": "석유와가스",
-     "chg": -2.8,
-     "amt": 2131,
+     "chg": -2.62,
+     "amt": 2134,
      "top": [
       "SK",
       "SK이노베이션",
@@ -303,8 +303,8 @@
     },
     {
      "name": "IT서비스",
-     "chg": -1.21,
-     "amt": 7000,
+     "chg": -1.09,
+     "amt": 7058,
      "top": [
       "LG씨엔에스",
       "삼성에스디에스",
@@ -314,96 +314,110 @@
    ],
    "leaders": [
     {
-     "name": "SK하이닉스",
-     "code": "000660",
-     "chg": 0.08,
-     "amt": 36615,
-     "industry": "반도체와반도체장비"
-    },
-    {
      "name": "다비오",
      "code": "0012G0",
-     "chg": 180.0,
-     "amt": 16268,
+     "chg": 174.0,
+     "amt": 16706,
      "industry": "소프트웨어"
-    },
-    {
-     "name": "삼성전기",
-     "code": "009150",
-     "chg": 0.1,
-     "amt": 5845,
-     "industry": "전자장비와기기"
     },
     {
      "name": "안랩",
      "code": "053800",
-     "chg": 5.52,
-     "amt": 3287,
+     "chg": 5.84,
+     "amt": 3321,
      "industry": "소프트웨어"
     },
     {
      "name": "현대모비스",
      "code": "012330",
-     "chg": 5.64,
-     "amt": 3164,
+     "chg": 6.03,
+     "amt": 3168,
      "industry": "자동차부품"
     },
     {
      "name": "삼성E&A",
      "code": "028050",
-     "chg": 4.97,
-     "amt": 2174,
+     "chg": 5.26,
+     "amt": 2188,
      "industry": "건설"
     },
     {
      "name": "하나금융지주",
      "code": "086790",
-     "chg": 2.53,
+     "chg": 1.96,
      "amt": 1908,
      "industry": "은행"
     },
     {
      "name": "NAVER",
      "code": "035420",
-     "chg": 1.14,
-     "amt": 1894,
+     "chg": 0.8,
+     "amt": 1898,
      "industry": "양방향미디어와서비스"
     },
     {
      "name": "두산에너빌리티",
      "code": "034020",
-     "chg": 3.28,
-     "amt": 1748,
+     "chg": 4.1,
+     "amt": 1757,
      "industry": "기계"
     },
     {
      "name": "현대차",
      "code": "005380",
-     "chg": 2.83,
-     "amt": 1726,
+     "chg": 3.21,
+     "amt": 1729,
      "industry": "자동차"
+    },
+    {
+     "name": "KB금융",
+     "code": "105560",
+     "chg": 0.29,
+     "amt": 1449,
+     "industry": "은행"
+    },
+    {
+     "name": "윈스테크넷",
+     "code": "136540",
+     "chg": 5.49,
+     "amt": 1418,
+     "industry": "소프트웨어"
     }
    ],
    "hot": [
     {
      "name": "다비오",
      "code": "0012G0",
-     "chg": 180.0,
-     "amt": 16268,
+     "chg": 174.0,
+     "amt": 16706,
      "industry": "소프트웨어"
     },
     {
      "name": "현대모비스",
      "code": "012330",
-     "chg": 5.64,
-     "amt": 3164,
+     "chg": 6.03,
+     "amt": 3168,
      "industry": "자동차부품"
+    },
+    {
+     "name": "삼성E&A",
+     "code": "028050",
+     "chg": 5.26,
+     "amt": 2188,
+     "industry": "건설"
+    },
+    {
+     "name": "HD현대중공업",
+     "code": "329180",
+     "chg": 6.56,
+     "amt": 1279,
+     "industry": "조선"
     },
     {
      "name": "우리넷",
      "code": "115440",
-     "chg": 22.18,
-     "amt": 949,
+     "chg": 26.23,
+     "amt": 1024,
      "industry": "통신장비"
     },
     {
@@ -416,30 +430,16 @@
     {
      "name": "두산",
      "code": "000150",
-     "chg": 6.85,
-     "amt": 903,
+     "chg": 6.69,
+     "amt": 906,
      "industry": "복합기업"
     },
     {
-     "name": "에이비엘바이오",
-     "code": "298380",
-     "chg": 8.68,
-     "amt": 734,
-     "industry": "생물공학"
-    },
-    {
-     "name": "다우데이타",
-     "code": "032190",
-     "chg": 29.85,
-     "amt": 730,
-     "industry": "증권"
-    },
-    {
-     "name": "넥스아이",
-     "code": "493410",
-     "chg": 16.74,
-     "amt": 725,
-     "industry": "생물공학"
+     "name": "한컴위드",
+     "code": "054920",
+     "chg": 12.12,
+     "amt": 739,
+     "industry": "비철금속"
     }
    ],
    "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
