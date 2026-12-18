@@ -555,7 +555,8 @@ def current_slot(t=None):
 
 # ── Claude 평가 채점 ──────────────────────────────────────
 def score_evals():
-    """클로드코드가 쓴 평가를 3거래일 뒤 종가로 채점. 추천은 오르면, 비추천은 내리면 적중. 보류는 기록만."""
+    """클로드코드가 쓴 평가를 3거래일 뒤 종가로 채점. 추천은 오르면, 비추천은 내리면 적중.
+    방향(direction: 오름/내림)은 보류까지 모든 종목을 채점한다. 방향이 없으면 추천=오름, 비추천=내림으로 본다."""
     rows, cache = [], {}
     for p in sorted((DATA / "claude").glob("*.json")):
         rec = load(p, {})
@@ -571,8 +572,11 @@ def score_evals():
                 except Exception:
                     cache[code] = None
             df = cache[code]
+            direction = ev.get("direction") if ev.get("direction") in ("오름", "내림") else \
+                {"추천": "오름", "비추천": "내림"}.get(ev["rating"])
             row = {"date": rec.get("date"), "ticker": code, "name": ev.get("name", code), "rating": ev["rating"],
-                   "ref_date": ref_date, "status": "대기", "ret3": None, "max3": None, "hit": None}
+                   "direction": direction, "ref_date": ref_date, "status": "대기", "ret3": None, "max3": None,
+                   "hit": None, "dir_hit": None}
             if df is not None:
                 idx = df.index.strftime("%Y-%m-%d")
                 pos = np.where(idx == ref_date)[0]
@@ -585,6 +589,8 @@ def score_evals():
                     if len(after) >= 3:
                         row["ret3"] = r1((after["Close"].iloc[2] / base - 1) * 100)
                         row["status"] = "끝"
+                        if direction:
+                            row["dir_hit"] = row["ret3"] > 0 if direction == "오름" else row["ret3"] < 0
                         if ev["rating"] != "보류":
                             row["hit"] = row["ret3"] > 0 if ev["rating"] == "추천" else row["ret3"] < 0
             rows.append(row)
@@ -592,9 +598,11 @@ def score_evals():
     summary = {k: {"n": len(v), "hit": sum(r["hit"] for r in v)}
                for k, v in (("추천", [r for r in done if r["rating"] == "추천"]),
                             ("비추천", [r for r in done if r["rating"] == "비추천"]))}
+    dd = [r for r in rows if r["dir_hit"] is not None]
+    summary["방향"] = {"n": len(dd), "hit": sum(r["dir_hit"] for r in dd)}
     save(DATA / "score.json", {"updated": now().isoformat(timespec="minutes"), "summary": summary,
                                "rows": rows[-200:],
-                               "rule": "평가 직전 종가 → 3거래일 뒤 종가. 추천은 +면 적중, 비추천은 −면 적중. 보류는 채점 안 함."})
+                               "rule": "평가 기준 종가 → 3거래일 뒤 종가. 방향은 '오름'이면 +, '내림'이면 −일 때 맞음 (보류 포함 모든 종목). 추천은 +면, 비추천은 −면 적중."})
 
 
 def write_index():

@@ -64,12 +64,13 @@
    - 자료가 부족하면(시세 없음 등) 평가하지 않고 빼거나 보류 + 이유
 4. `data/claude/오늘.json`의 `evals`에 종목별로 쓴다 (키는 ticker):
    ```
-   "009150": {"name": "삼성전기", "rating": "추천|보류|비추천",
+   "009150": {"name": "삼성전기", "rating": "추천|보류|비추천", "direction": "오름|내림",
               "summary": "목록에 보일 한 줄 (25자 안팎)",
               "reasons": ["근거 2~4개, 숫자는 자료에 있는 것만"],
               "entry": "들어가려면 확인할 것 (가격·조건)", "invalid": "이렇게 되면 생각을 바꿈",
               "news_summary": "최근 뉴스 한두 줄", "ref_date": "stats.date 그대로", "ref_price": stats.price}
    ```
+   - `direction`은 **보류까지 모든 종목에 꼭** 쓴다: 3거래일 뒤 종가가 기준 종가보다 오를지(오름) 내릴지(내림). 애매해도 더 가능성 높은 쪽을 고른다 (사용자가 "오를지 내릴지" 적중률을 보려고 함)
    파일 맨 위에 `"date": "오늘", "written_at": "..."`. `ref_date`는 채점 기준(그날 종가 → 3거래일 뒤 종가)이라 꼭 `stats.date`를 쓴다.
 5. `git add data/claude data/flows.json` → commit → push. 채점(`score.json`)은 다음 클라우드 수집 때 자동 갱신된다
 6. 사용자에게 결과를 짧게 알려준다 (추천·비추천 종목과 이유 한 줄씩, 투자 권유 아님)
