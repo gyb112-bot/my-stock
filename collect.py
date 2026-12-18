@@ -116,6 +116,32 @@ def money_traded(df):
     return out or None
 
 
+# ── 미국 섹터별 돈의 흐름 (섹터 ETF로 어림) ─────────────────────────
+# 미국은 외국인·기관 매매 자료가 공개되지 않아서, 섹터 ETF의 거래대금과
+# '추정 순유입'(그날 종가가 고가·저가 사이 어디서 끝났는지 × 거래대금)으로 대신 본다
+US_SECTOR_ETFS = [("XLK", "기술"), ("SMH", "반도체"), ("XLC", "통신·인터넷"), ("XLY", "경기소비재"),
+                  ("XLP", "필수소비재"), ("XLV", "헬스케어"), ("XLF", "금융"), ("XLE", "에너지"),
+                  ("XLI", "산업재"), ("XLB", "소재"), ("XLU", "유틸리티·전력"), ("XLRE", "부동산")]
+
+
+def us_sector_money(notes):
+    out = []
+    for etf, name in US_SECTOR_ETFS:
+        try:
+            df = daily(etf, 200)
+            rng = (df["High"] - df["Low"]).replace(0, np.nan)
+            clv = (((df["Close"] - df["Low"]) - (df["High"] - df["Close"])) / rng).fillna(0)
+            flow = clv * df["Close"] * df["Volume"]
+            c = df["Close"]
+            ret = lambda n: r1((c.iloc[-1] / c.iloc[-1 - n] - 1) * 100) if len(c) > n else None
+            out.append({"etf": etf, "name": name, "date": df.index[-1].strftime("%Y-%m-%d"),
+                        "chg": ret(1), "chg5": ret(5), "chg20": ret(20), "amt": money_traded(df),
+                        "flow": {f"d{n}": round(float(flow.iloc[-n:].sum())) for n in (1, 5, 20)}})
+        except Exception as e:
+            notes.append(f"미국 섹터 {etf} 못 받음: {type(e).__name__}")
+    return out
+
+
 # ── 이평선(이동평균선) 분석 ─────────────────────────────────
 # 전광판에 나오는 순서. 혼조는 전광판에 안 나온다
 MA_KINDS = ["돌파", "골든크로스", "눌림목", "정배열", "이탈", "역배열", "혼조"]
@@ -344,7 +370,7 @@ def collect_watchlist():
         notes.append(f"{no_news}개 종목은 최근 뉴스가 비어 있어요 (구글 뉴스가 막았을 수 있어요)")
     extra = {"watchlist": [w["ticker"] for w in WATCHLIST],
              "sectors": [{"name": n, "tickers": [c for _, c, _ in st]} for n, st in SECTORS],
-             "usdkrw": r1(usdkrw), "ma_kinds": MA_KINDS}
+             "usdkrw": r1(usdkrw), "ma_kinds": MA_KINDS, "us_sectors": us_sector_money(notes)}
     (DATA / "charts.json").write_text(json.dumps({"collected_at": now().isoformat(timespec="minutes"), "stocks": charts},
                                                  ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     return stocks, notes, extra
