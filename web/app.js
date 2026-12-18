@@ -5,7 +5,7 @@ const state = {
   date: null, slot: null, open: null, allNews: false,
   mkt: localStorage.getItem("mkt") || "전체", filter: "전체", sort: localStorage.getItem("sort") || "기본",
   tab: localStorage.getItem("tab") || "관심",
-  board: localStorage.getItem("board") || "전체", boardMore: {},
+  board: localStorage.getItem("board") || "미국 | 한국", boardMore: {},
   focusView: localStorage.getItem("focusView") || "섹터별",
   flowSpan: localStorage.getItem("flowSpan") || "5일",
   flowView: localStorage.getItem("flowView") || "지도", mapMkt: localStorage.getItem("mapMkt") || "국내",
@@ -197,23 +197,27 @@ function focusScore(s) {
 function drawBoard() {
   const all = (state.latest?.stocks || []).filter(maOf);
   const wl = new Set(state.latest?.watchlist || []);
-  const scopes = ["전체", "관심", "국내", "해외"];
-  if (!scopes.includes(state.board)) state.board = "전체";
+  const SPLIT = "미국 | 한국", scopes = [SPLIT, "전체", "관심", "국내", "해외"];
+  if (!scopes.includes(state.board)) state.board = SPLIT;
   $("board-seg").innerHTML = scopes.map(k => `<span class="${k === state.board ? "on" : ""}">${k}</span>`).join("");
   document.querySelectorAll("#board-seg span").forEach(e => e.onclick = () => { state.board = e.textContent; localStorage.setItem("board", state.board); drawBoard(); });
-  const stocks = all.filter(s => state.board === "전체" || (state.board === "관심" ? wl.has(s.ticker) : (state.board === "국내") === (s.market === "KR")));
+  const split = state.board === SPLIT;
+  const stocks = all.filter(s => split || state.board === "전체" || (state.board === "관심" ? wl.has(s.ticker) : (state.board === "국내") === (s.market === "KR")));
   const dates = stocks.map(s => s.stats.date).sort();
-  $("board-sub").textContent = `${stocks.length}종목 · ${md(dates[dates.length - 1])} 종가 기준 · 단기 추세매매 관점 자동 분류 · 추천이 아니라 먼저 들여다볼 순서예요`;
-  const scored = stocks.map(s => ({ s, ...focusScore(s) }));
+  $("board-sub").textContent = `${stocks.length}종목 · ${split ? "종목마다 각 나라 최근" : md(dates[dates.length - 1])} 종가 기준 · 단기 추세매매 관점 자동 분류 · 추천이 아니라 먼저 들여다볼 순서예요`;
   const byScore = (a, b) => b.score - a.score || (b.s.marcap || 0) - (a.s.marcap || 0);
-  const focus = scored.filter(x => x.score >= 3).sort(byScore).slice(0, 8);
   const chgB = s => `<b class="${cls(s.stats.chg)}">${pct(s.stats.chg, 1)}</b>`;
-
   // 흐르는 글자 (전광판 느낌). 집중 종목, 없으면 돌파·골든크로스
-  const mq = (focus.length ? focus : scored.filter(x => ["돌파", "골든크로스"].includes(maOf(x.s).kind)).sort(byScore).slice(0, 8));
+  const scoredAll = stocks.map(s => ({ s, ...focusScore(s) }));
+  const focusAll = scoredAll.filter(x => x.score >= 3).sort(byScore).slice(0, 8);
+  const mq = (focusAll.length ? focusAll : scoredAll.filter(x => ["돌파", "골든크로스"].includes(maOf(x.s).kind)).sort(byScore).slice(0, 8));
   const mqHTML = mq.map(x => `<span>${MA_INFO[maOf(x.s).kind].icon} ${esc(x.s.name)} ${chgB(x.s)} ${esc(maOf(x.s).kind)}</span>`).join("");
   $("board-marquee").innerHTML = mq.length ? `<div class="mq-in">${mqHTML}${mqHTML}</div>` : "";
 
+  // 한 묶음(종목들)의 오늘 집중 + 분류 칸. tag = 펼치기 상태를 나라별로 따로 기억
+  const boardHTML = (stocks, tag) => {
+  const scored = stocks.map(s => ({ s, ...focusScore(s) }));
+  const focus = scored.filter(x => x.score >= 3).sort(byScore).slice(0, 8);
   const fcard = x => {
     const m = maOf(x.s);
     return `<div class="fcard" data-t="${esc(x.s.ticker)}"><div class="fc-top"><span class="fc-nm">${esc(x.s.name)}</span>${chgB(x.s)}</div>
@@ -223,7 +227,7 @@ function drawBoard() {
   const views = ["섹터별", "점수순"];
   if (!views.includes(state.focusView)) state.focusView = "섹터별";
   let h = `<div class="fhead"><div class="ftitle">🔥 오늘 집중 <small>이평선 + 수급·거래량이 같은 방향</small></div>` +
-    `<div class="seg fseg" id="focus-seg">${views.map(k => `<span class="${k === state.focusView ? "on" : ""}">${k}</span>`).join("")}</div></div>`;
+    `<div class="seg fseg">${views.map(k => `<span class="${k === state.focusView ? "on" : ""}">${k}</span>`).join("")}</div></div>`;
   if (!focus.length) {
     h += `<div class="bempty">오늘은 여러 신호가 함께 맞는 종목이 없어요. 아래 분류를 보세요.</div>`;
   } else if (state.focusView === "점수순") {
@@ -250,20 +254,28 @@ function drawBoard() {
 
   h += `<div class="bgrid">` + BOARD_KINDS.map(k => {
     const list = scored.filter(x => maOf(x.s).kind === k).sort(byScore);
-    const more = state.boardMore[k], shown = more ? list : list.slice(0, 6);
+    const more = state.boardMore[tag + k], shown = more ? list : list.slice(0, 6);
     const info = MA_INFO[k];
     return `<div class="bpanel k-${info.tone}"><div class="bp-head"><span>${info.icon} ${k}</span><b>${list.length}</b></div><div class="bp-sub">${esc(info.short)}</div>` +
       (shown.map(x => {
         const g = maOf(x.s).gap20;
         return `<div class="brow" data-t="${esc(x.s.ticker)}" title="${esc(maOf(x.s).why)}"><span class="bn">${esc(x.s.name)}</span><span class="bg">${g == null ? "" : "20선 " + pct(g, 1)}</span>${chgB(x.s)}</div>`;
       }).join("") || `<div class="bp-none">없음</div>`) +
-      (list.length > 6 ? `<button class="bmore" data-k="${k}">${more ? "접기" : `+${list.length - 6}개 더`}</button>` : "") + `</div>`;
+      (list.length > 6 ? `<button class="bmore" data-k="${tag + k}">${more ? "접기" : `+${list.length - 6}개 더`}</button>` : "") + `</div>`;
   }).join("") + `</div>`;
   const nMix = scored.filter(x => maOf(x.s).kind === "혼조").length;
+  return { h, nMix };
+  };
+  let h, nMix;
+  if (split) {
+    const us = boardHTML(all.filter(s => s.market !== "KR"), "us"), kr = boardHTML(all.filter(s => s.market === "KR"), "kr");
+    h = `<div class="bsplit"><div class="bcol"><div class="bcol-h">🇺🇸 미국</div>${us.h}</div><div class="bcol"><div class="bcol-h">🇰🇷 한국</div>${kr.h}</div></div>`;
+    nMix = us.nMix + kr.nMix;
+  } else ({ h, nMix } = boardHTML(stocks, ""));
   h += `<div class="bfoot">방향이 섞인 ${nMix}종목은 뺐어요 · 누르면 아래 종목 상세가 열려요 · 분류 뜻은 '읽는 법'</div>`;
   $("board").innerHTML = h;
   document.querySelectorAll("#board .fcard, #board .brow, #board .fr-it").forEach(e => e.onclick = () => openStock(e.dataset.t));
-  document.querySelectorAll("#focus-seg span").forEach(e => e.onclick = () => { state.focusView = e.textContent; localStorage.setItem("focusView", state.focusView); drawBoard(); });
+  document.querySelectorAll("#board .fseg span").forEach(e => e.onclick = () => { state.focusView = e.textContent; localStorage.setItem("focusView", state.focusView); drawBoard(); });
   document.querySelectorAll("#board .bmore").forEach(e => e.onclick = () => { state.boardMore[e.dataset.k] = !state.boardMore[e.dataset.k]; drawBoard(); });
 }
 // 전광판에서 누른 종목을 아래 목록에서 펼친다
