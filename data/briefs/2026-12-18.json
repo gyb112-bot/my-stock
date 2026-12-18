@@ -4,7 +4,7 @@
   "us": {
    "slot": "us",
    "label": "07:00 미국장",
-   "collected_at": "2026-12-18T07:35+09:00",
+   "collected_at": "2026-12-18T09:03+09:00",
    "notes": [],
    "indices": [
     {
@@ -27,101 +27,101 @@
     },
     {
      "name": "달러 환율",
-     "value": 1339.85,
-     "chg": -0.08,
-     "date": "2026-12-17"
+     "value": 1338.28,
+     "chg": -0.19,
+     "date": "2026-12-18"
     }
    ],
    "headlines": [
     {
-     "title": "미국서 온 좋은 소식에 \"삼전닉스 좋겠네\"…코스피 5100선 회복",
-     "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzZHhsZDFFWXV4ZThwZGVrd01vOGpYcmE1eloyeXJQczBPMmktZHRTLUFyWnpqSm5TRWFGdWdGVS1jTzFRNUJYaklGX3d6OXFYb2pCdnc3U1FTTkpEd2tTbG84ZTdxM2th0gFuQVVfeXFMTUR4UXd3MTB2Z1lOWldVQmh5Z3haSW1iNXdhU2pUUS1kSVVrWUM4TjU4cG5SUDc4V3dQd3JlX2UzTnJYYzdBNGFXWjctZWNWdmxMdk9tUk1kNjg0T1lQYkZGTXRaaXEzWWVtOEgwVGc?oc=5",
-     "time": "2026-12-18T07:27+09:00"
+     "title": "하나증권 \"미국 엔비디아 주가 급등, 삼성전자 SK하이닉스 훈풍 기대\"",
+     "source": "비즈니스포스트",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44dE9JMmlsU2I0b1k1eXZOLXpaVkZPOWZnd2FqOHB0MERZWWFaM2dnS2dVWF9wTE4wX1dtckR4SmJSZTg1OEg2dTdFV0taQUVNSjBON1VET2ItSDk3T2U5YUJtR3FRdHBPQ2FsczdXbHdoT2M?oc=5",
+     "time": "2026-12-18T08:46+09:00"
     },
     {
-     "title": "[뉴욕증시] AI 반도체 랠리에 급등세…나스닥 4%↑",
-     "source": "파이낸셜포스트",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XOE1CcGQxSGp2bXNpM3Vtd3JMaGptdVhQUUJENW9FaHBXZ3ZmaE9QbXR0RE9tejloa3NwdkVSWGlMcXM0SWxFdk1jNF9vUURmeUlSNzNKNnR2WU8yQTdpOG9pSmg3bVBqM0JrZlUzUUlLNzZE?oc=5",
-     "time": "2026-12-18T07:27+09:00"
+     "title": "엔비디아, 상무장관 옹호 덕 MS 제치고 미국증시 시총 3위 복귀",
+     "source": "게임톡",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43NllnMl9tSWxvMS1mb3VZU09aeDFNb1lOSS1Rd3BzR3pWa2hndndkUlE3YVRSUnRYMlh6Y2VOQVhubk5pWVZXTFFyc0lBSV82a0IzaFcwQ2JmVDNiaThfbGVTQm5td1NSZzFueQ?oc=5",
+     "time": "2026-12-18T08:37+09:00"
     },
     {
-     "title": "[뉴욕증시 마감] AI 투자심리 회복에 일제히 상승…나스닥 4.14%↑",
-     "source": "아주경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JTk8tc05TaWtCeU54VHZ4VjJTTUN2YlFGN3NNM3l4SkJIdUpaZ2JVVkRqeml5QktyQmFOdUFEd3ZBLVJsWFdtcmNVOU5WQUJXR2RXbWlVMER2UdIBWEFVX3lxTE1ZUDl5ZTZWeGJ0b1I1c0JsZXR3VFY4cm5sd21wU09ITUNqb19yeUN6UWVRWF9LbG50bTVmWkNnd3B2dGlfV013SWRUZWJCY0I1enE0S3ZEZGk?oc=5",
-     "time": "2026-12-18T07:23+09:00"
+     "title": "[뉴욕증시] AI 투자 불안 완화에 반도체주 급등…나스닥 4.14%↑",
+     "source": "신아일보",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LNXQ5TF9EM2t2dGs5R2NZSTh4bHNDRzdyOHVuTHpia0tzcTE4bUx3a1FQTmdmTDBLNENhLTYtQTFiZlh0WVh3ZnlsLTBwRDNINkMxNkNJNko0UG1LSU4weTZsRWIzT1A5aEM3ODFHUTE?oc=5",
+     "time": "2026-12-18T08:12+09:00"
     },
     {
-     "title": "월가, 18일 사상 최대 옵션만기…관심 집중",
-     "source": "블록미디어",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tQ1JCVXVRUHJSTy1LMjNjLXJfRWNpc05nUUJSRHVZTnJ6RXJqSGctS0xFcGxPRWdnYnlBejk5WkxEMlVnVkNCNlcyV3JmYUU0Y2tjTk56M2o?oc=5",
-     "time": "2026-12-18T07:17+09:00"
+     "title": "\"삼성전자 소식 들고 산타 왔다\" AI 투심 회복에 랠리…나스닥 4.1% ↑[뉴욕증시]",
+     "source": "아시아경제",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LdXdlYjE2dTFheVRRLW5mcUNyM2RQRnlULWVQLXNSLUpFLTF2TnpLajIzZjNHcW5PeGdUSWdjLTNBVThfemVySlBGM2ZwS3k1XzNSSkRnTFdOeXR3NkJEcQ?oc=5",
+     "time": "2026-12-18T08:12+09:00"
     },
     {
-     "title": "뉴욕증시, AI 반도체주 폭등에 일제히 급등…나스닥 4.14%↑",
-     "source": "산경투데이",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FTmZzekxUVGVVMUlWd0M0OWxYMlJhQlVwdUkwQTlqYjhNNVczSjItdE5URml6ZmpSTWVhTHp5bEEzazNNYWI4OTkzUDg3OUdaNFVGRm1BWTYtU05jRHpQMGVERVk0clZ5X0lGNEZxY0PSAXRBVV95cUxPX2lENXN1a1dyU3VudXhzMDJub0NXX0Fhelo3RE5ZWVpZOE1SUGlEU3hwVmkwc0VjNHVYblVYbTh2SlM4Zkd3akJiaHlRR3VkbTlQMG8xQnhqVmIyeUVodllLUkZfOFRZWElDODFGbVJBUm1OWQ?oc=5",
-     "time": "2026-12-18T07:16+09:00"
+     "title": "[마켓뷰] 美 AI주 급등…'이틀 연속 상승' 코스피, 반등세 이어가나",
+     "source": "매일경제 마켓",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YOEd1cjgySzRfTndEeUxyMUZPZ05uMnlNNzZQdFZCRXVEbWZSTXdhbHR1eWc1OU1tdmJnTzctUmRaYW9ObjJ4elNEa0thWlA0MlE?oc=5",
+     "time": "2026-12-18T08:11+09:00"
     },
     {
-     "title": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.14%↑",
-     "source": "공감신문",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85VTFDOE1jT056VzE1MlgzRmtrdTQtNVljU1BSLVZibl8tWGYtaC1YcGJiSWNueUtkcjlpZFFEcncwdkNwNmFGMTNQVFhrbThkUk9SRFZxbl96X1oyMGJ3cG1EcmFtZFNX?oc=5",
-     "time": "2026-12-18T07:15+09:00"
+     "title": "엔비디아·AMD 11% 급등…반도체 랠리에 나스닥 4%↑",
+     "source": "티제이비",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yR2dtcWI1MklzYTd4Qkp2YV9RZmRIRy1lNkJ5cjhPRjQ2VkxpcUNvZWxNLWQ4V2V3YnNBMU5Nc1BGdWZpLTBiRW9xSmM0ZmRheTg2NktxX05Nbnhk?oc=5",
+     "time": "2026-12-18T08:10+09:00"
     },
     {
-     "title": "뉴욕증시 나스닥 4% 폭등…삼성전자·SK하이닉스 상승 탄력 받나",
-     "source": "ABC뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01YXFIQnlHbnBZbE9YLUFPY2NXeFpaeDd3S0F0UHBrUWprYllleUR2THY2dnVLVlJOMC1VdnRyUGlFNFp1MlZsV3RtSjZjdjZ3VjNFejFOUDFWSWRQeDB3RnNfMNIBZ0FVX3lxTFBtVi1NcmJXMXpPVHVNdS1hRzM0dDNKNXV1b0VKLW9rYmhIN3VrcVpORUh5cFVJOTdMUnZ0b0xYUDdUb3ZUM1J0NzlpbWFqcmgxaDhXSVUxSHBHREZVWDZ1c19mM29CQzQ?oc=5",
-     "time": "2026-12-18T07:06+09:00"
+     "title": "[뉴욕증시] AI 반도체 랠리, 나스닥 4% 급등···호실적에도 마이크론 시간외 4%↓",
+     "source": "서울파이낸스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPdzBheE5KOUpIMzRKWkJ1QWdYdU83X0IxdFUtM2tYU1MxQ3FfT1VjNjJKdjQ4bVFQNGVnWDRYMFBmY211Q3ZuTk5IS3UwQXJjYjNhMlpjUXJ0UkdqUEhmM2RkLUNuVDRxRlE?oc=5",
+     "time": "2026-12-18T08:02+09:00"
     },
     {
-     "title": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1% 상승",
-     "source": "스페셜타임스",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4VjFQMnVBbGVZcnRlQV9Hb0U2SjB2cXk5dDB0NHR5dTZ2M2hoX3BwcU8wYlhBNUpaNTVrV0R3ODZDZmE3cVZqMHpKd0N3SXZpeUFUT1pSZjYySzhMV3Z2QVNmUEtWNFBxRXpNbHVXTWdPMmM?oc=5",
-     "time": "2026-12-18T07:06+09:00"
+     "title": "뉴욕증시, 반도체 랠리에 급등 마감…나스닥 4.1% ↑",
+     "source": "SBS Biz",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rOUVmM2tfTE5seEZFYzZhcTRZanZ5UW5MYnl0TVo5a2tTYnhkSTBQMmV0UjZQZllJa0hYV3M0MW9NOTk0a05KaE5SVzBpX3RUTTBR0gFYQVVfeXFMT09ZU3BEbC1aUWl0dDJvdGFMYm9IdFZzdUZHZng1X19WYlYzdGk4N1FGNFhsemlHaUhpSFBwSmpVODVMb2drYVhUWHZHVG14UlpHd2VNVGtxUg?oc=5",
+     "time": "2026-12-18T07:58+09:00"
     },
     {
-     "title": "미국증시 나스닥 4.1% 급등…비트코인·리플 시세 반등에도 거래 위축",
-     "source": "톱스타뉴스",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE92UW9lZGhPclVQVFRFemlWU01UaFlXSlc2dkpCbW1lZ1pHT2ZHWEFoUWhTeHhGUjVOYTlEdlEyTjhLRkR2SXg1ZkdpamJHakE2T3pycXAzZHhFdzVDVkFfblBTNUYySXRRYTcxcVI2dHBMZw?oc=5",
-     "time": "2026-12-18T07:01+09:00"
+     "title": "[1218개장체크] 美 증시, AI 투자 낙관론 재점화 속 투자심리 개선",
+     "source": "인포스탁데일리",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBYWpNNVdMczhoTm1ONktkdFh3VGQxdDFqdG1janhmV28tTHk1OGNDdGRHSms1RlA1WmFaY0I3cURQaGItYUgtVHppMzN6aXNLQzJCSFphZ0hBVUgzb0JmWG5sdGs2dThrdGFMM2pTWmtDQmVGNlE?oc=5",
+     "time": "2026-12-18T07:58+09:00"
     },
     {
-     "title": "뉴욕증시 나스닥 4.14%·엔비디아 11.75% 급등…삼성전자·SK하이닉스도 '훈풍 불까'",
-     "source": "KBC광주방송",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BOEFhMW9nTTktdnFvQ3NSak51QlNoOHNpek5NVm84Vk1YWjVTYmxwNF9MeFJ6ejdHcHRPZnMxZ0c0Q29BdjZ0eXl6YzlibV9tQUNaWWxNSDlNajdESzVqVw?oc=5",
-     "time": "2026-12-18T06:59+09:00"
+     "title": "[개장] 뉴욕증시, AI 투심 회복에 상승..나스닥 4%↑",
+     "source": "알파경제",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84aU05M3NJeDZRVmxuMGhEZGdMZDJZcmZZT2RXeFFxbm5Gcjk2Tnp6QmZsWVpja0EtZVZkNlhwT2xGYmxneWJDaUlzaWdONXh5UlI0b2dZWE5lRzV6ejhveTN4UWgyaG8tM1ZQQ0JR?oc=5",
+     "time": "2026-12-18T07:57+09:00"
     },
     {
-     "title": "뉴욕증시, AI 반도체 주도 산타랠리 기대감에 급등...나스닥 4.14%↑",
-     "source": "증권일보",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Md2JqQlhHQVpsczZpUmd6MGtJLWVyd055eWpKRlVWZk8yalcxYmk5dzJRN0haa2VxSGlFNmFBdnFEeE9ycXJLV0s4akh5RmlEeTdJSmZwQXdIV0xYV3R6bQ?oc=5",
-     "time": "2026-12-18T06:55+09:00"
+     "title": "미국 증시 폭등! 그러나 마이크론 급락 중",
+     "source": "네이버 프리미엄콘텐츠",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVVE1NWdFNG9pU2QzTDlYRTVyTUZ0OVFJb0YtT3NjS2sxSkRnNnk5NzQ0MTREYVNFUHpIYktta2VFR2N0RlpSVkFyNzhsYzRaYkllYmhHeGoyRVhseW45bDd0SHdiOExXcFNYSnY0dlM5NlB4eWpGV25xV2ZNdTREX1FrR2xFVEIyU2pj?oc=5",
+     "time": "2026-12-18T07:47+09:00"
     },
     {
-     "title": "AI 비관론 걷히나…나스닥 4%·반도체 이틀새 15%↑[월스트리트in]",
-     "source": "이데일리",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSDI1RGVNNGJzdmExYjVzMXJyUmFSenZFbjlLRlpzb3JiaTh5U0lJemZmcnNBM3M4RUpmeGhodURwZlMzVGswU1B2aFJERVhWTC15YW9mU1JvWGYwTGFQSUhRTG9CcXJhQ256aVZwQmx1aVM2UjY5TThWZWs3Rmx5MQ?oc=5",
-     "time": "2026-12-18T06:53+09:00"
+     "title": "뉴욕증시, 기술주 반등에 급등 마감…나스닥 4.1% 올라",
+     "source": "조세일보",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zRnJ6cDFNZHdIWl83bU1aS1RNTlMxRklRbVBzZ01kM3dNWFdEZWhTZVU2X2pEeFZYOElhSG1WWXZYVGFFcFFlLWMxT19Ca2dwbFZnU2haUFQtQmNxYjJz?oc=5",
+     "time": "2026-12-18T07:45+09:00"
     },
     {
-     "title": "[글로벌증시] 뉴욕증시 상승마감…엔비디아 12% 급등",
-     "source": "연합뉴스TV",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOV0xOUE1zd3k4QTMtVXpTNXRtTUpZa0JseFlSVGRGbklOZmVYSnpkb1FQcGJHbXhHZU9Rb0pVMU1uN0lBMFFwdllWNFdmeHNkMjBoNDJhWFRSQ3VoakxVQ2tOSUhkdWM?oc=5",
-     "time": "2026-12-18T06:50+09:00"
+     "title": "[오늘의 글로벌마켓] 뉴욕증시, AI 및 반도체주, 이틀째 강세...3대지수 급등",
+     "source": "오피니언뉴스",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tQjROOE9fcUR5SXFleERhaHJ4MVhEUTdMb2xXMjRzM2ZDX3FEbWV3YktCOTRaanQwMGdRdkVjNUFEQXpNMjNvZmM3d19KejlpTmVGY3BVYk43enBZdVZWUkRQXzJENE9xWlFTeGhQaXE?oc=5",
+     "time": "2026-12-18T07:42+09:00"
     },
     {
-     "title": "미국증시 나스닥 4.14% 급등…엔비디아 규제 우려 완화, AI주 반등",
-     "source": "톱스타뉴스",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kSXQ2RWJmcTdqZEkzRlY5ejdGRzJHRWFocEpUVVkyTkc4R2l4Mm9rSFdkWUxraVFxNWNaaUF6NmY1QlZtMVlQZmFXM0tYTWMxTkpXTm44eHNyNnJlUVhMMnhqLVNDR3U5a2hpMkE2YkpJQQ?oc=5",
-     "time": "2026-12-18T06:50+09:00"
+     "title": "월가 전문가 \"2027년 증시 파티 마지막 기회…2028년 3대 위험 경계\"",
+     "source": "KB Think",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04Y2s2OFVUOUVKZzhnZkpuajhIWjdWdVM3X2EzOGZTUDlIb0pmMFNOSUl1Qml5OUZQcWRsWGo5b1VYbFUxeFF5dzBiNVN6S3RmdHF0M3lXY0wxajJ5TG5pZVVRZ0lTWlk1bzM3Q1hSWFI4UQ?oc=5",
+     "time": "2026-12-18T07:39+09:00"
     },
     {
-     "title": "[속보] 뉴욕증시, 이틀째 상승 마감…엔비디아 11.75% 급등에 나스닥 4%↑",
-     "source": "데일리안",
-     "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxONThVamhZR0ZmNnZ4czNGMTA1bGlWZWhJS1dTbk1yUnNyaV9kc3dnMnc3N05PWFJ0SC1PMXlnLS03bjNMX2E0ZlMxUGo4cU1rQVhFc3d3cURzUmhRaV9GZl9Ra1VkTGJFVEVSYXY0YmtReTZZNXk3T0FRSENxeXpNQkVUaFFoX0hfam0xQUtwR0NIeGNSOEtHbGpHNnMtYmRISWRCLWxkdjVwRVJxR21iV1ZJdG5BTTBJMC1qNTJsMzlHdWgtdlZtalVudDg3WjI1eTdjOGIxTDJEN1lDZ1VHYnVoZlE5YVpBaDFSb0N3VnoxSnpmcTc1dTE1Y2E0NzBWVDNxYVVpWjVOWkxrQXdXNTdaa2ZWOWdCQklOa1NhMy1RcTg?oc=5",
-     "time": "2026-12-18T06:39+09:00"
+     "title": "뉴욕｜美 반도체지수 이틀 새 15% 폭등…엔비디아·AMD 11%대 급등",
+     "source": "OBC 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qRTNxNUs0M2xvdjNEQWRzUGFNeXZxTVlVaE9oem9NSnR0dHFZM2xrN2JDWHF4U0c1cEpLSFFIZDVnZU9rdVJTX09qQ2hpS3pNdllCa3FYVHhTdlRjNGpSWXh6X0dkQXlib2c?oc=5",
+     "time": "2026-12-18T07:39+09:00"
     }
    ]
   }
