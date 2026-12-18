@@ -1,6 +1,7 @@
 # 무료 자료 모으기 (AI·주문 없음). GitHub 시계는 UTC라서 한국 시간보다 9시간 느리다.
 #   22:00 UTC 일~금 = 한국 07:00 월~토 (미국장)
-#   01:30 UTC 월~금 = 한국 10:30 월~금 (한국장 중간)
+#   00:07~06:47 UTC 20분마다 월~금 = 한국 09:07~15:47 (한국장 중간)
+#     :47 은 뉴스까지 새로, :07·:27 은 빠른 수집(뉴스는 지난번 것 그대로, QUICK=1)
 #   09:00 UTC 월~금 = 한국 18:00 월~금 (한국장 마감)
 # GitHub 사정으로 몇 분~수십 분 늦게 돌 수 있다.
 name: collect
@@ -8,7 +9,8 @@ name: collect
 on:
   schedule:
     - cron: "0 22 * * 0-5"
-    - cron: "30 1 * * 1-5"
+    - cron: "47 0-6 * * 1-5"
+    - cron: "7,27 0-6 * * 1-5"
     - cron: "0 9 * * 1-5"
   workflow_dispatch:
     inputs:
@@ -44,7 +46,8 @@ jobs:
         run: |
           case "${{ github.event.schedule }}" in
             "0 22 * * 0-5") SLOT=us ;;
-            "30 1 * * 1-5") SLOT=mid ;;
+            "47 0-6 * * 1-5") SLOT=mid ;;
+            "7,27 0-6 * * 1-5") SLOT=mid; echo "QUICK=1" >> "$GITHUB_ENV" ;;
             "0 9 * * 1-5")  SLOT=close ;;
             *)              SLOT="${{ inputs.slot }}" ;;
           esac
