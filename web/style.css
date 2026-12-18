@@ -280,3 +280,4 @@ html{scroll-behavior:smooth} section.card{scroll-margin-top:100px}
 @media(max-width:820px){.bsplit{grid-template-columns:1fr}}
 .bsplit .bg{display:none} .bsplit .brow{grid-template-columns:minmax(0,1fr) auto}
 .mn-n small{font-weight:500;color:var(--muted);font-size:11px}
+.score-big .main{grid-column:1/-1;background:#fff4e5} .score-big .main b{font-size:26px}

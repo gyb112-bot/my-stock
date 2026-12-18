@@ -400,7 +400,7 @@ function drawList() {
       <div style="min-width:0"><div class="nm">${esc(s.name)} ${tagsHTML(s)}</div><div class="one">${esc(one)}</div></div>
       <div class="r hide-m">${spark(st?.spark)}</div>
       <div class="pb"><div class="price">${price(st, s.market)}</div><div class="chg ${cls(st?.chg)}">${pct(st?.chg)}</div></div>
-      <div>${e ? `<div class="pill p-${esc(e.rating)}">${esc(e.rating)}</div>` : state.tab === "관심" ? `<div class="c p-none">평가 전</div>` : ""}</div></div>`;
+      <div>${e ? `<div class="pill p-${esc(e.rating)}">${esc(e.rating)}${e.direction ? (e.direction === "오름" ? " ↑" : " ↓") : ""}</div>` : state.tab === "관심" ? `<div class="c p-none">평가 전</div>` : ""}</div></div>`;
     if (state.open === s.ticker) h += detailHTML(s, e, evDate);
     return h;
   }).join("") || `<div class="empty" style="margin-top:8px">조건에 맞는 종목이 없어요.</div>`;
@@ -427,7 +427,7 @@ function detailHTML(s, e, evDate) {
   // Claude 평가
   if (e) {
     const stale = st?.date && e.ref_date && st.date > e.ref_date;
-    h += `<div class="box"><h3>Claude 평가 <span class="pill p-${esc(e.rating)}" style="padding:3px 10px">${esc(e.rating)}</span><span class="sub" style="margin:0;font-weight:400">${esc(evDate)} · 기준 ${esc(e.ref_date || "")} 종가</span></h3>
+    h += `<div class="box"><h3>Claude 평가 <span class="pill p-${esc(e.rating)}" style="padding:3px 10px">${esc(e.rating)}</span>${e.direction ? `<span class="${e.direction === "오름" ? "up" : "dn"}" style="font-size:14px">${e.direction === "오름" ? "↑ 3일 뒤 오름 예상" : "↓ 3일 뒤 내림 예상"}</span>` : ""}<span class="sub" style="margin:0;font-weight:400">${esc(evDate)} · 기준 ${esc(e.ref_date || "")} 종가</span></h3>
       ${stale ? `<div class="warn">평가한 뒤 새 거래일(${esc(st.date)}) 시세가 나왔어요. 새로 평가받으려면 "오늘 평가 업데이트해줘"</div>` : ""}
       <ul>${(e.reasons || []).map(x => `<li>${esc(x)}</li>`).join("")}</ul>
       <div class="cond"><div><b>들어가려면 확인할 것</b>${esc(e.entry || "—")}</div><div><b>이렇게 되면 생각을 바꿈</b>${esc(e.invalid || "—")}</div></div>
@@ -533,17 +533,17 @@ function drawGuide() {
 function drawScore() {
   const sc = state.score;
   if (!sc || !sc.rows?.length) { $("score").innerHTML = `<div class="sub" style="margin:10px 0 0">아직 채점할 평가가 없어요. 평가하고 3거래일이 지나면 자동으로 채점돼요.</div>`; return; }
-  const box = k => { const x = sc.summary[k] || { n: 0, hit: 0 }; return `<div>${k} 적중<b>${x.n ? Math.round(x.hit / x.n * 100) + "%" : "—"}</b>${x.hit}/${x.n}건</div>`; };
+  const box = (k, label) => { const x = sc.summary[k] || { n: 0, hit: 0 }; return `<div${k === "방향" ? ' class="main"' : ""}>${label || k + " 적중"}<b>${x.n ? Math.round(x.hit / x.n * 100) + "%" : "—"}</b>${x.hit}/${x.n}건</div>`; };
   // 날짜 → 종목 순. 끝난 것만 결과를 보여 주고, 기다리는 건 이름만 한 줄로 묶는다.
-  const rows = sc.rows.filter(r => r.rating !== "보류").sort((a, b) => b.ref_date.localeCompare(a.ref_date) || a.name.localeCompare(b.name));
+  const rows = sc.rows.filter(r => r.direction || r.rating !== "보류").sort((a, b) => b.ref_date.localeCompare(a.ref_date) || a.name.localeCompare(b.name));
   const done = rows.filter(r => r.status === "끝"), wait = rows.filter(r => r.status !== "끝");
   const d5 = s => s.slice(5).replace("-", "/");
   const row = r => `<div class="sc-row"><span class="d">${d5(r.ref_date)}</span><span class="n">${esc(r.name)}</span>
-    <span class="rt ${r.rating === "추천" ? "up" : "dn"}">${esc(r.rating)}</span><span class="${cls(r.ret3)} v">${pct(r.ret3, 1)}</span>
-    <span class="h ${r.hit ? "ok" : "no"}">${r.hit ? "맞음" : "틀림"}</span></div>`;
+    <span class="rt ${r.direction === "오름" ? "up" : r.direction === "내림" ? "dn" : ""}">${esc(r.rating)}${r.direction ? ` · ${r.direction === "오름" ? "↑오름" : "↓내림"}` : ""}</span><span class="${cls(r.ret3)} v">${pct(r.ret3, 1)}</span>
+    <span class="h ${(r.dir_hit ?? r.hit) ? "ok" : "no"}">${(r.dir_hit ?? r.hit) ? "맞음" : "틀림"}</span></div>`;
   const byDay = {};
   wait.forEach(r => (byDay[r.ref_date] ||= []).push(r.name));
-  $("score").innerHTML = `<div class="score-big">${box("추천")}${box("비추천")}</div><div class="sub">${esc(sc.rule)}</div>` +
+  $("score").innerHTML = `<div class="score-big">${box("방향", "오를지 내릴지 맞힘")}${box("추천")}${box("비추천")}</div><div class="sub">${esc(sc.rule)}</div>` +
     (done.length ? `<div class="sc-h">채점 끝난 평가 <span class="sub">${done.length}건 · 최근 순</span></div>${done.slice(0, 8).map(row).join("")}
       ${done.length > 8 ? `<details class="sc-more"><summary>나머지 ${done.length - 8}건 더 보기</summary>${done.slice(8).map(row).join("")}</details>` : ""}` : "") +
     (wait.length ? `<details class="sc-more"><summary>채점 기다리는 평가 ${wait.length}건 (평가하고 3거래일 뒤 채점)</summary>
