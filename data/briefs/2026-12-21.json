@@ -104,33 +104,45 @@
   "mid": {
    "slot": "mid",
    "label": "장중 한국장",
-   "collected_at": "2026-12-21T10:28+09:00",
+   "collected_at": "2026-12-21T11:01+09:00",
    "notes": [],
    "indices": [
     {
      "name": "코스피",
-     "value": 5174.38,
-     "chg": 0.46,
+     "value": 5202.95,
+     "chg": 1.02,
      "date": "2026-12-21",
      "src": "네이버",
      "status": "OPEN"
     },
     {
      "name": "코스닥",
-     "value": 755.48,
-     "chg": 1.15,
+     "value": 758.26,
+     "chg": 1.52,
      "date": "2026-12-21",
      "src": "네이버",
      "status": "OPEN"
     },
     {
      "name": "달러 환율",
-     "value": 1343.18,
-     "chg": 0.33,
+     "value": 1339.68,
+     "chg": 0.07,
      "date": "2026-12-21"
     }
    ],
    "headlines": [
+    {
+     "title": "외국인 투자자들은 지난 11개월 동안 133조 VND라는 기록적인 순매도를 기록했으며, 2027년에는 수동적 자본 유입이 17억 달러 추가 증가할 것으로 예상됩니다.",
+     "source": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdGxvSm1kMGZPRTlvc1dLRnR3YVg3Y3hFVGxUWXJieExTdFlwMEdDcUVMOXhFSlNrSzlBOGkwLTFhTzZPeXkwdDE2cVViRUx3U0hkdWxTU0RuOUxBTW1RSzhLYmZuLVV4ZHptUlB4Xy1FY1FtNG1JTHEwWFFEdFRWTVI5ZHRsR3lqa0xoaXU0aEdSOVlwRFFfVndZaFF2emFFSVkyNG5RbHVFM2lPUENXbk83T19ja1p3WDJ6RHB0SGpzcWVRdXFyVWdVR0twYjBZ?oc=5",
+     "time": "2026-12-21T10:52+09:00"
+    },
+    {
+     "title": "[장중수급포착] GS건설, 외국인/기관 동시 순매수… 주가 +4.88%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ubDk3QmFhYkJTSGVSb3hHNHlMSjA4QWJqdDhoZkpUWUM5WUhGa25zRE9LdU9COEJQWXVQMUFXQnN0NHlLdmRyMGt0bTEweC01YTFGTERyS3pRU1Y2?oc=5",
+     "time": "2026-12-21T10:17+09:00"
+    },
     {
      "title": "[장중수급포착] 삼성출판사, 외국인 8일 연속 순매수행진... 주가 +2.32%",
      "source": "뉴스핌",
@@ -159,8 +171,8 @@
    "strong_sectors": [
     {
      "name": "소프트웨어",
-     "chg": 10.91,
-     "amt": 12103,
+     "chg": 10.55,
+     "amt": 13597,
      "top": [
       "엔키화이트햇",
       "다비오",
@@ -169,8 +181,8 @@
     },
     {
      "name": "통신장비",
-     "chg": 10.29,
-     "amt": 2419,
+     "chg": 10.19,
+     "amt": 2741,
      "top": [
       "우리넷",
       "아이씨티케이",
@@ -179,8 +191,8 @@
     },
     {
      "name": "IT서비스",
-     "chg": 6.4,
-     "amt": 4564,
+     "chg": 7.96,
+     "amt": 6172,
      "top": [
       "LG씨엔에스",
       "삼성에스디에스",
@@ -189,8 +201,8 @@
     },
     {
      "name": "자동차부품",
-     "chg": 4.21,
-     "amt": 2800,
+     "chg": 5.52,
+     "amt": 3154,
      "top": [
       "현대모비스",
       "삼현",
@@ -199,8 +211,8 @@
     },
     {
      "name": "기계",
-     "chg": 1.18,
-     "amt": 2210,
+     "chg": 2.07,
+     "amt": 2531,
      "top": [
       "레인보우로보틱스",
       "두산에너빌리티",
@@ -211,8 +223,8 @@
    "weak_sectors": [
     {
      "name": "반도체와반도체장비",
-     "chg": -0.4,
-     "amt": 20583,
+     "chg": 0.17,
+     "amt": 25339,
      "top": [
       "삼성전자",
       "SK하이닉스",
@@ -221,8 +233,8 @@
     },
     {
      "name": "전자장비와기기",
-     "chg": 0.28,
-     "amt": 2333,
+     "chg": 0.51,
+     "amt": 2762,
      "top": [
       "삼성전기",
       "LG이노텍",
@@ -231,8 +243,8 @@
     },
     {
      "name": "기계",
-     "chg": 1.18,
-     "amt": 2210,
+     "chg": 2.07,
+     "amt": 2531,
      "top": [
       "레인보우로보틱스",
       "두산에너빌리티",
@@ -244,123 +256,130 @@
     {
      "name": "삼성전자",
      "code": "005930",
-     "chg": 0.17,
-     "amt": 8458,
+     "chg": 0.53,
+     "amt": 10435,
      "industry": "반도체와반도체장비"
     },
     {
      "name": "인터엑스",
      "code": "480200",
-     "chg": 165.0,
-     "amt": 4316,
+     "chg": 160.94,
+     "amt": 4633,
      "industry": "소프트웨어"
     },
     {
      "name": "엔키화이트햇",
      "code": "0091L0",
-     "chg": 16.42,
-     "amt": 4275,
-     "industry": "소프트웨어"
-    },
-    {
-     "name": "다비오",
-     "code": "0012G0",
-     "chg": 0.89,
-     "amt": 2937,
+     "chg": 14.54,
+     "amt": 4624,
      "industry": "소프트웨어"
     },
     {
      "name": "안랩",
      "code": "053800",
-     "chg": 17.23,
-     "amt": 1648,
+     "chg": 19.54,
+     "amt": 2008,
      "industry": "소프트웨어"
+    },
+    {
+     "name": "삼성전기",
+     "code": "009150",
+     "chg": 0.51,
+     "amt": 1938,
+     "industry": "전자장비와기기"
+    },
+    {
+     "name": "현대차",
+     "code": "005380",
+     "chg": 10.28,
+     "amt": 1935,
+     "industry": "자동차"
     },
     {
      "name": "현대모비스",
      "code": "012330",
-     "chg": 6.92,
-     "amt": 1496,
+     "chg": 8.5,
+     "amt": 1687,
      "industry": "자동차부품"
     },
     {
      "name": "드림시큐리티",
      "code": "203650",
-     "chg": 18.52,
-     "amt": 1480,
+     "chg": 19.08,
+     "amt": 1599,
      "industry": "상업서비스와공급품"
-    },
-    {
-     "name": "현대차",
-     "code": "005380",
-     "chg": 7.52,
-     "amt": 1427,
-     "industry": "자동차"
-    },
-    {
-     "name": "LG전자",
-     "code": "066570",
-     "chg": 6.0,
-     "amt": 1269,
-     "industry": "전자제품"
     },
     {
      "name": "LG씨엔에스",
      "code": "064400",
-     "chg": 4.12,
-     "amt": 1248,
+     "chg": 5.45,
+     "amt": 1555,
      "industry": "IT서비스"
+    },
+    {
+     "name": "LG전자",
+     "code": "066570",
+     "chg": 6.68,
+     "amt": 1391,
+     "industry": "전자제품"
     }
    ],
    "hot": [
     {
      "name": "안랩",
      "code": "053800",
-     "chg": 17.23,
-     "amt": 1648,
+     "chg": 19.54,
+     "amt": 2008,
      "industry": "소프트웨어"
-    },
-    {
-     "name": "현대모비스",
-     "code": "012330",
-     "chg": 6.92,
-     "amt": 1496,
-     "industry": "자동차부품"
     },
     {
      "name": "현대차",
      "code": "005380",
-     "chg": 7.52,
-     "amt": 1427,
+     "chg": 10.28,
+     "amt": 1935,
      "industry": "자동차"
+    },
+    {
+     "name": "현대모비스",
+     "code": "012330",
+     "chg": 8.5,
+     "amt": 1687,
+     "industry": "자동차부품"
     },
     {
      "name": "삼성에스디에스",
      "code": "018260",
-     "chg": 8.08,
-     "amt": 1173,
+     "chg": 9.14,
+     "amt": 1384,
      "industry": "IT서비스"
     },
     {
      "name": "윈스테크넷",
      "code": "136540",
-     "chg": 15.11,
-     "amt": 766,
+     "chg": 15.71,
+     "amt": 843,
      "industry": "소프트웨어"
     },
     {
      "name": "현대오토에버",
      "code": "307950",
-     "chg": 13.09,
-     "amt": 572,
+     "chg": 17.35,
+     "amt": 726,
      "industry": "IT서비스"
     },
     {
      "name": "쏠리드",
      "code": "050890",
-     "chg": 9.59,
-     "amt": 354,
+     "chg": 8.14,
+     "amt": 400,
      "industry": "통신장비"
+    },
+    {
+     "name": "지씨지놈",
+     "code": "340450",
+     "chg": 24.89,
+     "amt": 398,
+     "industry": "생명과학도구및서비스"
     }
    ],
    "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
