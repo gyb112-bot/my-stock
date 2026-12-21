@@ -104,7 +104,7 @@
   "mid": {
    "slot": "mid",
    "label": "장중 한국장",
-   "collected_at": "2026-12-21T16:23+09:00",
+   "collected_at": "2026-12-21T17:01+09:00",
    "notes": [],
    "indices": [
     {
@@ -125,12 +125,18 @@
     },
     {
      "name": "달러 환율",
-     "value": 1332.97,
-     "chg": -0.44,
+     "value": 1333.89,
+     "chg": -0.37,
      "date": "2026-12-21"
     }
    ],
    "headlines": [
+    {
+     "title": "[특징주]현대차, 피지컬 AI·CES 기대에 15.23% 상승 마감…외국인·기관 쌍끌이",
+     "source": "남도일보",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HWTRSTDdoWlFRRUF0T1FOd1Bna3VKa3FVZnQtUVVCdHdqLWVoNG5BenFTT1U2eWxUQllpXzJtTk5XZE5CUzlsRnNJOE56TnAxZVN5S09JMUZtbTd3bWxmWjBPVEYtZV9UWEZ5NdIBcEFVX3lxTE5Bd2dnUzlYRGhhbkRxcnZ6c0tkZm9mWFFLR2l3Z016SXludElaOVJMSlJ3LTI2Z196TUdFcWpGejVjLWRISHVUV2djTHpJam9YRTBYcnRNTVZjdVJFMWNRcExtaWF3bUhDYVZSTXpCc0o?oc=5",
+     "time": "2026-12-21T16:00+09:00"
+    },
     {
      "title": "[거래소 외국인] 현대차 집중 매수…삼성전자·SK하이닉스는 대량 매도",
      "source": "핀포인트뉴스",
@@ -142,12 +148,6 @@
      "source": "핀포인트뉴스",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2ZWU1Zi12SlpNdERmeUxOaTFBMTkzVV9pSHlTamZIUzd2OGFYdlRNTHlCd2M5MlV0U1FiQXBjeXVIejE3djNtUXVSUHVuLUNKZS1BblNuY3RvUHhfUkM3VFkxVVlha05tT2c3dE84OVV5QW_SAXdBVV95cUxPQ0NYcjZYMWw3cVJLVE05SVBabDRlb1FUYzlOVEdMLWRuRXphRXlUTjZzMkZ1RER2XzQwYXZKcUU5ODNaNk5NbUl1R2FkaUpGajNPSl9hc0hTcWJRSU1yVzA5eUZNOXZlV0t1Qm13MGpEcWpSVXFVVQ?oc=5",
      "time": "2026-12-21T15:57+09:00"
-    },
-    {
-     "title": "[오후시황] 현대차 14% 급등에 삼전닉스도 반등…코스피 장중 5300선 탈환",
-     "source": "한국경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84eHMzSy05UVpvLUsxTVR2YWU5TGtpLXNpVGpMTlZReUlGSzBHazUyYnIxYVI0ZGh1MjlXVUFxaThRTWFmZWxDSnVzR2pkd1pKWmFHclN2MXFzQQ?oc=5",
-     "time": "2026-12-21T15:09+09:00"
     },
     {
      "title": "[특징주] 외국인 '우리로·한온시스템', 기관 '한국전력·아이씨티케이'…삼성전자는 동반 매수",
@@ -186,12 +186,6 @@
      "time": "2026-12-21T13:30+09:00"
     },
     {
-     "title": "[오전 증시] 2026.12.21｜코스피 5,220선 회복…현대오토에버 16%대 급등",
-     "source": "https://www.standingout.kr/",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Nd1JLdi1WTGJ5MVJHSWY5bE00dG1fSUZoNHo4d1AxZEh5QjNsYVFDejRwUEFBY2tNUHJWcDd2S2dESEpfSHhNaGNJeTN6LUZMUmE4YUcwREhJRmhTVmdpalRzOFRBRS1kUGNN?oc=5",
-     "time": "2026-12-21T12:35+09:00"
-    },
-    {
      "title": "[장중수급포착] 한국정보인증, 외국인/기관 동시 순매수… 주가 +6.83%",
      "source": "뉴스핌",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNc2wwX0FTbS10NnEyTXhWbkl0cWdOVXBNTTIzb1pKZUVXVEoyYUlIOTFtNVJvNTJfaHdyazBfS2pOdHdkR0JJUHFfbTJNYVNIWExkeGpZcTkwQm9I?oc=5",
@@ -204,29 +198,17 @@
      "time": "2026-12-21T11:30+09:00"
     },
     {
-     "title": "[장중수급포착] 한스바이오메드, 외국인/기관 동시 순매수… 주가 +17.04%",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpWUtRUnl2WU9sampDU3oxbV9fMUZPM2lDRlkyMDR3cDNjdV95Q3Z6aWlyR1dFazBndHpYWGJNVzNUT1lVeDVtUWw3STNwSnMtZmhRYUNLT3ZfLWRv?oc=5",
-     "time": "2026-12-21T11:30+09:00"
-    },
-    {
-     "title": "코스피, 장중 1% 안팎 강세…외국인 매도 지속에 상승 제약",
-     "source": "연합뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoMGxkSXhrTEttcXp1d1dsam01ZGdteWVHM3p6RWo4bnZwZWpKYWdIZzdOeGJVVTRNb0h0d1p3aDU1bEJGeE9taXF6eWJLVHV5SmdlYXV5MW1jNHPSAWBBVV95cUxOcElGZGZVREV2N3NGcDdROFNlN0owUjdRWVZ1Ry1sUlJhQlZXQjJISkRVbGFiQl9NZEM2T21za2cyZ3ltVldIRFNaMVotQVJUTjh0R2tSRzZLWURuOEp3UUc?oc=5",
-     "time": "2026-12-21T11:26+09:00"
-    },
-    {
-     "title": "코스피, 5200선 출발 후 상승폭 둔화…외인 12거래일째 '팔자'[fn오전시황]",
-     "source": "파이낸셜뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83ZVQzaWVqNGYwQzYwc3htV3E5VEIxTXE2UC1FZlhJY29SNmw5YjhWM1FaTExEeWNseEVWQjlPSjBRaVBsQTJFSXpYV0hjQWpEZ0N3dzVXUllhZw?oc=5",
-     "time": "2026-12-21T10:44+09:00"
+     "title": "[ET특징주] 오전까진 '불기둥', 오후되자 '털썩'…삼성전자·SK하이닉스 약세 전환",
+     "source": "전자신문",
+     "link": "https://news.google.com/rss/articles/CBMi-gZBVV95cUxNWEMtMlhkbV9xLU5rWVdUaXdUaEJPdWV0dUp1aDVEaUQ4azVZeGMzNHZsRll4WU05T1F4ekNvT2p6QUg3T0RlM1lIdmlpREhFTUpTYUhhc0VvN2ZoVldOdThmVzN0OG95cFB4bmtwc1pKb2NodEVxdWFsNk5LcXZ4Q2hlUDZmNzJKUnpzRHNfUlczYi1QY3p3YkdxaDlhVElzQlJKSUk5MGVOQTBDdVpzRjRTUGpHRWI4Z2I2SGJtbVY1OVlzbVVYVlFKLTdFSHRZM3FVTk5wbUZMVTlsU0hXa0RJNTYyQkF2ek5sZUxXNkw2WW9KQ1JqWjF3OHR4X2k4SnEwNjQ5TEI4U0hMQnlDS2k2RXJ5ZGZ0clE0aHkwQ3R2cFZDWkFBRzBsN0dCTElaNF8zUzUxd2Y3UDlOSm02VnNYbmZLczBrdGhWeXdtOFRBZVR5WEdsb3NuZV9DV1NFZmMyM1hJdy0waEFTZEhJVjlwTkc4MDN0UDktQlhjbVlYVDR5S3pQVkxYSUwyZk5LdkFlNEhtdjFDQmQzN1JZbFpITkJoOENMLTdIbU1kdE8xeU03OFktb3lUTHpkd0M2MVZGOWdDYlRRUEVqTlo0cDBoMkFNRUE4OF9OT2wtdXkzdkdCRkhpaGtKN0JkYW5JSHdZTHV0OUlwRTU0dWw5amhCc0Iza2pHaDZrTGMyRHdCMVQ1eEhLQ2doTHpvU3pXVkZ6cTNYZlp5RTdydHExWUVOOXBCZ2d4LXd5MXdvbUJ5NXdDbDBxZjVZS0ppYWtyZkRsd2I0Yk9WeHVadWdMZ3paRDlVMnhNR3lJNzRCMEs5ZmxpT2ZzVHBObWlDQ1Rjd09Mb0FrbzR0ay0xNF9NSThWWHZ0azF0TVVqc1ZxNXVqZHNHZVFtTFFHZVg5ajF3a3NjOUpwa2h3dGlTUjVzdG9XdHJ0eHRiWDBzUXVqTVRRUDhtanlkLXc4NlR0bjNtWHF6MkxWSHNuODdfcXFmWjVDX0U5QTdwcVRuSHQtZ0xvaDVwaF9Tc3hMcTU2dWV0SDlzWWtiWjZpcm5iQkZUNzJrOWxxaWp4WGVxYTc2ekJyYXVEMlFVSHhOaldpUmJ2VWlBU3VSczU4MEprdVFlVnJaUl9ZTWNFbVNJNGZLN0hfN1ZFMFVzRE96YnpCQUoyNG1tdlRYTmRWdw?oc=5",
+     "time": "2026-12-21T02:53+09:00"
     }
    ],
    "strong_sectors": [
     {
      "name": "생명과학도구및서비스",
-     "chg": 23.97,
-     "amt": 2353,
+     "chg": 23.99,
+     "amt": 2358,
      "top": [
       "지씨지놈",
       "올릭스",
@@ -235,8 +217,8 @@
     },
     {
      "name": "건강관리장비와용품",
-     "chg": 8.65,
-     "amt": 1704,
+     "chg": 9.1,
+     "amt": 1756,
      "top": [
       "메타바이오메드",
       "리브스메드",
@@ -244,19 +226,9 @@
      ]
     },
     {
-     "name": "자동차부품",
-     "chg": 6.88,
-     "amt": 7612,
-     "top": [
-      "현대모비스",
-      "페스카로",
-      "삼현"
-     ]
-    },
-    {
      "name": "통신장비",
-     "chg": 6.83,
-     "amt": 4976,
+     "chg": 6.76,
+     "amt": 5002,
      "top": [
       "아이씨티케이",
       "우리넷",
@@ -264,9 +236,19 @@
      ]
     },
     {
+     "name": "자동차부품",
+     "chg": 6.64,
+     "amt": 7655,
+     "top": [
+      "현대모비스",
+      "페스카로",
+      "삼현"
+     ]
+    },
+    {
      "name": "생물공학",
-     "chg": 6.66,
-     "amt": 3447,
+     "chg": 6.42,
+     "amt": 3466,
      "top": [
       "프로티나",
       "알테오젠",
@@ -277,8 +259,8 @@
    "weak_sectors": [
     {
      "name": "소프트웨어",
-     "chg": -0.84,
-     "amt": 24045,
+     "chg": -1.0,
+     "amt": 24129,
      "top": [
       "엔키화이트햇",
       "안랩",
@@ -287,8 +269,8 @@
     },
     {
      "name": "전기제품",
-     "chg": 0.19,
-     "amt": 3099,
+     "chg": 0.15,
+     "amt": 3107,
      "top": [
       "삼성SDI",
       "LG에너지솔루션",
@@ -297,8 +279,8 @@
     },
     {
      "name": "제약",
-     "chg": 0.36,
-     "amt": 4601,
+     "chg": 0.33,
+     "amt": 4620,
      "top": [
       "셀트리온",
       "삼성바이오로직스",
@@ -310,71 +292,71 @@
     {
      "name": "삼성전자",
      "code": "005930",
-     "chg": 4.15,
-     "amt": 35018,
+     "chg": 3.93,
+     "amt": 35341,
      "industry": "반도체와반도체장비"
     },
     {
      "name": "SK하이닉스",
      "code": "000660",
-     "chg": 2.04,
-     "amt": 27179,
+     "chg": 1.55,
+     "amt": 27350,
      "industry": "반도체와반도체장비"
     },
     {
      "name": "인터엑스",
      "code": "480200",
-     "chg": 66.13,
-     "amt": 8971,
+     "chg": 60.88,
+     "amt": 9079,
      "industry": "소프트웨어"
     },
     {
      "name": "엔키화이트햇",
      "code": "0091L0",
-     "chg": 2.76,
-     "amt": 7375,
+     "chg": 2.88,
+     "amt": 7395,
      "industry": "소프트웨어"
     },
     {
      "name": "현대차",
      "code": "005380",
      "chg": 15.6,
-     "amt": 6707,
+     "amt": 6728,
      "industry": "자동차"
     },
     {
      "name": "안랩",
      "code": "053800",
-     "chg": 3.08,
-     "amt": 4986,
+     "chg": 2.31,
+     "amt": 5003,
      "industry": "소프트웨어"
     },
     {
      "name": "삼성전기",
      "code": "009150",
      "chg": 2.15,
-     "amt": 4133,
+     "amt": 4150,
      "industry": "전자장비와기기"
     },
     {
      "name": "현대모비스",
      "code": "012330",
-     "chg": 8.25,
-     "amt": 3322,
+     "chg": 8.13,
+     "amt": 3326,
      "industry": "자동차부품"
     },
     {
      "name": "LG씨엔에스",
      "code": "064400",
-     "chg": 1.75,
-     "amt": 3137,
+     "chg": 1.65,
+     "amt": 3154,
      "industry": "IT서비스"
     },
     {
      "name": "삼성에스디에스",
      "code": "018260",
-     "chg": 1.76,
-     "amt": 2986,
+     "chg": 1.58,
+     "amt": 2990,
      "industry": "IT서비스"
     }
    ],
@@ -383,56 +365,56 @@
      "name": "현대차",
      "code": "005380",
      "chg": 15.6,
-     "amt": 6707,
+     "amt": 6728,
      "industry": "자동차"
     },
     {
      "name": "현대모비스",
      "code": "012330",
-     "chg": 8.25,
-     "amt": 3322,
+     "chg": 8.13,
+     "amt": 3326,
      "industry": "자동차부품"
     },
     {
      "name": "현대오토에버",
      "code": "307950",
-     "chg": 14.17,
-     "amt": 1545,
+     "chg": 14.29,
+     "amt": 1550,
      "industry": "IT서비스"
     },
     {
      "name": "한화에어로스페이스",
      "code": "012450",
      "chg": 11.16,
-     "amt": 1342,
+     "amt": 1345,
      "industry": "우주항공과국방"
     },
     {
      "name": "삼미금속",
      "code": "012210",
-     "chg": 19.04,
-     "amt": 1319,
+     "chg": 18.8,
+     "amt": 1324,
      "industry": "기계"
     },
     {
      "name": "기아",
      "code": "000270",
-     "chg": 7.06,
-     "amt": 1005,
+     "chg": 7.17,
+     "amt": 1007,
      "industry": "자동차"
     },
     {
      "name": "삼성물산",
      "code": "028260",
-     "chg": 6.43,
-     "amt": 962,
+     "chg": 6.6,
+     "amt": 963,
      "industry": "복합기업"
     },
     {
      "name": "지씨지놈",
      "code": "340450",
      "chg": 29.96,
-     "amt": 841,
+     "amt": 842,
      "industry": "생명과학도구및서비스"
     }
    ],
