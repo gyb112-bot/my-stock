@@ -104,43 +104,43 @@
   "mid": {
    "slot": "mid",
    "label": "장중 한국장",
-   "collected_at": "2026-12-21T14:00+09:00",
+   "collected_at": "2026-12-21T14:40+09:00",
    "notes": [],
    "indices": [
     {
      "name": "코스피",
-     "value": 5287.68,
-     "chg": 2.66,
+     "value": 5282.43,
+     "chg": 2.56,
      "date": "2026-12-21",
      "src": "네이버",
      "status": "OPEN"
     },
     {
      "name": "코스닥",
-     "value": 757.28,
-     "chg": 1.39,
+     "value": 757.8,
+     "chg": 1.46,
      "date": "2026-12-21",
      "src": "네이버",
      "status": "OPEN"
     },
     {
      "name": "달러 환율",
-     "value": 1331.78,
-     "chg": -0.52,
+     "value": 1333.38,
+     "chg": -0.4,
      "date": "2026-12-21"
     }
    ],
    "headlines": [
     {
-     "title": "[장중수급포착] 진양폴리, 외국인/기관 동시 순매수… 주가 +14.96%",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52TGZVakxtckRmYjJ6QWtub3dFTVliTjVmOE0tV1ZZcHotMEdiWU1tRDJya2xLM21MU2pSeTh1d1FVQmpnSHk2ZUFXYTdlZ05LNTZMU1Fvd2FBOTVU?oc=5",
-     "time": "2026-12-21T13:30+09:00"
-    },
-    {
      "title": "[장중수급포착] 한화에어로스페이스, 외국인/기관 동시 순매수… 주가 +11.32%",
      "source": "뉴스핌",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tdEpJV0c4ejM2dEltbkc4YndfOU9sQkVjUGdtVVV0amJCTUxiT1NuWGc0Z3NyeTl2NmViTEI4OEhWbUR6Q013aUJ5T2tpZVFWUFIyX0lWM3lnSXJS?oc=5",
+     "time": "2026-12-21T13:30+09:00"
+    },
+    {
+     "title": "[장중수급포착] 진양폴리, 외국인/기관 동시 순매수… 주가 +14.96%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52TGZVakxtckRmYjJ6QWtub3dFTVliTjVmOE0tV1ZZcHotMEdiWU1tRDJya2xLM21MU2pSeTh1d1FVQmpnSHk2ZUFXYTdlZ05LNTZMU1Fvd2FBOTVU?oc=5",
      "time": "2026-12-21T13:30+09:00"
     },
     {
@@ -213,28 +213,18 @@
    "strong_sectors": [
     {
      "name": "생명과학도구및서비스",
-     "chg": 23.12,
-     "amt": 1968,
+     "chg": 23.62,
+     "amt": 2245,
      "top": [
       "지씨지놈",
-      "마크로젠",
-      "올릭스"
-     ]
-    },
-    {
-     "name": "기계",
-     "chg": 6.77,
-     "amt": 5102,
-     "top": [
-      "삼미금속",
-      "레인보우로보틱스",
-      "두산에너빌리티"
+      "올릭스",
+      "마크로젠"
      ]
     },
     {
      "name": "자동차부품",
-     "chg": 6.45,
-     "amt": 6233,
+     "chg": 6.91,
+     "amt": 6816,
      "top": [
       "현대모비스",
       "페스카로",
@@ -242,9 +232,19 @@
      ]
     },
     {
+     "name": "기계",
+     "chg": 6.54,
+     "amt": 5691,
+     "top": [
+      "삼미금속",
+      "레인보우로보틱스",
+      "두산에너빌리티"
+     ]
+    },
+    {
      "name": "생물공학",
-     "chg": 6.37,
-     "amt": 2834,
+     "chg": 6.44,
+     "amt": 3057,
      "top": [
       "프로티나",
       "알테오젠",
@@ -252,31 +252,21 @@
      ]
     },
     {
-     "name": "우주항공과국방",
-     "chg": 5.65,
-     "amt": 2506,
+     "name": "통신장비",
+     "chg": 5.72,
+     "amt": 4614,
      "top": [
-      "한화에어로스페이스",
-      "LIG디펜스앤에어로스페이스",
-      "한화시스템"
+      "아이씨티케이",
+      "우리넷",
+      "쏠리드"
      ]
     }
    ],
    "weak_sectors": [
     {
-     "name": "소프트웨어",
-     "chg": -2.25,
-     "amt": 20706,
-     "top": [
-      "엔키화이트햇",
-      "안랩",
-      "다비오"
-     ]
-    },
-    {
      "name": "전기제품",
-     "chg": 0.12,
-     "amt": 2114,
+     "chg": -0.32,
+     "amt": 2393,
      "top": [
       "삼성SDI",
       "LG에너지솔루션",
@@ -284,9 +274,19 @@
      ]
     },
     {
+     "name": "조선",
+     "chg": -0.11,
+     "amt": 1775,
+     "top": [
+      "HD현대중공업",
+      "한화오션",
+      "삼성중공업"
+     ]
+    },
+    {
      "name": "화학",
-     "chg": 0.17,
-     "amt": 2122,
+     "chg": -0.06,
+     "amt": 2293,
      "top": [
       "포스코퓨처엠",
       "이수스페셜티케미컬",
@@ -298,130 +298,130 @@
     {
      "name": "삼성전자",
      "code": "005930",
-     "chg": 4.15,
-     "amt": 22364,
+     "chg": 4.49,
+     "amt": 27474,
      "industry": "반도체와반도체장비"
     },
     {
      "name": "SK하이닉스",
      "code": "000660",
-     "chg": 2.53,
-     "amt": 20065,
+     "chg": 2.04,
+     "amt": 22790,
      "industry": "반도체와반도체장비"
     },
     {
      "name": "인터엑스",
      "code": "480200",
-     "chg": 124.25,
-     "amt": 6780,
+     "chg": 103.88,
+     "amt": 7786,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "엔키화이트햇",
+     "code": "0091L0",
+     "chg": 4.26,
+     "amt": 7063,
      "industry": "소프트웨어"
     },
     {
      "name": "현대차",
      "code": "005380",
-     "chg": 12.29,
-     "amt": 4612,
+     "chg": 14.13,
+     "amt": 5221,
      "industry": "자동차"
     },
     {
      "name": "안랩",
      "code": "053800",
-     "chg": 2.46,
-     "amt": 4074,
+     "chg": 2.62,
+     "amt": 4394,
      "industry": "소프트웨어"
     },
     {
      "name": "삼성전기",
      "code": "009150",
-     "chg": 2.46,
-     "amt": 3070,
+     "chg": 1.94,
+     "amt": 3518,
      "industry": "전자장비와기기"
+    },
+    {
+     "name": "LG씨엔에스",
+     "code": "064400",
+     "chg": 0.51,
+     "amt": 2909,
+     "industry": "IT서비스"
     },
     {
      "name": "현대모비스",
      "code": "012330",
-     "chg": 6.92,
-     "amt": 2632,
+     "chg": 7.58,
+     "amt": 2873,
      "industry": "자동차부품"
     },
     {
      "name": "삼성에스디에스",
      "code": "018260",
-     "chg": 0.53,
-     "amt": 2443,
+     "chg": 0.7,
+     "amt": 2624,
      "industry": "IT서비스"
-    },
-    {
-     "name": "드림시큐리티",
-     "code": "203650",
-     "chg": 4.18,
-     "amt": 2155,
-     "industry": "상업서비스와공급품"
-    },
-    {
-     "name": "LG전자",
-     "code": "066570",
-     "chg": 3.9,
-     "amt": 1937,
-     "industry": "전자제품"
     }
    ],
    "hot": [
     {
      "name": "현대차",
      "code": "005380",
-     "chg": 12.29,
-     "amt": 4612,
+     "chg": 14.13,
+     "amt": 5221,
      "industry": "자동차"
     },
     {
      "name": "현대모비스",
      "code": "012330",
-     "chg": 6.92,
-     "amt": 2632,
+     "chg": 7.58,
+     "amt": 2873,
      "industry": "자동차부품"
     },
     {
      "name": "삼미금속",
      "code": "012210",
-     "chg": 25.26,
-     "amt": 1093,
+     "chg": 24.32,
+     "amt": 1191,
      "industry": "기계"
     },
     {
      "name": "한화에어로스페이스",
      "code": "012450",
-     "chg": 11.32,
-     "amt": 814,
+     "chg": 10.05,
+     "amt": 992,
      "industry": "우주항공과국방"
-    },
-    {
-     "name": "기아",
-     "code": "000270",
-     "chg": 7.06,
-     "amt": 761,
-     "industry": "자동차"
     },
     {
      "name": "지씨지놈",
      "code": "340450",
-     "chg": 26.35,
-     "amt": 728,
+     "chg": 29.96,
+     "amt": 835,
      "industry": "생명과학도구및서비스"
+    },
+    {
+     "name": "기아",
+     "code": "000270",
+     "chg": 6.75,
+     "amt": 822,
+     "industry": "자동차"
+    },
+    {
+     "name": "삼성물산",
+     "code": "028260",
+     "chg": 6.43,
+     "amt": 710,
+     "industry": "복합기업"
     },
     {
      "name": "삼성생명",
      "code": "032830",
-     "chg": 6.24,
-     "amt": 467,
+     "chg": 6.99,
+     "amt": 585,
      "industry": "생명보험"
-    },
-    {
-     "name": "LIG디펜스앤에어로스페이스",
-     "code": "079550",
-     "chg": 7.05,
-     "amt": 384,
-     "industry": "우주항공과국방"
     }
    ],
    "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
