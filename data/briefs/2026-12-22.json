@@ -438,6 +438,344 @@
    ],
    "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
    "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
+  },
+  "close": {
+   "slot": "close",
+   "label": "18:00 한국장 마감",
+   "collected_at": "2026-12-22T18:38+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5173.41,
+     "chg": -2.21,
+     "date": "2026-12-22",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "코스닥",
+     "value": 744.27,
+     "chg": -1.97,
+     "date": "2026-12-22",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1338.68,
+     "chg": -0.28,
+     "date": "2026-12-22"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "[인도 특징주] HDFC증권, 인도 최대 거래소 NSE 분석 개시…\"매수, 목표가 3,000루피\"",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfSWl5VGVMQ25fcTBsZG91bWxCZmcyaXdnd3gyTGJVOVZCNWVRa29MRU5fX2wwWTl2Zy1FV0hhdlRtbGFVSW0tamcycXYxX3ZVSVQtU1g5MjhCaTJ0?oc=5",
+     "time": "2026-12-22T18:17+09:00"
+    },
+    {
+     "title": "[인도 특징주] NSE·지오 플랫폼·LG전자 인도법인, 2027년 대형주 신규 편입 유력",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05NktISC1UcUhKOUpUaWZlTTRmd2xPZnQ4QmxrdURRQ1pqX2RHeVFOMVVGV1YzbHpiQVZNWFFvNm5WS0w2dnpwVUJDRnZKS0ZLWHF2QkdxQW5lNVgw?oc=5",
+     "time": "2026-12-22T17:58+09:00"
+    },
+    {
+     "title": "원·달러 환율, 코스피 급락에 반등해 1339.3원 마감...6.9원↑",
+     "source": "베타뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RLUNEdVNvS3RJOUlQdUVHSW9udk5acDNRTkVpWkgtRTJCMTV4X203QjcwUmhZSXhmQ1RBenc3SXFnVU9LVGhkUlVuN2N6a2JqdV9ZNmo1cFQxMXFla0RlX1RwTnE?oc=5",
+     "time": "2026-12-22T17:42+09:00"
+    },
+    {
+     "title": "[마감시황] 코스피 2.21% 급락, 5173.41 마감…美 반도체 수출통제법 여파",
+     "source": "폴리뉴스 Polinews",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZOHRhUnVMQ2xIc2FlMGx4VjFKUHlTNE9tOEFqQmx6Yll5TnV2NUZ3cnNwa2R1MUpiUmd2TTJHZW1DUS1zcHBSRGk5d3hUMGE5U09PdGU5ZHU4dXV6OTJfR3Nsd21od0NYNjc3V1RR?oc=5",
+     "time": "2026-12-22T16:57+09:00"
+    },
+    {
+     "title": "[증시마감]코스피 2.21% 급락, 5173선 마감…美 반도체 수출규제에 외국인 1.1조원 매도",
+     "source": "https://www.ppss.kr/",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Sb244TDJuMHIxVFI0bHFnalhDTWlXT3VDN3RxQ1RxU3NRNlBuZTdiLWlKanp2TG8tVzJ6TEt0MXFzWVppXzA3MFZ0dklKYS0xQ2VOZmVHX1FjOUVuQ1NCVThYU0E?oc=5",
+     "time": "2026-12-22T16:55+09:00"
+    },
+    {
+     "title": "코스피, 美 기술주 약세에 반도체주 부진…2.21% 하락 마감",
+     "source": "팍스경제TV",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1feWVwbUlZelFKTkp6QVBoUFpmUHl0Z2FqUFE2RWRoVTRvYTJLaVAyby1tNVVMUXZ4WEhVQXRvaFhIZ0I5VWtqSFUyNE16S3JWbHJHd2hxRnpnMXEtV2RmS3J3T0NzQVk?oc=5",
+     "time": "2026-12-22T16:52+09:00"
+    },
+    {
+     "title": "[마감시황] 美 반도체 규제 우려·외인 '팔자'에…코스피, 하루 만에 5200선 붕괴",
+     "source": "신아일보",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aNTZtSFFyQ01SUERnWmZDaGpSWS1wQ2J0NEZyNjJ1Z2QtMTFlTjJYM0NPN0N1YzZXRzU1SmE5TlBoaVhSZ0FTbW5sQ1BDbW93aDhJM1l5VWo4Q0diU2VJa3BDY0pndTA1SExURFV1YjA?oc=5",
+     "time": "2026-12-22T16:52+09:00"
+    },
+    {
+     "title": "[인도 특징주] 니르말 방이 추천한 2027년 유망주 6선...HDFC은행·네슬레 등",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ydTlMUUEzVkc3WmVXYTRiV3dic3NTeTd2dWFnWlFGQjF5SXRmMnBwazJkR052MTNYdmdpV28zaVBLY1BkalhaZW1zZ3FrUzNSbDJYN2hvZmh3aHpu?oc=5",
+     "time": "2026-12-22T16:34+09:00"
+    },
+    {
+     "title": "코스피, 2% 넘게 하락 마감...코스닥도 2%가량 약세",
+     "source": "YTN",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kTGVDRmI5SW4za2NZT0J5am5WTllOT2w1R2o4Zm5SdkRSR0JuMWVFb0lzQVg2aklvSW5VQ3RvWUFKRGUyc1NnTDhGcGhOWWlpZkthdlRIa1Btc3c0QUE?oc=5",
+     "time": "2026-12-22T16:31+09:00"
+    },
+    {
+     "title": "美반도체 수출통제법 불똥튈라···코스피 2.21% 하락 5173 마감",
+     "source": "서울파이낸스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yU0J2OU5FeVo3MDMwT21PNHRUek9fOGxtRXd1cVJmN3FfbENkX2cxSExRZlFLblpxT3NrTVhwTHdUUTBUaVJHWWFRamxMeVQ4ejZObzhfQzM2MVF0c0VlcHdmalo4aV9qd1E?oc=5",
+     "time": "2026-12-22T16:29+09:00"
+    },
+    {
+     "title": "[ETF 특징주] 기저귀 회사가 나스닥100에…킴벌리클라크, QQQ 입성",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40TlJnMnhveGZ6d3I4SEtKaEIyVm1jRU9jdUZ4d2xYUGItcURIR0ZqNVlCUk5hOVRtUklKOWlSSnhuOUFvb1VKQV9FQkUyd0d3bnRZUUJmS2dwT3Ey?oc=5",
+     "time": "2026-12-22T16:27+09:00"
+    },
+    {
+     "title": "외인 매도 코스피, 2.2% 내린 5173 마감...美 반도체 수출 통제에 '삼전닉스' ↓",
+     "source": "오피니언뉴스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oUzhYYjFhQzRXcHp4YzFfZ3dzYm9fSzg1NWdfZzJRUnRyZGJScklRU2NuNmFxQ3ZaZTBOSGpBTzdBNGQ5WFYzdnZYMmJDTDJ3S0tWdzhtRFB6NmpwUi0yS0thZnBJa3Y4ck0xOTA2THQ3UQ?oc=5",
+     "time": "2026-12-22T16:16+09:00"
+    },
+    {
+     "title": "코스피 2%대 하락 마감…미 반도체 수출통제법 우려 확산",
+     "source": "스페셜타임스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTTGJtTFExd1huOVhTS0JOemU5SzZYTUVaRFZPM29QdVBBMUNNVjRLd3kxR05USnYzNHU4YU9FVjRrTzdfLXNzSFdEemdmbVRyY0EydnBpeS1DSnNfRHJTUTE5Y0g0UVVfaHlRZ0ZGamFDVnc?oc=5",
+     "time": "2026-12-22T16:16+09:00"
+    },
+    {
+     "title": "코스피, 美 대중 반도체 규제법 통과에 5100선 마감",
+     "source": "인더스트리뉴스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zME9XZkZIeTNPc1NWdzhLUkZ6SVV3TGdvcHplS1pfQjFUdE9nRUY4Wkc3VmgwT0dMTlhZZTVQMWh6MWFBSC1JQTRGRHEzb3VlbkJEU0pCTnZmc2JDUTBqSnVqaW5QQXRmV1I1Wkt5Zmtidw?oc=5",
+     "time": "2026-12-22T16:15+09:00"
+    },
+    {
+     "title": "12월 22일 특징테마 특징주 및 신고가",
+     "source": "네이버 프리미엄콘텐츠",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLWRDYWdBZmVmTVFaMWtGNE1Kc0xzYkhQcVBlSHRLaFFrVFpqcW9EeDZiSU1RMnNTaVRHSXh4R1JLamd0Mm5GV05uOC1PMVJBVHctNHZzRmVXUVltbWJOTDZJZEZvWmwyMmZpdVZIS2VLOXByRnNCVDFOZ2VuVDR5LUdLbHlTRTB6NmFB?oc=5",
+     "time": "2026-12-22T16:15+09:00"
+    }
+   ],
+   "strong_sectors": [
+    {
+     "name": "비철금속",
+     "chg": 24.48,
+     "amt": 2949,
+     "top": [
+      "한컴위드",
+      "에이치브이엠",
+      "고려아연"
+     ]
+    },
+    {
+     "name": "통신장비",
+     "chg": 10.52,
+     "amt": 4259,
+     "top": [
+      "AP위성",
+      "대한광통신",
+      "자화전자"
+     ]
+    },
+    {
+     "name": "우주항공과국방",
+     "chg": 9.69,
+     "amt": 6722,
+     "top": [
+      "하나에어로",
+      "LIG디펜스앤에어로스페이스",
+      "한화에어로스페이스"
+     ]
+    },
+    {
+     "name": "제약",
+     "chg": 4.02,
+     "amt": 5184,
+     "top": [
+      "삼성에피스홀딩스",
+      "셀트리온",
+      "삼성바이오로직스"
+     ]
+    },
+    {
+     "name": "생명과학도구및서비스",
+     "chg": 3.48,
+     "amt": 2990,
+     "top": [
+      "지씨지놈",
+      "마크로젠",
+      "엠비디"
+     ]
+    }
+   ],
+   "weak_sectors": [
+    {
+     "name": "전자장비와기기",
+     "chg": -5.33,
+     "amt": 5345,
+     "top": [
+      "삼성전기",
+      "대덕전자",
+      "LG이노텍"
+     ]
+    },
+    {
+     "name": "전기제품",
+     "chg": -5.26,
+     "amt": 4146,
+     "top": [
+      "삼성SDI",
+      "LG에너지솔루션",
+      "에스피지"
+     ]
+    },
+    {
+     "name": "반도체와반도체장비",
+     "chg": -5.04,
+     "amt": 57831,
+     "top": [
+      "삼성전자",
+      "SK하이닉스",
+      "SK스퀘어"
+     ]
+    }
+   ],
+   "leaders": [
+    {
+     "name": "데스틴파워",
+     "code": "273940",
+     "chg": 33.0,
+     "amt": 10597,
+     "industry": "전기장비"
+    },
+    {
+     "name": "엔키화이트햇",
+     "code": "0091L0",
+     "chg": 5.03,
+     "amt": 5549,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "한컴위드",
+     "code": "054920",
+     "chg": 26.95,
+     "amt": 2665,
+     "industry": "비철금속"
+    },
+    {
+     "name": "안랩",
+     "code": "053800",
+     "chg": 5.15,
+     "amt": 2370,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "하나에어로",
+     "code": "271160",
+     "chg": 24.43,
+     "amt": 1888,
+     "industry": "우주항공과국방"
+    },
+    {
+     "name": "AP위성",
+     "code": "211270",
+     "chg": 29.97,
+     "amt": 1419,
+     "industry": "통신장비"
+    },
+    {
+     "name": "삼성에스디에스",
+     "code": "018260",
+     "chg": 0.86,
+     "amt": 1287,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "기아",
+     "code": "000270",
+     "chg": 2.81,
+     "amt": 1227,
+     "industry": "자동차"
+    },
+    {
+     "name": "두산에너빌리티",
+     "code": "034020",
+     "chg": 0.39,
+     "amt": 1048,
+     "industry": "기계"
+    },
+    {
+     "name": "LIG디펜스앤에어로스페이스",
+     "code": "079550",
+     "chg": 3.23,
+     "amt": 1045,
+     "industry": "우주항공과국방"
+    }
+   ],
+   "hot": [
+    {
+     "name": "한컴위드",
+     "code": "054920",
+     "chg": 26.95,
+     "amt": 2665,
+     "industry": "비철금속"
+    },
+    {
+     "name": "안랩",
+     "code": "053800",
+     "chg": 5.15,
+     "amt": 2370,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "하나에어로",
+     "code": "271160",
+     "chg": 24.43,
+     "amt": 1888,
+     "industry": "우주항공과국방"
+    },
+    {
+     "name": "AP위성",
+     "code": "211270",
+     "chg": 29.97,
+     "amt": 1419,
+     "industry": "통신장비"
+    },
+    {
+     "name": "삼성에피스홀딩스",
+     "code": "0126Z0",
+     "chg": 15.44,
+     "amt": 982,
+     "industry": "제약"
+    },
+    {
+     "name": "미래에셋벤처투자",
+     "code": "100790",
+     "chg": 7.35,
+     "amt": 509,
+     "industry": "창업투자"
+    },
+    {
+     "name": "한국정보인증",
+     "code": "053300",
+     "chg": 6.68,
+     "amt": 394,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "펩트론",
+     "code": "087010",
+     "chg": 10.39,
+     "amt": 364,
+     "industry": "생물공학"
+    }
+   ],
+   "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
+   "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
   }
  }
 }
