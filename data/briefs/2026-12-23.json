@@ -1,0 +1,129 @@
+{
+ "date": "2026-12-23",
+ "slots": {
+  "us": {
+   "slot": "us",
+   "label": "07:00 미국장",
+   "collected_at": "2026-12-23T07:39+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "나스닥",
+     "value": 24745.98,
+     "chg": -1.08,
+     "date": "2026-12-22"
+    },
+    {
+     "name": "S&P 500",
+     "value": 7318.07,
+     "chg": -0.42,
+     "date": "2026-12-22"
+    },
+    {
+     "name": "다우존스",
+     "value": 49781.23,
+     "chg": -0.04,
+     "date": "2026-12-22"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1336.61,
+     "chg": -0.43,
+     "date": "2026-12-22"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "[뉴욕증시] 반도체가 끊은 나흘 랠리…나스닥 1.08% 하락 By FinancialPost",
+     "source": "Investing.com 한국어",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqX3NydXNfVkt1XzV4eXRodldWY0xlRHhQcTNkSTFETGRQWVBiZG5IMUx3R0pvYmlUbjhtajB4TUJjcm4yRFhENVJ1SDZMRk9NUy1taTUzV0dRdFBEcVlkT3lXcE5NNWpsU19YNGdGLWM?oc=5",
+     "time": "2026-12-23T07:37+09:00"
+    },
+    {
+     "title": "美 대중 반도체 수출규제 강화에 기술주 급락…나스닥 1.08%↓ [투자360]",
+     "source": "헤럴드경제",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hb1VYbDJqM3BaT2xHdzR6UWJ4bW9EcXpGTFNSYlhRWXlPYkFRQW9Cb241M1lwaVNzZVpUNFMxQXNQUFkzODBYSzRyak5VM24yem43aDkyOA?oc=5",
+     "time": "2026-12-23T07:32+09:00"
+    },
+    {
+     "title": "뉴욕증시, 반도체 통제법·엔비디아 강등에 약세 마감⋯나스닥 1%↓[종합]",
+     "source": "이투데이",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zdkhENUQzWmhESjh0OVd4Smp0WmVya0V3a0R1MzU3ekY1R2FYeGpVOVlieVN6UHVfNHdIWktXYWdpRWFKUHhQZ1UyWEotY1BpWW1SbA?oc=5",
+     "time": "2026-12-23T07:25+09:00"
+    },
+    {
+     "title": "뉴욕증시, 반도체 규제·엔비디아 신용등급 강등에 동반 하락",
+     "source": "산경투데이",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xUTdSQ1lUMURLSWhHWUtQRUZkcFhIR0dnMXV1N3ZCbmJ1eWItUWtSMkJ4TVAtZkpmcE5aZ0c3b1JkQ0hzSF9CVUFDbFdRMXdUcTliVVhrNG41UjFYamktR2cwb2xva1FqazdFeVhWcmvSAXRBVV95cUxOM3p5ZlFPQVhiNE1KSWZlRGlYOE9FeXJ2WDdkVVhpeFNNSGk1NU50OGNuZ1NUbDM0SUpITXpnYmZRSmdjal9vZWtsb2gyb3JSMWFrRjVUcTUteTYtcXhkYVVKanBiN2hsSXNHbkJjZm5NNHh4MA?oc=5",
+     "time": "2026-12-23T07:22+09:00"
+    },
+    {
+     "title": "[뉴욕증시] 수출통제법·엔비디아 강등 ‘악재’…반도체지수 4.6% 급락",
+     "source": "파이낸셜포스트",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Sa2VaS1BVM0hHVFpsTUViNHkzRkYySVBKRmJPWXc5QzhBWW9CbE1NbEtSWXNJWFYtS1BobFR2M2hXUlp0bTlhQ3hqV01zcllEU0hZQ05LRnIxUmpDVFhSYTVTRHNfYnVqWXpvd2l1Um43SkNs?oc=5",
+     "time": "2026-12-23T07:22+09:00"
+    },
+    {
+     "title": "뉴욕증시, 美 반도체 수출 규제에 일제히 하락 마감",
+     "source": "Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUTBoaFRJQmM5YVZYaWVWeC1iU3RLRzg0MTNCSlhfMU9hUkFUYW1PbElwM1c3T09kVGpFSDNPYjh3bkJjbXNoN05DYkt0SjhCeTJQQWV2SmJ1SjdtWWFSb2NNQWpGeUFOYmR4WmFTTEczRS1vZXpKek8yWDZnNmIwMktRM3g3Y3BBNVNjOE1YLXMyM0pFWjFDMGhRTEttZ9IBsgFBVV95cUxNYUhNNkRJZF9jQklHcUtnS1BpUHlnUGtZS3FuUTN2aXR5dndDV1dZN2NMQzl1OGxNRjVzMHhQV0w0bDkyVDNoQzlHWVVVRmZtbFdheGN3Ym5NYklMbGJGcW5sMjUzb01XS0VEeHBYcFRZRFZCQWdNUmNiUzB0bEZ4MUFWRmx5ZFFETkxDV0dvUm94bkpyQUhWdWZsaFcyM0JpajAyaUFvblRseFkxZlFmclBn?oc=5",
+     "time": "2026-12-23T07:19+09:00"
+    },
+    {
+     "title": "뉴욕증시, 반도체통제법·엔비디아 강등에 하락…나스닥 1.1%↓(종합)",
+     "source": "연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoZ2pwVTh5MHVVZGF1dVJpWUtWd09XcFYxV1Z0WkVLN0J6cExqdkJzVW1ra1VQSFV3YTVtdkxuOTVGZjhVc0dFSXAzZlNEUkRqSVp3TDlIWVlUa2vSAWBBVV95cUxQMGdvY09IVkFKdkhMMlZQTlktNFpyVHc3M0ZVbTY2alB6YXpwc1d5aDNIcWFaRkRZQUJNaTRBMFVMa2tCNHBwbHhuRHhONldKUzVzR0x3cXl1TVJweHJKcl8?oc=5",
+     "time": "2026-12-23T07:10+09:00"
+    },
+    {
+     "title": "뉴욕증시, 수출통제 우려 반도체주 매도에 하락 마감…나스닥 1.1%↓",
+     "source": "증권일보",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmNjkteUdfcFdncU5NeEpIRU05dDRMbnNTQmRITzRnYTB6NmtzUzhjU0U0cXE3enFxd2VMY0hxbTdQR3Fxbkl0cEFnR25sZ2N4aGJSNEJYbGtHTmtSdkJYVw?oc=5",
+     "time": "2026-12-23T07:04+09:00"
+    },
+    {
+     "title": "美증시, 대중 반도체 규제에 기술주 '와르르'…나스닥 1.08% 하락",
+     "source": "데일리안",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mb09iUG9lZmQ1VjhfVkpxd3FWc3dnNUxlang0UXVlaGhHS1FvMGZveTR3MkRrUWxsdW1YN3A0U0NJOFZMOUIxRGJVUm11X0hNR0dfZEFuNA?oc=5",
+     "time": "2026-12-23T07:03+09:00"
+    },
+    {
+     "title": "반도체 수출통제와 신용등급 강등 이중 충격에 나스닥 급락",
+     "source": "머니터링",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcEVlaHkxdjFzSG5MVU9rZlJwMVAtTUwzczJOTTAyUDhmY2ZwZjdaNmJTeGJ6cVJLWFVLR1dCaXBRRFBOZURHMllDOWJYZ0tkU083TXFud0ZzRGVXV1RTenNJdlQtUnNEbVZxSUhTbzFJODYycGk2OHF6R2hhVmF3MkRMNTNJT0pDeW9yeE45OWxZb3hzWmhLeWJn?oc=5",
+     "time": "2026-12-23T07:03+09:00"
+    },
+    {
+     "title": "엔비디아 신용 등급 하락·AI 칩 수출 통제 강화에 뉴욕 증시 동반 하락 마감",
+     "source": "YTN",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51cEY0cFdLazFjYmdaTkpEOFp0Q01JWUpULV9pXzJvQmtIUHcyTjZrdUJsRnlkVFpDSkVZS0N0MlJYTkF1TERUX21oSXNIYWV5bUNGbWVGYUYwQTBqSUE?oc=5",
+     "time": "2026-12-23T06:59+09:00"
+    },
+    {
+     "title": "리프트 뉴욕 증시서 2.98% 상승 마감하며 15달러선 안착",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Ba1lBWnpmcWtWWHhZVmlmVzVsSm5HSVlweDV3NzJmM3NEa3Nab3k5alVqcDdFcE92MnUwbTNpSmpYbVpFVWZZSW16dw?oc=5",
+     "time": "2026-12-23T06:56+09:00"
+    },
+    {
+     "title": "반도체 수출통제·엔비디아 강등에 나스닥 1.08%↓[뉴욕마감]",
+     "source": "MTN 머니투데이방송",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lc3NaNHREOUM2SkFXVV9fSHIyaE9FSzhwREM0U050ZWUxUVRtazRZX0R6VEtJSnBvUGlWcjZqRk9RZFRxRmRTVW5BMFFjRkdZLW1wOFZoeWxIMHNEd0tN?oc=5",
+     "time": "2026-12-23T06:54+09:00"
+    },
+    {
+     "title": "美 반도체 수출 규제에 엔비디아 신용등급 강등까지… 뉴욕증시 닷새 만에 하락",
+     "source": "조선일보",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOei1OeFVBWjM1bUw4aVdQQXBKc3p5RGJVd3o5d001dlUwLWFFN25JMmVOaVBQaTNkN215UXdiSlVpWTZ0ajdoXzBRejlhcy1fTExSS3dxUDd4TE9TazBiUTlsWkFvdnhSejh5bHptcWlId2NVR2VxQzNjcUFtaFRLQ0NkZ3ZwRGZf?oc=5",
+     "time": "2026-12-23T06:52+09:00"
+    },
+    {
+     "title": "美 반도체 수출규제 강화에 기술주 급락 … 나스닥 1.1% 하락",
+     "source": "뉴데일리",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UU0xDUVlYVWtHMzhEeXFNT2JmelN3YjJyVjhuSHgyWkR4bFRuX25GNWVVM2tfVDFkNkpjZmZvd3B6LWRScGlDZklHUC1FNnA1WTVINlBYWDBjUGgxV1NkdTV3b1JIeGRYZFdibWZyZGVGVUhNcXRFbE54ONIBgAFBVV95cUxNbUVJOWUwY1BhWlZscUstUU9JUHd4OGtFVnRaQ1BxSmFZdFNfN01uekNGQWs5cmk5QnhwTHRqN0lOdUxmWWNublpySENNdjhHOF9hbmxKSjNaTUVYMTNoYzJWa3dlb1gzcm5mVmxONXZJNURLY3dmU3REU1paLUpsMQ?oc=5",
+     "time": "2026-12-23T06:49+09:00"
+    }
+   ]
+  }
+ }
+}
