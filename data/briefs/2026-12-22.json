@@ -124,6 +124,262 @@
      "time": "2026-12-22T06:25+09:00"
     }
    ]
+  },
+  "mid": {
+   "slot": "mid",
+   "label": "장중 한국장",
+   "collected_at": "2026-12-22T10:00+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5209.43,
+     "chg": -1.53,
+     "date": "2026-12-22",
+     "src": "네이버",
+     "status": "OPEN"
+    },
+    {
+     "name": "코스닥",
+     "value": 749.24,
+     "chg": -1.31,
+     "date": "2026-12-22",
+     "src": "네이버",
+     "status": "OPEN"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1335.08,
+     "chg": -0.55,
+     "date": "2026-12-22"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "외국인 투자자 거래 여전히 부진, 순매수 Rp154 billion 기록",
+     "source": "IDNFinancials",
+     "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNLWVRXzd5TkNFcGpRcXo0V1d0cUZYMVZQaDdsSmdrNUlWcWtfTTVtbGZ1emxzRlR6MXNHSnVybTJGcXlhN1BLUlpsbXBLYVVyTThOTkVsd3R5cENZTG5mX2UzUmhDUVVXdnRwN08wSjRqX0NqdFoxX3pzT21RV2N6WFZ3MDFQMlpFYVpGVGt1blRTUUlDTFRpZkNBakdQRDM2bHBfX0NoQ0t5N2RIVTh6ZUpTTzRBZFlxOExJeHRhcDhpVzJqSWd4WS1GaEJGVHYzUkRfVktqNVNGNFl6SmFIUkhvV1JrT203WEV6aUJFUDU5UVBET0YwRzhrZDEwSTM5ZDBfb1ZKQzJfSWpDNmdKUXBZRkdmRTZvYUpNSzRnU1FYZHFYd0pxd21MSmc1VFUwaWlBdG1GRTc4QlhHRk4yNUZkNWxZczBmUEE?oc=5",
+     "time": "2026-12-21T22:20+09:00"
+    },
+    {
+     "title": "코스피 2.72% 급등 5,290선 돌파…기관 1조3,010억 순매수, 외국인 11거래일째 매도",
+     "source": "https://www.newscenterkorea.com/",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnV1h6MmU4WmZTdEFVZEpCUlV0a1BaUWw5bDJXQ0gwZWlvY3g0dUVKN2Rqei05dkhnYVNGai15RlBwSHdSTEh1eXhaNm5RQ21zcDEtbWxPQ2VlenZ1TzE5eFdneHNJOThoV1FVX1A4TC1SZw?oc=5",
+     "time": "2026-12-21T20:48+09:00"
+    },
+    {
+     "title": "코스피 2.7% 급등…기관 1.3조원 순매수",
+     "source": "코리아리포트",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCQVF4Z1EtQW5uZTZfVWNsa2hpY0x1akozTFVnMTk1X1dYLW93SElKdklISHNBb1Y0RGRVeVg4cVhpc3hyZXE3WjktaERkQ3NlT3RxWUxJVzBsblZoQ3J4V1lLNkFYWllFdVFFdjRmdFA?oc=5",
+     "time": "2026-12-21T19:27+09:00"
+    },
+    {
+     "title": "삼성전자 & SK하이닉스 5,200억 던진 외국인, 현대차 1,037억 매수! (12.21)",
+     "source": "네이버 프리미엄콘텐츠",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVDZEUGV1QnZrem9jVDNzUHlOQzdHNS1iblRET04zbU1lQkg4Q3pDdzZLNmZLQnZyd2FZNk81NUJFUWNvT083YzR1MnB6OW5Tc1d1T2x6eEwxbmR3YkxSaHRPMlJRX0N3Z3FiWm5udDZDZ19pOXdkcGJBV3JFUDlQMS1HZDh4dWdOZUE?oc=5",
+     "time": "2026-12-21T19:11+09:00"
+    },
+    {
+     "title": "21일, 외국인 코스닥에서 레인보우로보틱스(+3.98%), 로보티즈(+1.68%) 등 순매수",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOelNSTXRUWGUyLUo2N3l1SUFoaGlZRHdreXo2YkpjdWtFd1Nxa0RYUHpSMGphaEE4OXRjRmNoUFRuTGR2VVAySmNaVnVlVEFqNWRJdkU1emZYdw?oc=5",
+     "time": "2026-12-21T18:35+09:00"
+    },
+    {
+     "title": "산타랠리 오나...코스피 2.7% 반등, 기관 1조3천억 순매수",
+     "source": "티제이비",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lZXpMalh0VWoxQUFjOG5SaG5YZm54Y0tBNWJxR09PNGRDQl81UVl2dDlIOFpOTXBOWlY0ZGhBM3ZuZDRPS2NqRjJRYmRmaG0yLUxPMVNTRURPNVdMc0daX2VB?oc=5",
+     "time": "2026-12-21T17:04+09:00"
+    }
+   ],
+   "strong_sectors": [
+    {
+     "name": "통신장비",
+     "chg": 8.09,
+     "amt": 1975,
+     "top": [
+      "AP위성",
+      "자화전자",
+      "우리넷"
+     ]
+    },
+    {
+     "name": "우주항공과국방",
+     "chg": 7.46,
+     "amt": 2075,
+     "top": [
+      "하나에어로",
+      "LIG디펜스앤에어로스페이스",
+      "한화에어로스페이스"
+     ]
+    },
+    {
+     "name": "IT서비스",
+     "chg": 1.1,
+     "amt": 1697,
+     "top": [
+      "삼성에스디에스",
+      "LG씨엔에스",
+      "에스피소프트"
+     ]
+    },
+    {
+     "name": "소프트웨어",
+     "chg": -0.06,
+     "amt": 4192,
+     "top": [
+      "엔키화이트햇",
+      "안랩",
+      "인터엑스"
+     ]
+    },
+    {
+     "name": "반도체와반도체장비",
+     "chg": -3.06,
+     "amt": 14390,
+     "top": [
+      "삼성전자",
+      "SK하이닉스",
+      "주성엔지니어링"
+     ]
+    }
+   ],
+   "weak_sectors": [
+    {
+     "name": "반도체와반도체장비",
+     "chg": -3.06,
+     "amt": 14390,
+     "top": [
+      "삼성전자",
+      "SK하이닉스",
+      "주성엔지니어링"
+     ]
+    },
+    {
+     "name": "소프트웨어",
+     "chg": -0.06,
+     "amt": 4192,
+     "top": [
+      "엔키화이트햇",
+      "안랩",
+      "인터엑스"
+     ]
+    },
+    {
+     "name": "IT서비스",
+     "chg": 1.1,
+     "amt": 1697,
+     "top": [
+      "삼성에스디에스",
+      "LG씨엔에스",
+      "에스피소프트"
+     ]
+    }
+   ],
+   "leaders": [
+    {
+     "name": "데스틴파워",
+     "code": "273940",
+     "chg": 137.5,
+     "amt": 3571,
+     "industry": "전기장비"
+    },
+    {
+     "name": "현대차",
+     "code": "005380",
+     "chg": 2.07,
+     "amt": 2081,
+     "industry": "자동차"
+    },
+    {
+     "name": "엔키화이트햇",
+     "code": "0091L0",
+     "chg": 4.05,
+     "amt": 1630,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "한컴위드",
+     "code": "054920",
+     "chg": 21.81,
+     "amt": 1299,
+     "industry": "비철금속"
+    },
+    {
+     "name": "안랩",
+     "code": "053800",
+     "chg": 2.73,
+     "amt": 710,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "AP위성",
+     "code": "211270",
+     "chg": 19.31,
+     "amt": 696,
+     "industry": "통신장비"
+    },
+    {
+     "name": "현대모비스",
+     "code": "012330",
+     "chg": 0.89,
+     "amt": 635,
+     "industry": "자동차부품"
+    },
+    {
+     "name": "하나에어로",
+     "code": "271160",
+     "chg": 11.51,
+     "amt": 601,
+     "industry": "우주항공과국방"
+    },
+    {
+     "name": "두산에너빌리티",
+     "code": "034020",
+     "chg": 0.77,
+     "amt": 467,
+     "industry": "기계"
+    },
+    {
+     "name": "지씨지놈",
+     "code": "340450",
+     "chg": 6.61,
+     "amt": 421,
+     "industry": "생명과학도구및서비스"
+    }
+   ],
+   "hot": [
+    {
+     "name": "한컴위드",
+     "code": "054920",
+     "chg": 21.81,
+     "amt": 1299,
+     "industry": "비철금속"
+    },
+    {
+     "name": "AP위성",
+     "code": "211270",
+     "chg": 19.31,
+     "amt": 696,
+     "industry": "통신장비"
+    },
+    {
+     "name": "하나에어로",
+     "code": "271160",
+     "chg": 11.51,
+     "amt": 601,
+     "industry": "우주항공과국방"
+    },
+    {
+     "name": "LIG디펜스앤에어로스페이스",
+     "code": "079550",
+     "chg": 10.27,
+     "amt": 355,
+     "industry": "우주항공과국방"
+    }
+   ],
+   "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
+   "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
   }
  }
 }
