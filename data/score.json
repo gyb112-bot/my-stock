@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:34+09:00",
+ "updated": "2026-12-22T11:55+09:00",
  "summary": {
   "추천": {
    "n": 1,
@@ -88,7 +88,7 @@
    "direction": "내림",
    "ref_date": "2026-12-17",
    "status": "끝",
-   "ret3": -0.28,
+   "ret3": -0.06,
    "max3": 3.54,
    "hit": true,
    "dir_hit": true
@@ -101,7 +101,7 @@
    "direction": null,
    "ref_date": "2026-12-17",
    "status": "끝",
-   "ret3": -4.58,
+   "ret3": -4.18,
    "max3": 1.77,
    "hit": null,
    "dir_hit": null
@@ -114,7 +114,7 @@
    "direction": null,
    "ref_date": "2026-12-17",
    "status": "끝",
-   "ret3": -3.52,
+   "ret3": -3.42,
    "max3": 2.52,
    "hit": null,
    "dir_hit": null
@@ -127,7 +127,7 @@
    "direction": null,
    "ref_date": "2026-12-17",
    "status": "끝",
-   "ret3": -5.18,
+   "ret3": -5.01,
    "max3": 2.34,
    "hit": null,
    "dir_hit": null
@@ -140,7 +140,7 @@
    "direction": null,
    "ref_date": "2026-12-17",
    "status": "끝",
-   "ret3": -1.12,
+   "ret3": -1.49,
    "max3": 2.79,
    "hit": null,
    "dir_hit": null
@@ -153,7 +153,7 @@
    "direction": "오름",
    "ref_date": "2026-12-17",
    "status": "끝",
-   "ret3": -2.72,
+   "ret3": -2.36,
    "max3": 4.54,
    "hit": false,
    "dir_hit": false
@@ -166,7 +166,7 @@
    "direction": "내림",
    "ref_date": "2026-12-17",
    "status": "끝",
-   "ret3": -6.66,
+   "ret3": -6.53,
    "max3": -0.2,
    "hit": true,
    "dir_hit": true
@@ -179,7 +179,7 @@
    "direction": null,
    "ref_date": "2026-12-17",
    "status": "끝",
-   "ret3": 7.22,
+   "ret3": 7.38,
    "max3": 24.02,
    "hit": null,
    "dir_hit": null
@@ -192,7 +192,7 @@
    "direction": null,
    "ref_date": "2026-12-17",
    "status": "끝",
-   "ret3": 19.27,
+   "ret3": 22.18,
    "max3": 30.73,
    "hit": null,
    "dir_hit": null
@@ -205,7 +205,7 @@
    "direction": null,
    "ref_date": "2026-12-17",
    "status": "끝",
-   "ret3": -1.16,
+   "ret3": -0.58,
    "max3": 4.82,
    "hit": null,
    "dir_hit": null
@@ -231,7 +231,7 @@
    "direction": "내림",
    "ref_date": "2026-12-17",
    "status": "끝",
-   "ret3": 17.64,
+   "ret3": 17.82,
    "max3": 22.89,
    "hit": false,
    "dir_hit": false
@@ -244,7 +244,7 @@
    "direction": "내림",
    "ref_date": "2026-12-17",
    "status": "끝",
-   "ret3": 13.46,
+   "ret3": 13.93,
    "max3": 16.74,
    "hit": false,
    "dir_hit": false
@@ -270,7 +270,7 @@
    "direction": null,
    "ref_date": "2026-12-17",
    "status": "끝",
-   "ret3": -8.52,
+   "ret3": -8.31,
    "max3": 0.31,
    "hit": null,
    "dir_hit": null
@@ -283,7 +283,7 @@
    "direction": null,
    "ref_date": "2026-12-17",
    "status": "끝",
-   "ret3": -1.94,
+   "ret3": -0.9,
    "max3": 3.03,
    "hit": null,
    "dir_hit": null
@@ -296,7 +296,7 @@
    "direction": null,
    "ref_date": "2026-12-17",
    "status": "끝",
-   "ret3": -1.96,
+   "ret3": -1.43,
    "max3": 4.29,
    "hit": null,
    "dir_hit": null
