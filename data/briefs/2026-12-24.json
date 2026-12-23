@@ -4,7 +4,7 @@
   "us": {
    "slot": "us",
    "label": "07:00 미국장",
-   "collected_at": "2026-12-24T08:46+09:00",
+   "collected_at": "2026-12-24T08:51+09:00",
    "notes": [],
    "indices": [
     {
@@ -33,6 +33,12 @@
     }
    ],
    "headlines": [
+    {
+     "title": "반도체 반등에 미·중 휴전 연장까지...나스닥 1.14%↑ [뉴욕증시]",
+     "source": "매일일보",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmODI4cGwycVZoZWNaYTU4Mzdfb0k0TnUyTW1pY1Fxa0dYa2FaSUtWc3F0aXpPbmJOZkpXYVNCal9yMFk5TzhxMnhGWG5aSlNvam1PRjFLY3R2MklPNERWNGppTHY?oc=5",
+     "time": "2026-12-24T08:42+09:00"
+    },
     {
      "title": "뉴욕증시, 기술주 강세에 상승 마감",
      "source": "컨슈머타임스",
@@ -72,7 +78,7 @@
     {
      "title": "[1224개장체크] 美 증시, 반도체 규제 제동 및 거부권 행사 시사에 상승",
      "source": "인포스탁데일리",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SSlhJZFNYczZKS00zM1FySXdXUWlfdFlsZU5oOTJFeDB1amU5azJfS2JzekpSQTRoOVJwblJNYzJyVjlQWm9fMHNWSjhqSWEzTGhzUkVhSnpHRUxTSjdoX1VWbk9zOE1lbEduZng0Q3NZclRQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VOHhDSG5SUW15RlN4S1JZZ1pwWmt1bmxOLXRqQzVMYVhpSlhoWXlzamRoRGJUTFNRTTlqOVh4T1ctcHYxRUpyQWc0OUZZTnpadHZicFdHMEdpUWFmUnpNZlZxVm9RZ0RETU83YXozTGp6REtaX1E?oc=5",
      "time": "2026-12-24T07:53+09:00"
     },
     {
@@ -94,6 +100,12 @@
      "time": "2026-12-24T07:48+09:00"
     },
     {
+     "title": "반도체 규제 완화 기대에 미 증시↑",
+     "source": "KB Think",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jcGNDSXVFYmg4RjhEWThXSVdLTmtvVi1DVmVMaVluOHkzTE41Z2lwN2tack8wNDlOdjVmOGhJRUZ2UHB5anc5TnItZEdfUThfb21VSS1nOENYaWJydHJwRHpIanhLLVdpNlA5Nw?oc=5",
+     "time": "2026-12-24T07:46+09:00"
+    },
+    {
      "title": "엔비디아 4%·앤트로픽 10% 급등…뉴욕증시 다시 살아난 산타랠리 기대감",
      "source": "스마트비즈",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FUHVoenc4OXJHZ2QxU3dqMUxTYzhEdmhPcVJmTVp0SVRadWlxVXdEVjBQMTF1cUhYbjRzMnFHRy1YVkhpNEpiNjdNeU5BSTFQVGdVUXV5UGpzZkE5aUxFYXE1QS1KMVRSNThTYw?oc=5",
@@ -110,18 +122,6 @@
      "source": "아주경제",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lRzgwUjVXY1pGaHl5bEViXzB2eVE2V0YwSVNPM2lZX2ZzZkJqX3JHWmJ3YjMtMkpLOHNEbjMtUVhXQjhZamtZQl9OLTVhcm9pMnJ3TlJDNzdJUQ?oc=5",
      "time": "2026-12-24T07:34+09:00"
-    },
-    {
-     "title": "뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑(종합)",
-     "source": "연합뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40N2thQ0k3T1FlMWNHMVZHbFlVMHB1T0ZvaFJYdW1RTnlkbUtwR1Nzb3lzVGF0YTBOWUFHTG1MZ1E3dTE0Ui15NFo4U3JUM2FrcFpmYnQ5d3J2SjjSAWBBVV95cUxNMHo1V2xYWHY3Y2w2czJMaEVPRDEzR2VrNE5MalFZRnJ5NkhzMUt0OWIzc0tSOXpsd0g3Vkh3Y29BNGtFU25rbmpzcXpZZzhEWGkwRjZyMnliOUo0Tzd2NHc?oc=5",
-     "time": "2026-12-24T07:25+09:00"
-    },
-    {
-     "title": "뉴욕증시, 물가 압박 딛고 기술주 반등⋯다우 5만선 회복 [종합]",
-     "source": "이투데이",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KRUQ0U0Y1aDlTWW5zdi1nb0Q4VHdPN0VSR0VqajlzTENCYnFYZzR2ZjdsY2tCdGFTSjJLMXNGVzg2NV80RGFMRWUxR3RSZXl4blpxNg?oc=5",
-     "time": "2026-12-24T07:21+09:00"
     }
    ]
   }
