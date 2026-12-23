@@ -128,33 +128,39 @@
   "mid": {
    "slot": "mid",
    "label": "장중 한국장",
-   "collected_at": "2026-12-23T15:30+09:00",
+   "collected_at": "2026-12-23T16:02+09:00",
    "notes": [],
    "indices": [
     {
      "name": "코스피",
-     "value": 5217.45,
-     "chg": 0.85,
+     "value": 5223.44,
+     "chg": 0.97,
      "date": "2026-12-23",
      "src": "네이버",
      "status": "CLOSE"
     },
     {
      "name": "코스닥",
-     "value": 740.0,
-     "chg": -0.57,
+     "value": 740.53,
+     "chg": -0.5,
      "date": "2026-12-23",
      "src": "네이버",
      "status": "CLOSE"
     },
     {
      "name": "달러 환율",
-     "value": 1338.58,
-     "chg": 0.53,
+     "value": 1339.63,
+     "chg": 0.61,
      "date": "2026-12-23"
     }
    ],
    "headlines": [
+    {
+     "title": "[코스닥 외국인] 레인보우로보틱스·메지온 사고 에코프로 아이씨티케이 팔았다",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91U2xsNDRKbHFUSm9UOG9SSlZDODFJeU1EckpjSlAzUWVZc0l5TmxISjNUZzYxUWdtLTl1OXZadnBfaHE5Y0ZadENEQ1FOZVpqNWc5MGhCbGlzNjRKSHZQR0NLRjBaOGhfMmZ5Q3FtYUdrVEHSAXdBVV95cUxPZ1c0MjVlSmpxdnRRUjNKZ1VrNWl5SHIzckFELVpUSWFfNHhmSTZmNy05SS1nX1hyQ0FMaXVxR0hnQV9Tc1lGWnZiRXhqRTFGdVduZ1ZkT1lIQW83S2s5X01VYkVkaFV6YkRjR0JJMzNPeEF1MUpjQQ?oc=5",
+     "time": "2026-12-23T15:57+09:00"
+    },
     {
      "title": "“삼전닉스 팔고 셀트리온·대한항공 샀다”… 외국인 골라 담은 주식은",
      "source": "인사이트코리아",
@@ -214,19 +220,13 @@
      "source": "뉴스핌",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FQk1jOWdvS1NNU1lKOVUzYUdmQnpSM0p4OXppZjdYbmpfd1ZoM3JLNjJDQ1RiS1RSWmRIYTJXV3R3Wjc2U1J1T1F4c3hqbmloOXhRa25oWVhDazU1?oc=5",
      "time": "2026-12-23T11:30+09:00"
-    },
-    {
-     "title": "[장중수급포착] 두산에너빌리티, 외국인/기관 동시 순매수… 주가 +7.51%",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01ZFVHYnRUYVlxd2xVYW90SjNmYWdvVHVVSVhrT0w5SHZLZ05Cdzk1ZlU3R1Z5Tm5nX2dSRXk0VzdnYWlIMU5uTWNvZE9Qdk1yN2NkR1RnT2lWNW5D?oc=5",
-     "time": "2026-12-23T11:30+09:00"
     }
    ],
    "strong_sectors": [
     {
      "name": "식품",
-     "chg": 25.88,
-     "amt": 9421,
+     "chg": 24.85,
+     "amt": 9460,
      "top": [
       "엠디에스코리아",
       "삼양식품",
@@ -235,8 +235,8 @@
     },
     {
      "name": "건축자재",
-     "chg": 23.67,
-     "amt": 1658,
+     "chg": 24.03,
+     "amt": 1683,
      "top": [
       "삼표시멘트",
       "유니온",
@@ -245,8 +245,8 @@
     },
     {
      "name": "소프트웨어",
-     "chg": 9.41,
-     "amt": 18811,
+     "chg": 9.76,
+     "amt": 18968,
      "top": [
       "엔키화이트햇",
       "다비오",
@@ -255,8 +255,8 @@
     },
     {
      "name": "건설",
-     "chg": 4.53,
-     "amt": 2696,
+     "chg": 4.65,
+     "amt": 2773,
      "top": [
       "현대건설",
       "삼성E&A",
@@ -265,8 +265,8 @@
     },
     {
      "name": "전기장비",
-     "chg": 4.18,
-     "amt": 6174,
+     "chg": 4.59,
+     "amt": 6335,
      "top": [
       "데스틴파워",
       "LS에코에너지",
@@ -277,18 +277,18 @@
    "weak_sectors": [
     {
      "name": "화학",
-     "chg": -3.01,
-     "amt": 2085,
+     "chg": -2.82,
+     "amt": 2183,
      "top": [
       "포스코퓨처엠",
       "후성",
-      "에코프로"
+      "LG화학"
      ]
     },
     {
      "name": "전기제품",
-     "chg": -2.54,
-     "amt": 3442,
+     "chg": -2.42,
+     "amt": 3641,
      "top": [
       "삼성SDI",
       "LG에너지솔루션",
@@ -297,8 +297,8 @@
     },
     {
      "name": "IT서비스",
-     "chg": -1.96,
-     "amt": 4177,
+     "chg": -1.94,
+     "amt": 4277,
      "top": [
       "삼성에스디에스",
       "LG씨엔에스",
@@ -310,43 +310,50 @@
     {
      "name": "삼성전자",
      "code": "005930",
-     "chg": 0.84,
-     "amt": 24924,
+     "chg": 0.95,
+     "amt": 27897,
      "industry": "반도체와반도체장비"
     },
     {
      "name": "엔키화이트햇",
      "code": "0091L0",
-     "chg": 12.53,
-     "amt": 8499,
+     "chg": 13.47,
+     "amt": 8567,
      "industry": "소프트웨어"
     },
     {
      "name": "엠디에스코리아",
      "code": "0159M0",
-     "chg": 28.52,
-     "amt": 8389,
+     "chg": 27.39,
+     "amt": 8404,
      "industry": "식품"
     },
     {
      "name": "두산에너빌리티",
      "code": "034020",
-     "chg": 7.71,
-     "amt": 3176,
+     "chg": 8.09,
+     "amt": 3312,
      "industry": "기계"
+    },
+    {
+     "name": "SK스퀘어",
+     "code": "402340",
+     "chg": 0.29,
+     "amt": 2488,
+     "industry": "반도체와반도체장비"
     },
     {
      "name": "다비오",
      "code": "0012G0",
-     "chg": 5.7,
-     "amt": 2418,
+     "chg": 4.87,
+     "amt": 2430,
      "industry": "소프트웨어"
     },
     {
      "name": "안랩",
      "code": "053800",
-     "chg": 2.92,
-     "amt": 2205,
+     "chg": 3.07,
+     "amt": 2245,
      "industry": "소프트웨어"
     },
     {
@@ -359,38 +366,31 @@
     {
      "name": "데스틴파워",
      "code": "273940",
-     "chg": 0.23,
-     "amt": 2046,
+     "chg": 1.73,
+     "amt": 2058,
      "industry": "전기장비"
     },
     {
      "name": "AP위성",
      "code": "211270",
-     "chg": 3.4,
-     "amt": 1385,
+     "chg": 3.62,
+     "amt": 1393,
      "industry": "통신장비"
-    },
-    {
-     "name": "삼표시멘트",
-     "code": "038500",
-     "chg": 25.72,
-     "amt": 1349,
-     "industry": "건축자재"
     }
    ],
    "hot": [
     {
      "name": "엔키화이트햇",
      "code": "0091L0",
-     "chg": 12.53,
-     "amt": 8499,
+     "chg": 13.47,
+     "amt": 8567,
      "industry": "소프트웨어"
     },
     {
      "name": "두산에너빌리티",
      "code": "034020",
-     "chg": 7.71,
-     "amt": 3176,
+     "chg": 8.09,
+     "amt": 3312,
      "industry": "기계"
     },
     {
@@ -403,22 +403,29 @@
     {
      "name": "삼표시멘트",
      "code": "038500",
-     "chg": 25.72,
-     "amt": 1349,
+     "chg": 26.41,
+     "amt": 1364,
      "industry": "건축자재"
     },
     {
      "name": "현대건설",
      "code": "000720",
-     "chg": 8.55,
-     "amt": 810,
+     "chg": 8.43,
+     "amt": 840,
      "industry": "건설"
+    },
+    {
+     "name": "지니언스",
+     "code": "263860",
+     "chg": 5.11,
+     "amt": 770,
+     "industry": "소프트웨어"
     },
     {
      "name": "라온시큐어",
      "code": "042510",
      "chg": 11.09,
-     "amt": 685,
+     "amt": 696,
      "industry": "소프트웨어"
     },
     {
@@ -427,13 +434,6 @@
      "chg": 29.8,
      "amt": 671,
      "industry": "전기장비"
-    },
-    {
-     "name": "포스코인터내셔널",
-     "code": "047050",
-     "chg": 10.66,
-     "amt": 569,
-     "industry": "무역회사와판매업체"
     }
    ],
    "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
