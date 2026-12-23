@@ -128,33 +128,39 @@
   "mid": {
    "slot": "mid",
    "label": "장중 한국장",
-   "collected_at": "2026-12-23T11:01+09:00",
+   "collected_at": "2026-12-23T11:30+09:00",
    "notes": [],
    "indices": [
     {
      "name": "코스피",
-     "value": 5228.97,
-     "chg": 1.07,
+     "value": 5193.3,
+     "chg": 0.38,
      "date": "2026-12-23",
      "src": "네이버",
      "status": "OPEN"
     },
     {
      "name": "코스닥",
-     "value": 738.7,
-     "chg": -0.75,
+     "value": 733.44,
+     "chg": -1.46,
      "date": "2026-12-23",
      "src": "네이버",
      "status": "OPEN"
     },
     {
      "name": "달러 환율",
-     "value": 1337.26,
-     "chg": 0.43,
+     "value": 1338.04,
+     "chg": 0.49,
      "date": "2026-12-23"
     }
    ],
    "headlines": [
+    {
+     "title": "[오전시황]12일만에 돌아온 외국인…한은→세종 이전발표에 계룡건설 급등",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6Y1Mxd25ENmRoN1I1OElDZmZmcHEtdF9GeHBpQW9wTVdtTGhyNFB0WklrUzNBeFRtRWxuRk1MOU9mOWRGQWYxMUR5Ty00R2pvdlpLV3lBS1Ffdw?oc=5",
+     "time": "2026-12-23T11:15+09:00"
+    },
     {
      "title": "코스피, 2%대 강세…'저가매수+외국인 순매수 전환'",
      "source": "SBS 뉴스",
@@ -168,9 +174,27 @@
      "time": "2026-12-23T10:17+09:00"
     },
     {
+     "title": "[장중수급포착] DB, 외국인/기관 동시 순매수… 주가 +3.12%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96enhoOHh1RDhyN3RBZFBvUTZ1bDQ1V0NDR3RsTjZNc25xVEVwaFhtU3p2b2VUV0NwTklDRm5rSncwYzRzUHNaWF9xODVBTU1pbzV1endBOXVPeGdm?oc=5",
+     "time": "2026-12-23T10:17+09:00"
+    },
+    {
+     "title": "[장중수급포착] LS ELECTRIC, 외국인/기관 동시 순매수… 주가 +2.08%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NY0pjV0U4MmphVFBqT1JnbzlVVVZwcml2N2RwZWNFMXR4emIyVG5nRXpSaFFGNHM3Y01BdWxSWjl3VEpOUkZJUHhjSnRCUHcxbWxmUWk5SnZ4VUY0?oc=5",
+     "time": "2026-12-23T10:17+09:00"
+    },
+    {
      "title": "[장중수급포착] 온코크로스, 외국인/기관 동시 순매수… 주가 +3.99%",
      "source": "뉴스핌",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TN0ZydERRYjhhclVHMzJrWWZReDNWZWNIRDl4Q3d1OEFiMFd4R0pXWnVWUVVDSWd1T0lvU3BBNEpUS21fRWlleThGY29WYnV2R1h4N2stb2l3UjB0?oc=5",
+     "time": "2026-12-23T10:17+09:00"
+    },
+    {
+     "title": "[장중수급포착] 대우건설, 외국인/기관 동시 순매수… 주가 +4.85%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSOWNYR0FCQXVqOGdyT2ZjUzNCTG5QVERidG1weUs2Qk1CTWtVVVAxQUJ2ekdya2MxWENuamszc3JkWmt5XzdGZ3dXSzJkMXZwZ0liRENwMzY3enlS?oc=5",
      "time": "2026-12-23T10:17+09:00"
     },
     {
@@ -186,34 +210,10 @@
      "time": "2026-12-23T10:17+09:00"
     },
     {
-     "title": "[장중수급포착] DB, 외국인/기관 동시 순매수… 주가 +3.12%",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96enhoOHh1RDhyN3RBZFBvUTZ1bDQ1V0NDR3RsTjZNc25xVEVwaFhtU3p2b2VUV0NwTklDRm5rSncwYzRzUHNaWF9xODVBTU1pbzV1endBOXVPeGdm?oc=5",
-     "time": "2026-12-23T10:17+09:00"
-    },
-    {
      "title": "[장중수급포착] 한온시스템, 외국인/기관 동시 순매수… 주가 +3.50%",
      "source": "뉴스핌",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83WXZuY0huTTlmUDVZZndQM2xsRm9xX3l4dS04Q09QVUZjdDNqUElHRXJEcXdsRjkzWnpQTV9XcUNWQmRNT1JiU3FfZTJwSDBEQkxCSTV1b3ctWUhP?oc=5",
      "time": "2026-12-23T10:17+09:00"
-    },
-    {
-     "title": "[장중수급포착] LS ELECTRIC, 외국인/기관 동시 순매수… 주가 +2.08%",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NY0pjV0U4MmphVFBqT1JnbzlVVVZwcml2N2RwZWNFMXR4emIyVG5nRXpSaFFGNHM3Y01BdWxSWjl3VEpOUkZJUHhjSnRCUHcxbWxmUWk5SnZ4VUY0?oc=5",
-     "time": "2026-12-23T10:17+09:00"
-    },
-    {
-     "title": "[장중수급포착] 하이브, 외국인/기관 동시 순매수… 주가 +1.47%",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nWTNwejI4WmI5MjNUVmxmazBseXRwN3FoakxsY0hKM29hblZFLVJIdk1qMHN5Nk9ScWpZRVMzZ0tRRFAwTy1IMlV3eTZzVXh3RjV2UlpyUkZTWm5R?oc=5",
-     "time": "2026-12-23T10:17+09:00"
-    },
-    {
-     "title": "[장중수급포착] 태광, 외국인/기관 동시 순매수… 주가 +1.77%",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZZXFYaXRPNGhkNjIxY2l4ZDB2NHRyMjBXM1c2ZGNrNW96VU5nb1pnaHBwNGxZUHNBRE1rRHdPWjFBbHZvN0c0VlZPVXJUT2VRakp1R0dCaWJrakt4?oc=5",
-     "time": "2026-12-23T10:16+09:00"
     },
     {
      "title": "[클로징 벨] 코스피, 전날 상승분 84% 반납…외국인 1조1,424억원 순매도",
@@ -224,29 +224,9 @@
    ],
    "strong_sectors": [
     {
-     "name": "기계",
-     "chg": 6.38,
-     "amt": 2997,
-     "top": [
-      "두산에너빌리티",
-      "삼미금속",
-      "레인보우로보틱스"
-     ]
-    },
-    {
-     "name": "전기장비",
-     "chg": 4.8,
-     "amt": 3240,
-     "top": [
-      "데스틴파워",
-      "LS에코에너지",
-      "지투파워"
-     ]
-    },
-    {
      "name": "소프트웨어",
-     "chg": 4.64,
-     "amt": 8792,
+     "chg": 4.97,
+     "amt": 10051,
      "top": [
       "엔키화이트햇",
       "인터엑스",
@@ -254,19 +234,39 @@
      ]
     },
     {
-     "name": "반도체와반도체장비",
-     "chg": 1.04,
-     "amt": 25307,
+     "name": "기계",
+     "chg": 4.27,
+     "amt": 3433,
      "top": [
-      "삼성전자",
-      "SK하이닉스",
-      "SK스퀘어"
+      "두산에너빌리티",
+      "삼미금속",
+      "레인보우로보틱스"
+     ]
+    },
+    {
+     "name": "건설",
+     "chg": 3.87,
+     "amt": 1636,
+     "top": [
+      "현대건설",
+      "삼성E&A",
+      "대우건설"
+     ]
+    },
+    {
+     "name": "전기장비",
+     "chg": 3.23,
+     "amt": 3495,
+     "top": [
+      "데스틴파워",
+      "LS에코에너지",
+      "지투파워"
      ]
     },
     {
      "name": "우주항공과국방",
-     "chg": 0.94,
-     "amt": 2392,
+     "chg": 0.25,
+     "amt": 2595,
      "top": [
       "하나에어로",
       "한화에어로스페이스",
@@ -277,8 +277,8 @@
    "weak_sectors": [
     {
      "name": "IT서비스",
-     "chg": -2.98,
-     "amt": 1803,
+     "chg": -3.04,
+     "amt": 2020,
      "top": [
       "LG씨엔에스",
       "삼성에스디에스",
@@ -286,23 +286,23 @@
      ]
     },
     {
+     "name": "전기제품",
+     "chg": -2.05,
+     "amt": 1572,
+     "top": [
+      "삼성SDI",
+      "LG에너지솔루션",
+      "에스피지"
+     ]
+    },
+    {
      "name": "통신장비",
-     "chg": -2.08,
-     "amt": 2438,
+     "chg": -1.84,
+     "amt": 2578,
      "top": [
       "AP위성",
       "아이씨티케이",
       "대한광통신"
-     ]
-    },
-    {
-     "name": "전자장비와기기",
-     "chg": -0.79,
-     "amt": 3010,
-     "top": [
-      "삼성전기",
-      "LG이노텍",
-      "대덕전자"
      ]
     }
    ],
@@ -310,130 +310,116 @@
     {
      "name": "삼성전자",
      "code": "005930",
-     "chg": 1.57,
-     "amt": 13175,
-     "industry": "반도체와반도체장비"
-    },
-    {
-     "name": "SK하이닉스",
-     "code": "000660",
-     "chg": 0.85,
-     "amt": 8034,
+     "chg": 0.56,
+     "amt": 14651,
      "industry": "반도체와반도체장비"
     },
     {
      "name": "엠디에스코리아",
      "code": "0159M0",
-     "chg": 65.74,
-     "amt": 4101,
+     "chg": 53.83,
+     "amt": 4482,
      "industry": "식품"
     },
     {
      "name": "엔키화이트햇",
      "code": "0091L0",
-     "chg": 6.32,
-     "amt": 3009,
+     "chg": 8.08,
+     "amt": 3891,
      "industry": "소프트웨어"
     },
     {
      "name": "두산에너빌리티",
      "code": "034020",
-     "chg": 9.44,
-     "amt": 2059,
+     "chg": 7.51,
+     "amt": 2256,
      "industry": "기계"
     },
     {
      "name": "인터엑스",
      "code": "480200",
-     "chg": 18.87,
-     "amt": 1384,
+     "chg": 17.44,
+     "amt": 1469,
      "industry": "소프트웨어"
     },
     {
      "name": "안랩",
      "code": "053800",
-     "chg": 3.65,
-     "amt": 1344,
+     "chg": 3.36,
+     "amt": 1429,
      "industry": "소프트웨어"
     },
     {
      "name": "AP위성",
      "code": "211270",
-     "chg": 3.4,
-     "amt": 1160,
+     "chg": 4.36,
+     "amt": 1218,
      "industry": "통신장비"
-    },
-    {
-     "name": "SK스퀘어",
-     "code": "402340",
-     "chg": 1.16,
-     "amt": 1059,
-     "industry": "반도체와반도체장비"
     },
     {
      "name": "다비오",
      "code": "0012G0",
-     "chg": 3.57,
-     "amt": 870,
+     "chg": 1.84,
+     "amt": 912,
      "industry": "소프트웨어"
+    },
+    {
+     "name": "아주IB투자",
+     "code": "027360",
+     "chg": 3.06,
+     "amt": 584,
+     "industry": "창업투자"
+    },
+    {
+     "name": "삼표시멘트",
+     "code": "038500",
+     "chg": 20.95,
+     "amt": 496,
+     "industry": "건축자재"
     }
    ],
    "hot": [
     {
      "name": "엔키화이트햇",
      "code": "0091L0",
-     "chg": 6.32,
-     "amt": 3009,
+     "chg": 8.08,
+     "amt": 3891,
      "industry": "소프트웨어"
     },
     {
-     "name": "두산에너빌리티",
-     "code": "034020",
-     "chg": 9.44,
-     "amt": 2059,
-     "industry": "기계"
-    },
-    {
-     "name": "인터엑스",
-     "code": "480200",
-     "chg": 18.87,
-     "amt": 1384,
-     "industry": "소프트웨어"
+     "name": "삼표시멘트",
+     "code": "038500",
+     "chg": 20.95,
+     "amt": 496,
+     "industry": "건축자재"
     },
     {
      "name": "LS에코에너지",
      "code": "229640",
-     "chg": 25.88,
-     "amt": 445,
+     "chg": 24.24,
+     "amt": 485,
      "industry": "전기장비"
     },
     {
-     "name": "현대건설",
-     "code": "000720",
-     "chg": 8.43,
-     "amt": 434,
-     "industry": "건설"
-    },
-    {
-     "name": "에이피알",
-     "code": "278470",
-     "chg": 5.48,
-     "amt": 381,
-     "industry": "화장품"
+     "name": "라온시큐어",
+     "code": "042510",
+     "chg": 6.14,
+     "amt": 418,
+     "industry": "소프트웨어"
     },
     {
      "name": "한전기술",
      "code": "052690",
-     "chg": 12.73,
-     "amt": 330,
+     "chg": 9.71,
+     "amt": 360,
      "industry": "전기유틸리티"
     },
     {
-     "name": "대우건설",
-     "code": "047040",
-     "chg": 5.03,
+     "name": "포스코인터내셔널",
+     "code": "047050",
+     "chg": 7.01,
      "amt": 324,
-     "industry": "건설"
+     "industry": "무역회사와판매업체"
     }
    ],
    "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
