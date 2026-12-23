@@ -36,6 +36,8 @@ import numpy as np
 import pandas as pd
 import requests
 
+import closes
+import game
 from sectors import ABOUT, SECTORS, US_DOMAINS
 from watchlist import WATCHLIST
 
@@ -581,6 +583,10 @@ def score_evals():
             if code not in cache:
                 try:
                     cache[code] = daily(code, days=120)
+                    if code.isdigit():      # 네이버 일봉은 야간 거래 가격이 섞여서 15:30 정규장 종가로 바꿔 채점
+                        cache[code], ok = closes.patch(cache[code], code)
+                        if not ok:
+                            print(f"채점: {code} 정규장 종가를 못 받아서 네이버 종가로 채점")
                 except Exception:
                     cache[code] = None
             df = cache[code]
@@ -614,7 +620,7 @@ def score_evals():
     summary["방향"] = {"n": len(dd), "hit": sum(r["dir_hit"] for r in dd)}
     save(DATA / "score.json", {"updated": now().isoformat(timespec="minutes"), "summary": summary,
                                "rows": rows[-200:],
-                               "rule": "평가 기준 종가 → 3거래일 뒤 종가. 방향은 '오름'이면 +, '내림'이면 −일 때 맞음 (보류 포함 모든 종목). 추천은 +면, 비추천은 −면 적중."})
+                               "rule": "평가 기준 종가 → 3거래일 뒤 종가 (국내는 15:30 정규장 종가). 방향은 '오름'이면 +, '내림'이면 −일 때 맞음 (보류 포함 모든 종목). 추천은 +면, 비추천은 −면 적중."})
 
 
 def write_index():
@@ -642,6 +648,10 @@ def main(argv):
     rec = collect_slot(s)
     print(f"{rec['label']} 자료 저장 · 뉴스 {len(rec['headlines'])}건 · 안내 {rec['notes']}")
     score_evals()
+    try:
+        game.score()
+    except Exception as e:
+        print("맞추기 놀이 채점 실패:", type(e).__name__, e)
     write_index()
     return 0
 

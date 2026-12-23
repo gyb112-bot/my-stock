@@ -2,6 +2,8 @@
 
     python predict.py 009150          # 삼성전기
     python predict.py 009150 --json   # 기계가 읽을 JSON
+    python predict.py 005930 --div 3  # 3거래일 안에 배당락일이 있으면 예상 배당률(%)
+    python predict.py US500           # S&P 500
 
 모으는 것
   1. 오늘 캔들·거래량, 시장(코스피/나스닥) 대비
@@ -12,10 +14,18 @@
   5. 수급(data/flows.json): 외국인·기관·개인 최근 5일 (장중에 받은 날은 잠정치라고 표시)
   6. 연말 같은 계절: 같은 날짜 구간의 과거 결과
 
-마지막 '기계 계산 확률'은 위 3·4·6의 보정 확률을 표본 수로 가중 평균한 값이다.
-클로드코드는 여기에 뉴스·수급·업종 상황을 더해 최종 확률을 말한다 (CLAUDE.md 참고).
+  7. 밤사이 미국장: 기준 종가 뒤에 열린 미국장(S&P500·반도체지수)과, 이 종목이 평소 거기에 반응한 정도
+
+마지막 '기계 계산 확률' (2026-12-24에 다시 만듦. 국내 75종목, 2018~2026년을 '그때까지의 자료만으로' 채점한 결과)
+  - 예전 방법(위 3번 조건들의 가중 평균)은 기본 확률만 말하는 것보다 못했다 → 3번은 이제 참고로만 보여 준다
+  - 국내: 밤사이 미국장 + 최근 5일 등락(급락 뒤 반등) 로지스틱. 방향 적중 54.1% (기본만 51.5%, 예전 방법 51.0%)
+    밤사이 미국장을 모를 때(장중·저녁)는 52.1%라서 거의 동전 던지기다
+  - 이 확률은 '기준 종가 대비'다. 다음 날 시가에 사면 밤사이 몫은 이미 가격에 들어가서 이점이 없다
+  - 미국 종목·지수: 그 종목의 기본 확률 (3번은 15%만 반영). 종목마다 따로 검증한 값은 아니다
+국내 종가는 15:30 정규장 기준 (closes.py). 네이버 일봉은 2026년 9월쯤부터 야간 거래 가격이 섞인다.
 """
 import json
+import math
 import sys
 import warnings
 from pathlib import Path
@@ -24,10 +34,15 @@ import FinanceDataReader as fdr
 import numpy as np
 import pandas as pd
 
+import closes
+
 warnings.filterwarnings("ignore")
 ROOT = Path(__file__).parent
 DATA = ROOT / "data"
 K = 30          # 표본 보정 세기: 표본이 K개면 실제 비율과 기본 확률을 반반 섞는다
+# 로지스틱 계수 (2014-06~2026-12, 국내 75종목으로 학습)
+MODEL = {"night": {"c": -0.0882, "G": 0.7904, "r1": -0.0136, "r5": -0.0213, "r5n": 0.0366, "d20": 0.0006},
+         "plain": {"c": -0.0793, "r1": -0.0015, "r5": -0.0226, "r5n": 0.0354, "d20": 0.0017}}
 
 
 def load(p, d=None):
@@ -65,8 +80,53 @@ def indicators(df):
     return x
 
 
+def overnight(c):
+    """기준 종가 뒤에 끝난 미국장 등락과, 이 종목이 최근 250일 동안 거기에 반응한 정도 → 예상 반응(%).
+    아직 끝난 미국장이 없으면 None."""
+    us = {}
+    for k in ("US500", "SOX"):
+        df, tz = closes.regular(k, days=500)
+        us[k] = df.Close[[closes.finished(d, tz) for d in df.index]]
+    days = c.index[-300:]
+    if us["US500"].index[-1] < days[-1]:
+        return None
+    after = list(days[1:]) + [days[-1] + pd.Timedelta(days=30)]     # 다음 국내 거래일 (마지막은 지금까지)
+
+    def asof(s, t):
+        return s.values[np.searchsorted(s.index.values, pd.DatetimeIndex(t).values, side="left") - 1]
+    x = pd.DataFrame({k: (asof(s, after) / asof(s, days) - 1) * 100 for k, s in us.items()}, index=days)
+    y = (c.pct_change().shift(-1) * 100).reindex(days).clip(-12, 12)
+    h = pd.concat([x, y.rename("y")], axis=1).dropna().tail(250)
+    if len(h) < 150:
+        return None
+    v = h.cov()
+    A = np.array([[v.US500.US500 + .05, v.US500.SOX], [v.US500.SOX, v.SOX.SOX + .2]])
+    b = np.linalg.solve(A, [v.US500.y, v.SOX.y])
+    t = x.iloc[-1]
+    return {"sp500": round(float(t.US500), 2), "sox": round(float(t.SOX), 2),
+            "date": us["US500"].index[-1].strftime("%Y-%m-%d"), "expect": round(float(b @ t.values), 2)}
+
+
+def model_prob(r1, r5, d20, vol, night):
+    lim = lambda v, m=4: max(-m, min(m, v))
+    f = {"c": 1, "r1": lim(r1 / 3), "r5": lim(r5 / 6), "r5n": min(lim(r5 / 6), 0) ** 2, "d20": lim(d20 / 7)}
+    if night:
+        f["G"] = lim(night["expect"] / vol, 2)
+    w = MODEL["night" if night else "plain"]
+    return 100 / (1 + math.exp(-sum(w[k] * f[k] for k in w)))
+
+
+def div_adjust(p, div, vol):
+    """배당락일이 3거래일 안에 있을 때. 연말 배당락일 16년(30종목, 366건): 등락 = -1.04 x 배당률 + 1.06 (평소 +0.1)."""
+    from statistics import NormalDist
+    n = NormalDist()
+    drag = max(0, 1.04 * div - 0.96)
+    return n.cdf(n.inv_cdf(p / 100) - drag / (vol * math.sqrt(3))) * 100, drag
+
+
 def main(argv):
     code = argv[0]
+    div = float(argv[argv.index("--div") + 1]) if "--div" in argv else None
     as_json = "--json" in argv
     latest = load(DATA / "latest.json", {}) or {}
     flows = load(DATA / "flows.json", {}) or {}
@@ -77,16 +137,20 @@ def main(argv):
 
     df = fdr.DataReader(code, "2014-01-01")[["Open", "High", "Low", "Close", "Volume"]]
     df = df[df.Volume > 0]
+    df, regular_ok = closes.patch(df, code)
     x = indicators(df)
     c = df.Close
-    idx = fdr.DataReader(idx_code, "2014-01-01")["Close"].reindex(c.index).ffill()
+    idx = fdr.DataReader(idx_code, "2014-01-01")["Close"]
+    if not kr:
+        idx = closes.patch(fdr.DataReader(idx_code, "2014-01-01").dropna(), idx_code)[0]["Close"]
+    idx = idx.reindex(c.index).ffill()
     x["idxchg"] = idx.pct_change() * 100
     x["rel5"] = (c / c.shift(5) - 1) * 100 - (idx / idx.shift(5) - 1) * 100
     t = x.iloc[-1]
     base_p = float((x.fwd3.dropna() > 0).mean() * 100)
 
     out = {"code": code, "name": me.get("name", code), "date": df.index[-1].strftime("%Y-%m-%d"),
-           "close": float(c.iloc[-1]), "base": round(base_p, 1), "n_days": int(x.fwd3.notna().sum())}
+           "close": float(c.iloc[-1]), "regular_close": regular_ok, "base": round(base_p, 1), "n_days": int(x.fwd3.notna().sum())}
 
     # 1·2. 오늘 상태
     out["today"] = {
@@ -147,7 +211,7 @@ def main(argv):
         if p == code:
             continue
         try:
-            pc = fdr.DataReader(p, (df.index[-1] - pd.Timedelta(days=200)).strftime("%Y-%m-%d"))["Close"]
+            pc = closes.patch(fdr.DataReader(p, (df.index[-1] - pd.Timedelta(days=200)).strftime("%Y-%m-%d")).dropna(), p)[0]["Close"]
         except Exception:
             continue
         pr = pc.pct_change().reindex(ret.index)
@@ -168,23 +232,37 @@ def main(argv):
                         "days": f["days"][:5], "signals": [s["text"] for s in f.get("signals", [])],
                         "외국인": f.get("외국인"), "기관": f.get("기관")}
 
-    # 6. 기계 계산 확률: 보정 확률을 표본 수의 제곱근으로 가중 평균
+    # 6. 기계 계산 확률 (맨 위 설명 참고)
+    old = base_p
     if conds:
         w = np.array([np.sqrt(cnd["n"]) for cnd in conds])
-        p = np.array([cnd["adj"] for cnd in conds])
-        out["machine_prob"] = round(float((w * p).sum() / w.sum()), 1)
+        old = float((w * np.array([cnd["adj"] for cnd in conds])).sum() / w.sum())
+    vol = float(c.pct_change().tail(20).std() * 100)
+    if kr:
+        try:
+            out["night"] = overnight(c)
+        except Exception as e:
+            out["night"], out["night_error"] = None, type(e).__name__
+        p = model_prob(t.chg, (c.iloc[-1] / c.iloc[-6] - 1) * 100, (c.iloc[-1] / t.ma20 - 1) * 100, vol, out["night"])
     else:
-        out["machine_prob"] = round(base_p, 1)
+        p = base_p + 0.15 * (old - base_p)
+    if div:
+        out["before_div"] = round(p, 1)
+        p, drag = div_adjust(p, div, vol)
+        out["div"] = {"yield": div, "drag": round(drag, 2)}
+    out["machine_prob"] = round(p, 1)
 
     if as_json:
         print(json.dumps(out, ensure_ascii=False, indent=1, default=float))
         return
     T = out["today"]
     print(f"■ {out['name']} ({code}) {out['date']} 종가 {out['close']:,.0f}  오늘 {T['chg']:+.2f}% (시장 {T['market_chg']:+.2f}%)")
+    if not out["regular_close"]:
+        print("  ⚠ 정규장 종가를 못 받아서 야간 거래 가격이 섞였을 수 있어요")
     print(f"  윗꼬리 {T['shadow']}% · 거래량 평소 x{T['vol_ratio']} · 5일 시장대비 {T['rel5']:+.1f}%p · 60일 고점대비 {T['dd60']}%")
     print(f"  이평 5/20/60: {T['ma5']:,} / {T['ma20']:,} / {T['ma60']:,} · RSI {T['rsi']} · MACD {'신호선 위' if T['macd_above'] else '신호선 아래'} · "
           f"CCI {T['cci']} · 스토캐스틱 {T['stoch'][0]}/{T['stoch'][1]} · OBV {'20일평균 위' if T['obv_above20'] else '20일평균 아래'} · MFI {T['mfi']}")
-    print(f"■ 과거 기록 ({out['n_days']}거래일, 기본 확률 {out['base']}%) — 3거래일 뒤 오른 비율 (보정 = 표본 적으면 기본 쪽으로)")
+    print(f"■ 과거 기록 ({out['n_days']}거래일, 기본 확률 {out['base']}%) — 3거래일 뒤 오른 비율 (참고용: 검증해 보니 예측력이 거의 없음)")
     for cnd in conds:
         print(f"  {cnd['name']:52s} n={cnd['n']:4d}  실제 {cnd['p']:5.1f}%  보정 {cnd['adj']:5.1f}%  평균 {cnd['mean']:+.2f}%")
     S = out["sector"]
@@ -197,7 +275,13 @@ def main(argv):
         for d in F["days"]:
             print(f"  {d['date']} 외국인 {d['외국인']:+,} 기관 {d['기관']:+,} 개인 {d['개인'] if d['개인'] is None else format(d['개인'], '+,')}")
         print("  신호:", ", ".join(F["signals"]) or "없음")
-    print(f"■ 기계 계산 확률 (과거 기록 가중 평균): {out['machine_prob']}%  ← 뉴스·수급·업종을 더해 최종 판단")
+    if kr:
+        N = out["night"]
+        print(f"■ 밤사이 미국장 ({N['date']}까지): S&P500 {N['sp500']:+.2f}% · 반도체지수 {N['sox']:+.2f}% → 이 종목 예상 반응 {N['expect']:+.2f}%" if N else
+              "■ 밤사이 미국장: " + ("자료를 못 받음 " + out["night_error"] if "night_error" in out else "기준 종가 뒤에 끝난 미국장이 아직 없음") + " → 적중률이 동전 던지기에 가까움")
+    if "div" in out:
+        print(f"■ 배당락: 배당률 {out['div']['yield']}% → 약 {out['div']['drag']}% 끌어내림 (반영 전 {out['before_div']}%)")
+    print(f"■ 기계 계산 확률: {out['machine_prob']}% (기준 종가 대비)  ← 뉴스·수급으로 ±3%p 안에서만 조정")
 
 
 if __name__ == "__main__":
