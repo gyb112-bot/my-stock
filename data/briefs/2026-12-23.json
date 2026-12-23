@@ -128,33 +128,39 @@
   "mid": {
    "slot": "mid",
    "label": "장중 한국장",
-   "collected_at": "2026-12-23T13:32+09:00",
+   "collected_at": "2026-12-23T13:55+09:00",
    "notes": [],
    "indices": [
     {
      "name": "코스피",
-     "value": 5203.15,
-     "chg": 0.57,
+     "value": 5229.09,
+     "chg": 1.08,
      "date": "2026-12-23",
      "src": "네이버",
      "status": "OPEN"
     },
     {
      "name": "코스닥",
-     "value": 738.36,
-     "chg": -0.79,
+     "value": 742.84,
+     "chg": -0.19,
      "date": "2026-12-23",
      "src": "네이버",
      "status": "OPEN"
     },
     {
      "name": "달러 환율",
-     "value": 1337.68,
-     "chg": 0.46,
+     "value": 1337.48,
+     "chg": 0.45,
      "date": "2026-12-23"
     }
    ],
    "headlines": [
+    {
+     "title": "“삼전닉스 팔고 셀트리온·대한항공 샀다”… 외국인 골라 담은 주식은",
+     "source": "인사이트코리아",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzeFlfSExQV1BLM3RjODc4S1R0ajItLUF1ZXBZUnkwMFFkWFMwd1h0a0JrcnVBaTlZSUhIS1FpZkZtclFiNUtEU2F5VU52T1Nael9YT0lHWEVDaEtiemJ1NVUwV3R1c1kxMkxYR0VFdTN4UzjSAXdBVV95cUxQcHQ0ZmtJNTRFWVdPN1JqelhWVmRzT29qX1h6N1pja0pXWnd0UUZFdTNMY1dpZGhnZGYyR2hVT3VBMDZCN19TUDVDWjF3T2V3MmNxeGlDbTNodUpLT0lhUy1lZi1hQjI5VF9zaU83S1Y3WXQzcXJ5cw?oc=5",
+     "time": "2026-12-23T13:41+09:00"
+    },
     {
      "title": "외국인 소폭 순매수-두산에너 등 에너지주 강세로 코스피 하락 간신히 방어",
      "source": "베이비타임즈",
@@ -214,39 +220,23 @@
      "source": "뉴스핌",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01ZFVHYnRUYVlxd2xVYW90SjNmYWdvVHVVSVhrT0w5SHZLZ05Cdzk1ZlU3R1Z5Tm5nX2dSRXk0VzdnYWlIMU5uTWNvZE9Qdk1yN2NkR1RnT2lWNW5D?oc=5",
      "time": "2026-12-23T11:30+09:00"
-    },
-    {
-     "title": "코스피, 장 초반 2.45% 상승…외국인 순매수 전환",
-     "source": "토큰포스트",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VNk5RcmsteGtHM0hLZlk3V1hXWHJwZFM4c29wd0c4S0QtdWdzNXhzQklVbmFqLThBcUMxd3Y4d3VhbndyYkxZUS13TFExaGp4RWlEUUExSHXSAV5BVV95cUxPZkk5T1NRTjQyWkVtRFB4cHRDSmdmTFpobkx5cHd1a2txVGtSbk9jRl9McmZ2b0FWbnBYRWRXc3BvY0VVeF9kTDRYOVdaS0pWMkhfdnNKZWU0VW5jVkZR?oc=5",
-     "time": "2026-12-23T10:58+09:00"
     }
    ],
    "strong_sectors": [
     {
      "name": "소프트웨어",
-     "chg": 9.18,
-     "amt": 15565,
+     "chg": 9.99,
+     "amt": 16228,
      "top": [
       "엔키화이트햇",
-      "안랩",
-      "인터엑스"
-     ]
-    },
-    {
-     "name": "기계",
-     "chg": 4.64,
-     "amt": 4229,
-     "top": [
-      "두산에너빌리티",
-      "삼미금속",
-      "레인보우로보틱스"
+      "인터엑스",
+      "안랩"
      ]
     },
     {
      "name": "전기장비",
-     "chg": 4.36,
-     "amt": 4545,
+     "chg": 5.2,
+     "amt": 4688,
      "top": [
       "데스틴파워",
       "LS에코에너지",
@@ -254,9 +244,19 @@
      ]
     },
     {
+     "name": "기계",
+     "chg": 5.18,
+     "amt": 4485,
+     "top": [
+      "두산에너빌리티",
+      "삼미금속",
+      "레인보우로보틱스"
+     ]
+    },
+    {
      "name": "건설",
-     "chg": 4.21,
-     "amt": 2104,
+     "chg": 4.89,
+     "amt": 2195,
      "top": [
       "현대건설",
       "삼성E&A",
@@ -265,8 +265,8 @@
     },
     {
      "name": "자동차부품",
-     "chg": 0.76,
-     "amt": 2182,
+     "chg": 1.33,
+     "amt": 2349,
      "top": [
       "현대모비스",
       "한온시스템",
@@ -277,8 +277,8 @@
    "weak_sectors": [
     {
      "name": "통신장비",
-     "chg": -3.06,
-     "amt": 3182,
+     "chg": -2.26,
+     "amt": 3272,
      "top": [
       "AP위성",
       "아이씨티케이",
@@ -286,23 +286,23 @@
      ]
     },
     {
-     "name": "IT서비스",
-     "chg": -2.67,
-     "amt": 3050,
-     "top": [
-      "LG씨엔에스",
-      "삼성에스디에스",
-      "현대오토에버"
-     ]
-    },
-    {
      "name": "전기제품",
-     "chg": -2.41,
-     "amt": 2208,
+     "chg": -1.85,
+     "amt": 2425,
      "top": [
       "삼성SDI",
       "LG에너지솔루션",
       "에스피지"
+     ]
+    },
+    {
+     "name": "IT서비스",
+     "chg": -1.6,
+     "amt": 3307,
+     "top": [
+      "삼성에스디에스",
+      "LG씨엔에스",
+      "현대오토에버"
      ]
     }
    ],
@@ -310,129 +310,129 @@
     {
      "name": "삼성전자",
      "code": "005930",
-     "chg": 0.67,
-     "amt": 18989,
+     "chg": 1.17,
+     "amt": 19957,
+     "industry": "반도체와반도체장비"
+    },
+    {
+     "name": "SK하이닉스",
+     "code": "000660",
+     "chg": 0.08,
+     "amt": 12948,
      "industry": "반도체와반도체장비"
     },
     {
      "name": "엔키화이트햇",
      "code": "0091L0",
-     "chg": 13.58,
-     "amt": 7388,
+     "chg": 13.11,
+     "amt": 7758,
      "industry": "소프트웨어"
     },
     {
      "name": "엠디에스코리아",
      "code": "0159M0",
-     "chg": 50.87,
-     "amt": 7227,
+     "chg": 51.3,
+     "amt": 7589,
      "industry": "식품"
     },
     {
      "name": "두산에너빌리티",
      "code": "034020",
-     "chg": 7.71,
-     "amt": 2671,
+     "chg": 8.86,
+     "amt": 2775,
      "industry": "기계"
-    },
-    {
-     "name": "안랩",
-     "code": "053800",
-     "chg": 1.75,
-     "amt": 1994,
-     "industry": "소프트웨어"
     },
     {
      "name": "인터엑스",
      "code": "480200",
-     "chg": 25.94,
-     "amt": 1957,
+     "chg": 29.91,
+     "amt": 2079,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "안랩",
+     "code": "053800",
+     "chg": 2.04,
+     "amt": 2025,
      "industry": "소프트웨어"
     },
     {
      "name": "SK스퀘어",
      "code": "402340",
-     "chg": 0.43,
-     "amt": 1501,
+     "chg": 0.58,
+     "amt": 1596,
      "industry": "반도체와반도체장비"
     },
     {
      "name": "AP위성",
      "code": "211270",
-     "chg": 1.55,
-     "amt": 1330,
+     "chg": 2.37,
+     "amt": 1340,
      "industry": "통신장비"
     },
     {
      "name": "다비오",
      "code": "0012G0",
-     "chg": 2.32,
-     "amt": 1163,
+     "chg": 6.42,
+     "amt": 1225,
      "industry": "소프트웨어"
-    },
-    {
-     "name": "삼표시멘트",
-     "code": "038500",
-     "chg": 22.32,
-     "amt": 918,
-     "industry": "건축자재"
     }
    ],
    "hot": [
     {
      "name": "엔키화이트햇",
      "code": "0091L0",
-     "chg": 13.58,
-     "amt": 7388,
+     "chg": 13.11,
+     "amt": 7758,
      "industry": "소프트웨어"
     },
     {
      "name": "두산에너빌리티",
      "code": "034020",
-     "chg": 7.71,
-     "amt": 2671,
+     "chg": 8.86,
+     "amt": 2775,
      "industry": "기계"
     },
     {
      "name": "인터엑스",
      "code": "480200",
-     "chg": 25.94,
-     "amt": 1957,
+     "chg": 29.91,
+     "amt": 2079,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "다비오",
+     "code": "0012G0",
+     "chg": 6.42,
+     "amt": 1225,
      "industry": "소프트웨어"
     },
     {
      "name": "삼표시멘트",
      "code": "038500",
-     "chg": 22.32,
-     "amt": 918,
+     "chg": 20.78,
+     "amt": 961,
      "industry": "건축자재"
     },
     {
      "name": "LS에코에너지",
      "code": "229640",
      "chg": 29.8,
-     "amt": 662,
+     "amt": 663,
      "industry": "전기장비"
     },
     {
      "name": "현대건설",
      "code": "000720",
-     "chg": 7.24,
-     "amt": 618,
+     "chg": 8.31,
+     "amt": 651,
      "industry": "건설"
-    },
-    {
-     "name": "에이피알",
-     "code": "278470",
-     "chg": 5.3,
-     "amt": 599,
-     "industry": "화장품"
     },
     {
      "name": "라온시큐어",
      "code": "042510",
-     "chg": 7.13,
-     "amt": 561,
+     "chg": 6.14,
+     "amt": 571,
      "industry": "소프트웨어"
     }
    ],
