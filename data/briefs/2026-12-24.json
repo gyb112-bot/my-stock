@@ -128,111 +128,105 @@
   "mid": {
    "slot": "mid",
    "label": "장중 한국장",
-   "collected_at": "2026-12-24T10:08+09:00",
+   "collected_at": "2026-12-24T10:47+09:00",
    "notes": [],
    "indices": [
     {
      "name": "코스피",
-     "value": 5241.3,
-     "chg": 0.34,
+     "value": 5282.88,
+     "chg": 1.14,
      "date": "2026-12-24",
      "src": "네이버",
      "status": "OPEN"
     },
     {
      "name": "코스닥",
-     "value": 740.07,
-     "chg": -0.06,
+     "value": 741.71,
+     "chg": 0.16,
      "date": "2026-12-24",
      "src": "네이버",
      "status": "OPEN"
     },
     {
      "name": "달러 환율",
-     "value": 1336.78,
-     "chg": 0.03,
+     "value": 1335.58,
+     "chg": -0.06,
      "date": "2026-12-24"
     }
    ],
    "headlines": [
     {
-     "title": "다우 5만·나스닥 2만5,000선 동반 탈환…미 11월 PCE 월간 둔화·엔비디아 반등에 코스피 외국인 순매수 이어갈까",
-     "source": "https://www.newscenterkorea.com/",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ybElTT093aG1uTW44clpOWmR0X3FsdGlDcllIR0oxZlhuTlFObGRiNXV5MGNBdEFFNnFmVEtlYkJXaWJkdUoxNm9JdXV1QUdFMTBOSWtLNDM3WThYbUxDVEt5TjlnU25GSy10NnlLSm95QQ?oc=5",
-     "time": "2026-12-24T08:52+09:00"
+     "title": "외국인, 일본 주식 4년 연속 순매수...AI 열풍에 전년 대비 1.5배 늘어",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95bG1ESm9CVk9JNFNCMFZaVE1jcTNXMzRUTkdydDh0TDRhQlo1NC1tV0h0dXBCOHg3U3dkcE4yd2stbWhOQ2k3djltM2Y5dTNNOWZWNi1hV0t2c29C?oc=5",
+     "time": "2026-12-24T10:19+09:00"
     },
     {
-     "title": "\"삼전닉스 담아볼까\" 돌아온 외국인, 14거래일 만에 '순매수' 찍고 사들인 종목은",
-     "source": "파이낸셜뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zVy1KQ1V1RGpiR1RTTVV2cG9jX0ItU3p2Z2pyZHY4RmtqNHhaT0hrVHFpLWFINDR2SFVUbzlncFR5ZW45bFQ4czVlVnhvNndIMzAwUVBZeElFdw?oc=5",
-     "time": "2026-12-24T08:51+09:00"
+     "title": "[장중수급포착] 샘표, 외국인 5일 연속 순매수행진... 주가 +1.60%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9waVlTRjNubHRsa2tjOXh3VDFDR25KOFVlSmJFVVF1dVlWQTZfVjRHTlFCVXRjOFRCSmRQVkZKSndfclhuS2RaemFYWkZaOTM1ZlNzUlZUaWVxdWNF?oc=5",
+     "time": "2026-12-24T10:16+09:00"
     },
     {
-     "title": "코스피, 미·중 무역 휴전 연장에 상승 기대…외국인 수급 관건",
-     "source": "산경투데이",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wLTFNN05ZQXlqbF9ZMUhvYW1jVVI2aU92d0x5cjFGYWpaTXlBVHFoU2lNOUxMay14TGtuNkk3bzlEbXRuNmNhcDJ0azRZbkU3QmpzZzdYU3kwRjdlTG1ka0U2WVU0Tk0xSWJiSkFNbk_SAXRBVV95cUxOVl95UjA0bFJkd1FwU3ZJeHZBRGxHNkpSdXRmRVVoSnNSTm01RTB2UUJNaHB5YmhNY0VVS1JfNEZPcDJMcE10X2l0XzRpYmlXVmswWHgyOVhfTFY5NUpicnA0MElYX1UtWWRtTFJCS3ZYTmRGbw?oc=5",
-     "time": "2026-12-24T08:40+09:00"
+     "title": "[장중수급포착] 한국타이어앤테크놀로지, 외국인 5일 연속 순매수행진... 주가 +1.38%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZSjVHR05tdW9ZSXdmOThCYlg5RXRhdkdpeUdxOFkzcWtsZy1IWml1cnp0WVB1NFc5UHNWaXNrVUhnb01qWUc1azdhWHM1eWNSd0oxT01SQnZ5Z1o4?oc=5",
+     "time": "2026-12-24T10:15+09:00"
     },
     {
-     "title": "13일 연속 팔던 외인 \"K주식 줍줍\" 돌변...코스피 2% 반등",
-     "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pbjVFRkZQYTFncnlKaHRBcXRfUmUwTjhaOW9sT19haDRrNWg5ekdJWE8yRmZmNmYza0I1bkt4TGhHRlVWdnlrLV9VOGdYLUsySnkyMkdaV3V6aFhsMG9OVjgtMTRRczZz0gFuQVVfeXFMUHZic3dKN0lzU3NsWk9QQnF0YzBzcFhSTUd2NlVKaWVnUEJfcWFrcnJoeHJpdENkWUpzc1ppY0pYR2ZfblNmMkFaQTdMcDlJdXVxLVJRR0NOdUl1OVgzU0pONUFGeHhhWjdMMHpPRUE?oc=5",
-     "time": "2026-12-24T06:23+09:00"
+     "title": "[장중수급포착] 스모트로닉, 외국인 6일 연속 순매수행진... 주가 +3.42%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41VmVPT2pOY0Z5WFg4S25FakMzYXAyczVRbFNvaEo0QV9SV2pZeU1DUE9icWgzLVZfLXRYaUZqdFU1MjJhOUh0d3FrRGxwcUpISV9WekFYbl90YUdn?oc=5",
+     "time": "2026-12-24T10:15+09:00"
     },
     {
-     "title": "14거래일 만에 돌아온 외국인…삼전·SK하닉부터 담았다",
-     "source": "뉴시스",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03clJpck5QTEdmeHFsdEVwSW9kODhnVHBGM25xWWVpZWVURXBFYWVfaENhaHZxVS1tb0RSWjRIbzBPRzUtTl9nZUVkcnNuTGhCd3ZSVDhXcWsyakJfUk1wVdIBeEFVX3lxTE1iUTVsRjh0bFBCdGpaVGh1TjQtZ1NNaUp0ZXVJaG5xREhiU3hZdjVWLS1ESlBJY0ViRzNiU3piVDItQmJwaGpCWDNFUGF1ejdqaWZLY3Z2UUFJQWc2UDNPOThFSnN5bkYyR01RMEtQblNZUkVGbkRCWA?oc=5",
-     "time": "2026-12-24T06:00+09:00"
+     "title": "[장중수급포착] SK디스커버리, 외국인 11일 연속 순매수행진... 주가 +1.59%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hcDUzMjAwUmZUczZ5NV9sOGdFRE1jZ3RCVkpMcUxxUXhlRzFJTzY3VlJiVHp0NVp4VEpUV09rRkZhNTNsenBkT2FKTnhMYUV6VGxqYVY1WVlYM25r?oc=5",
+     "time": "2026-12-24T10:15+09:00"
     },
     {
-     "title": "[경제 PICK] 삼성전자·SK하이닉스 10조원 가까이 던진 외국인…14거래일 만에 돌아왔다",
-     "source": "데일리25",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NNDhkM0UteW15c3lra05NUDAweDVwTGFYQ3FvV0xxa2hUYTRiME9BaEtZcGtIc1RVSUZWdmtndExqcHFUYVRTYUs1OWMyRGlWcHJkc0RqQzJ2ellIc2JwSEJsajhQclNBM19VX19B?oc=5",
-     "time": "2026-12-24T00:40+09:00"
+     "title": "[장중수급포착] 한올바이오파마, 외국인 7일 연속 순매수행진... 주가 +2.43%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sbld2MDlPTHBuUHRGQ0pXdTZndXZsMTE1TWNDckxpb210Sm8wNU9TaE9vaTNxWTZaTVFxT3pjemxWc2xBR3NUY0xXVXdCVFB1QzZ0enR5Sm9zazRL?oc=5",
+     "time": "2026-12-24T10:15+09:00"
     },
     {
-     "title": "외국인 매수 지속 감소, 외국인 순매도 규모 Rp152.27 billion으로 확대",
-     "source": "IDNFinancials",
-     "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNT0w5aVpPVTBIM2dhTlZCMWgyRzkzS2h2bHpzMUlNc1Q0c1hScUpDMG1tVXM2RzhiaENZU2VTODhJTndNZlpLNThua094OFM5SFZaUjJMV3huNmF0R3Y2SkRheFdMRnR6RjZUdTdoQ051Z2d0WUUwSFJYSHBkNi1OQlF2dzJUNzh4X1FPeGVKYTVVUTExYWpiVjlpd1FYWEo5MFNESVR1dTVYWnJZVFZxdFZhU1IxZE14N0R5SDVIZlNNWURLVVh1d0oyRVEzMHJRaS1Xd2k4d1NOT0p6UXZycXY5OVZ6X2xZZ3FNc3JXQ3hfVmlHSXNUdkVWQUJLbkhWS1NDcXhkbmNrWWtwQlJERThEclF1ZG4yd2NScWdrdFpNVXJxSmowaGl3VExxanZTYjlUV2c3SHR2NHpMc1NJMWxZcHZ0V1JFTk82bVU4cENDRmRhOENJd0hvZzhueUViTWgwSjRiYV9QSkFoQTlZTkNaZw?oc=5",
-     "time": "2026-12-23T23:30+09:00"
+     "title": "[장중수급포착] 베셀, 외국인 5일 연속 순매수행진... 주가 +2.20%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJelZ1a3lhb0NwMEdGWnJXa0twTU9SVVhKTFZVMVRDd2tORi1faDN2OHdmVTY5ZEkzcHNFU2VkTlNxRV9ZMjV6UE9yODR3QVZRYmJTLXBmX2hlZlR4?oc=5",
+     "time": "2026-12-24T10:15+09:00"
     },
     {
-     "title": "코스피 하루 만에 5,200선 탈환…외국인 13거래일 만에 순매수 전환·기관 9,550억 매수",
-     "source": "https://www.newscenterkorea.com/",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE02WVg0dnQtMUhtR0p1T1A4OW9sX3BVSUJCWlNsX0lXZVVKcGhWdnhTdDdRUFhOUTVjWmtteTgxbjVzV29famNmbmgwbTVMT0Y5ZTdRdi1ORnhqTUk4TGxiU2tFNTNEWFg1Z190UEQ0YWlUUQ?oc=5",
-     "time": "2026-12-23T22:19+09:00"
+     "title": "[장중수급포착] DI동일, 외국인 11일 연속 순매수행진... 주가 +1.71%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Zano0QVJ3ZUxoVmludjdnTk5LN3FSVTNSaVBIbmoxMUlRQUQ4eUJjOEljTVVjMWFHQnR3emxjWnFYa2xMVmJRLTNzbkNMRzRydUVfTHE1OUx4cF9K?oc=5",
+     "time": "2026-12-24T10:15+09:00"
     },
     {
-     "title": "코스피, 0.97% 오른 5천223.44 마감…기관·외국인 쌍끌이에 5천200 사수",
-     "source": "공감신문",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wYmFNZ1Y0MTBpSW50Sm5hRDlFNGpvVk1UbERyd3Brd3dLaWdjZFVvb2FyYS0xY3JmYlV3b1lnamptaW1sbFZ2WlpUNkw4TkdTZ05aMUZWQ2VTS1YxNlB3czVQV3QtT1o1?oc=5",
-     "time": "2026-12-23T21:38+09:00"
+     "title": "[장중수급포착] 한국알콜, 외국인 6일 연속 순매수행진... 주가 +1.04%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BS2hXX2hjQjNncWNFeFMzR05MVHpvZVlZUnBBM3p6cElWeFdUSkVsbnc4X2lYNTlTMEU1VUV0Q21EYkpIWVlCT3VjUkZvcjQ3TnhaSGM4VnM1V3g5?oc=5",
+     "time": "2026-12-24T10:15+09:00"
     },
     {
-     "title": "외국인 순매수 전환에 코스피 5223 반등, 원전·희토류 상승",
-     "source": "네이버페이 머니스토리",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QS2hRT2FWaEhaTk9qM1hhUHhfeWRoUkVIdEhxWUw2UnY2WHpYaEp5b3NVZUQ4SUg4Z0V4aDR2WExPczlFczg1QXc4S3B5cTQwd09PRXFLTVF4dw?oc=5",
-     "time": "2026-12-23T18:53+09:00"
+     "title": "[장중수급포착] 현대차2우B, 외국인 5일 연속 순매수행진... 주가 +2.14%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGMHU5RVE0VjFwdENoejlqVEtzMEtSTzNiVkF1Nkd2QUpIZ2JZYVdfeENuNUFfT3VEejhicmt3WFZfc3BTRl9FQmFXNDJ1RHV5cXJ0UXJlcXU2Z1VR?oc=5",
+     "time": "2026-12-24T10:15+09:00"
     },
     {
      "title": "코스피 오전 장중 2%대 강세…외국인 13거래일 만에 ‘사자’ 전환",
      "source": "공감신문",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iLWZ4bUFsdWI4RHc5TDFINEdCenZnZVZnODZ5ay1pdHotVU41TWxRYWo4Wm55ZnZUV2o2Xy1JZUt4ZS1mX2xIRnlob1BSaF9XaTI3WE5LZ1BNVk94V0hrdWpUcHo2alhQ?oc=5",
      "time": "2026-12-23T18:43+09:00"
-    },
-    {
-     "title": "[클로징 벨] 코스피, 5,300선 찍고 5,223.44 마감…기관 9,566억원 순매수",
-     "source": "https://www.standingout.kr/",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KUEF1N05qNEdKaHctbmNHLWNoaXMtSHd0NXlFM042SDNIWEZETTZHOFdHSHNtazV1clk3N1JrNERDVkZGWmNMejRLcExaMkVHbXR6UkQ1ZEhxVURBVU53dWRTY0pfSi14Z2lr?oc=5",
-     "time": "2026-12-23T16:42+09:00"
     }
    ],
    "strong_sectors": [
     {
      "name": "전자장비와기기",
-     "chg": 9.83,
-     "amt": 1587,
+     "chg": 9.77,
+     "amt": 2040,
      "top": [
       "삼성전기",
       "비에이치",
@@ -241,18 +235,28 @@
     },
     {
      "name": "소프트웨어",
-     "chg": 7.86,
-     "amt": 7840,
+     "chg": 6.37,
+     "amt": 9622,
      "top": [
       "엔키화이트햇",
-      "안랩",
-      "인터엑스"
+      "인터엑스",
+      "안랩"
+     ]
+    },
+    {
+     "name": "자동차부품",
+     "chg": 6.33,
+     "amt": 2375,
+     "top": [
+      "현대모비스",
+      "화신정공",
+      "한라캐스트"
      ]
     },
     {
      "name": "IT서비스",
-     "chg": 4.8,
-     "amt": 2682,
+     "chg": 5.98,
+     "amt": 3941,
      "top": [
       "LG씨엔에스",
       "삼성에스디에스",
@@ -260,51 +264,41 @@
      ]
     },
     {
-     "name": "자동차부품",
-     "chg": 4.7,
-     "amt": 1758,
+     "name": "전기장비",
+     "chg": 1.83,
+     "amt": 1826,
      "top": [
-      "현대모비스",
-      "화신정공",
-      "HL만도"
-     ]
-    },
-    {
-     "name": "반도체와반도체장비",
-     "chg": 0.45,
-     "amt": 12530,
-     "top": [
-      "삼성전자",
-      "SK하이닉스",
-      "주성엔지니어링"
+      "데스틴파워",
+      "LS에코에너지",
+      "LS ELECTRIC"
      ]
     }
    ],
    "weak_sectors": [
     {
      "name": "반도체와반도체장비",
-     "chg": 0.45,
-     "amt": 12530,
+     "chg": 1.52,
+     "amt": 17241,
      "top": [
       "삼성전자",
       "SK하이닉스",
-      "주성엔지니어링"
+      "SK스퀘어"
      ]
     },
     {
-     "name": "자동차부품",
-     "chg": 4.7,
-     "amt": 1758,
+     "name": "전기장비",
+     "chg": 1.83,
+     "amt": 1826,
      "top": [
-      "현대모비스",
-      "화신정공",
-      "HL만도"
+      "데스틴파워",
+      "LS에코에너지",
+      "LS ELECTRIC"
      ]
     },
     {
      "name": "IT서비스",
-     "chg": 4.8,
-     "amt": 2682,
+     "chg": 5.98,
+     "amt": 3941,
      "top": [
       "LG씨엔에스",
       "삼성에스디에스",
@@ -316,108 +310,129 @@
     {
      "name": "삼성전자",
      "code": "005930",
-     "chg": 0.77,
-     "amt": 5559,
+     "chg": 1.66,
+     "amt": 7549,
+     "industry": "반도체와반도체장비"
+    },
+    {
+     "name": "SK하이닉스",
+     "code": "000660",
+     "chg": 1.27,
+     "amt": 7007,
      "industry": "반도체와반도체장비"
     },
     {
      "name": "엔키화이트햇",
      "code": "0091L0",
-     "chg": 12.62,
-     "amt": 4502,
+     "chg": 9.2,
+     "amt": 5323,
      "industry": "소프트웨어"
     },
     {
      "name": "제논",
      "code": "0158J0",
-     "chg": 146.25,
-     "amt": 3265,
+     "chg": 135.5,
+     "amt": 4351,
      "industry": "IT서비스"
     },
     {
      "name": "현대차",
      "code": "005380",
-     "chg": 3.48,
-     "amt": 2020,
+     "chg": 5.21,
+     "amt": 2460,
      "industry": "자동차"
     },
     {
      "name": "아주IB투자",
      "code": "027360",
-     "chg": 17.6,
-     "amt": 1143,
+     "chg": 18.81,
+     "amt": 1542,
      "industry": "창업투자"
-    },
-    {
-     "name": "안랩",
-     "code": "053800",
-     "chg": 1.97,
-     "amt": 960,
-     "industry": "소프트웨어"
     },
     {
      "name": "LG씨엔에스",
      "code": "064400",
-     "chg": 3.68,
-     "amt": 731,
+     "chg": 6.33,
+     "amt": 1259,
      "industry": "IT서비스"
     },
     {
-     "name": "데스틴파워",
-     "code": "273940",
-     "chg": 5.78,
-     "amt": 707,
-     "industry": "전기장비"
+     "name": "인터엑스",
+     "code": "480200",
+     "chg": 4.59,
+     "amt": 1143,
+     "industry": "소프트웨어"
     },
     {
-     "name": "삼성전기",
-     "code": "009150",
-     "chg": 0.22,
-     "amt": 703,
-     "industry": "전자장비와기기"
+     "name": "안랩",
+     "code": "053800",
+     "chg": 1.13,
+     "amt": 1111,
+     "industry": "소프트웨어"
     },
     {
      "name": "삼성에스디에스",
      "code": "018260",
-     "chg": 2.76,
-     "amt": 664,
+     "chg": 3.62,
+     "amt": 952,
      "industry": "IT서비스"
     }
    ],
    "hot": [
     {
-     "name": "엔키화이트햇",
-     "code": "0091L0",
-     "chg": 12.62,
-     "amt": 4502,
-     "industry": "소프트웨어"
+     "name": "현대차",
+     "code": "005380",
+     "chg": 5.21,
+     "amt": 2460,
+     "industry": "자동차"
     },
     {
      "name": "아주IB투자",
      "code": "027360",
-     "chg": 17.6,
-     "amt": 1143,
+     "chg": 18.81,
+     "amt": 1542,
      "industry": "창업투자"
+    },
+    {
+     "name": "LG씨엔에스",
+     "code": "064400",
+     "chg": 6.33,
+     "amt": 1259,
+     "industry": "IT서비스"
     },
     {
      "name": "비에이치",
      "code": "090460",
-     "chg": 22.89,
-     "amt": 654,
+     "chg": 23.69,
+     "amt": 754,
      "industry": "전자장비와기기"
     },
     {
      "name": "지니언스",
      "code": "263860",
-     "chg": 7.29,
-     "amt": 463,
+     "chg": 8.97,
+     "amt": 732,
      "industry": "소프트웨어"
     },
     {
      "name": "현대오토에버",
      "code": "307950",
-     "chg": 6.88,
-     "amt": 411,
+     "chg": 9.61,
+     "amt": 683,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "화신정공",
+     "code": "126640",
+     "chg": 12.68,
+     "amt": 662,
+     "industry": "자동차부품"
+    },
+    {
+     "name": "이글루",
+     "code": "067920",
+     "chg": 15.57,
+     "amt": 329,
      "industry": "IT서비스"
     }
    ],
