@@ -128,7 +128,7 @@
   "mid": {
    "slot": "mid",
    "label": "장중 한국장",
-   "collected_at": "2026-12-24T16:02+09:00",
+   "collected_at": "2026-12-24T16:49+09:00",
    "notes": [],
    "indices": [
     {
@@ -149,12 +149,24 @@
     },
     {
      "name": "달러 환율",
-     "value": 1336.08,
-     "chg": -0.02,
+     "value": 1336.39,
+     "chg": 0.0,
      "date": "2026-12-24"
     }
    ],
    "headlines": [
+    {
+     "title": "'낯선 사람들의 불친절'에 휘둘린 증시…외국인 순매수·코스피 동조화 역대 최고",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wUkd4eGZ0am9mSTl4R2pMQzJKZkk4MmhOYnk0TjZ2QmJsTy1xaXBZcHVsUW8xZ3NSSmxJcHZ0elJVanM1M1plTHNhQmNHVVdKSDQxbFJ0eUk4UQ?oc=5",
+     "time": "2026-12-24T16:33+09:00"
+    },
+    {
+     "title": "[코스닥 외국인] 지니언스·보로노이 집중 매수…루닛은 팔았다",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RT1liSGs3bG50eF9QbktpblExNUJTVllPQ3BjLVF4SndZZVg0R3k1VkV1OUdJaU9oT1NLZVB0dEZYUHYtVk8tamZvUmZoT1YtdGlaV0E2OWtIYjRSeXd6ZWgxTDFzLVlwRWNnMDJnN19vX3fSAXdBVV95cUxPcGVobFNqdHVnRVZSalpXMnMyZ2NzdGZqTXRqem1qNHFXQ1Z2a2p4cUNXQk5ScjV2T2NnRlR3bWdnYVVqaDFQakJCU3JlLUVyN1ZpeEV0Y1BLZjRDQWtkZVozdW5EZUZtRzRuS3Jid25ISFJjSjFiaw?oc=5",
+     "time": "2026-12-24T15:55+09:00"
+    },
     {
      "title": "외국인 13.7조 던질 때 누가 받았나…'기타법인'에서 '기관'으로 바뀐 방어선",
      "source": "투데이e코노믹",
@@ -222,18 +234,6 @@
      "time": "2026-12-24T11:30+09:00"
     },
     {
-     "title": "[장중수급포착] 현대오토에버, 외국인/기관 동시 순매수… 주가 +9.28%",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYQjhDUFE0TjhCLUlncDNrSFBCRng5WTU0bjQ0SVFOUWxjYkFnVi16S21rdm5FeXE5WEZvd1BkcmRkNWJnejNyLURzRFh5U3VQSGg1bnJ4a25iT2hR?oc=5",
-     "time": "2026-12-24T11:30+09:00"
-    },
-    {
-     "title": "[장중수급포착] RF머트리얼즈, 외국인/기관 동시 순매수… 주가 +5.33%",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TOURuQloyczFhOEVFQkprMlNfU0dQM2JhemhuekJuSmoxRzFWazNZSEdReVpZT2FQZGZMZVIxd01UMVJCNW1VeTVhQmtXNFVCZExwamhXY1gwb2xh?oc=5",
-     "time": "2026-12-24T11:30+09:00"
-    },
-    {
      "title": "[오전시황] 기관이 떠받친 코스피…크리스마스 앞두고 이틀 연속 반등",
      "source": "한국경제",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxUXJ3bGNSdzNWMXlxVzZ3NE9tZWZrZUNXQS01Zy0wS3dFUFdNN1lURW85Z01zWHJXNHE1U0lHNGcxV01hMEZMa2xVYkNfdl9kbkMzaU5fU1hVZw?oc=5",
@@ -249,8 +249,8 @@
    "strong_sectors": [
     {
      "name": "창업투자",
-     "chg": 20.09,
-     "amt": 5272,
+     "chg": 20.64,
+     "amt": 5351,
      "top": [
       "아주IB투자",
       "미래에셋벤처투자",
@@ -259,8 +259,8 @@
     },
     {
      "name": "전자장비와기기",
-     "chg": 6.89,
-     "amt": 4971,
+     "chg": 6.77,
+     "amt": 5004,
      "top": [
       "삼성전기",
       "비에이치",
@@ -268,19 +268,9 @@
      ]
     },
     {
-     "name": "IT서비스",
-     "chg": 5.33,
-     "amt": 8307,
-     "top": [
-      "LG씨엔에스",
-      "삼성에스디에스",
-      "현대오토에버"
-     ]
-    },
-    {
      "name": "자동차부품",
-     "chg": 5.11,
-     "amt": 4778,
+     "chg": 5.17,
+     "amt": 4811,
      "top": [
       "현대모비스",
       "화신정공",
@@ -288,9 +278,19 @@
      ]
     },
     {
+     "name": "IT서비스",
+     "chg": 4.93,
+     "amt": 8367,
+     "top": [
+      "LG씨엔에스",
+      "삼성에스디에스",
+      "현대오토에버"
+     ]
+    },
+    {
      "name": "우주항공과국방",
-     "chg": 1.63,
-     "amt": 3135,
+     "chg": 1.35,
+     "amt": 3155,
      "top": [
       "한화에어로스페이스",
       "그린광학",
@@ -301,8 +301,8 @@
    "weak_sectors": [
     {
      "name": "식품",
-     "chg": -9.18,
-     "amt": 1535,
+     "chg": -8.66,
+     "amt": 1563,
      "top": [
       "엠디에스코리아",
       "삼양식품",
@@ -311,8 +311,8 @@
     },
     {
      "name": "전기제품",
-     "chg": -2.07,
-     "amt": 2940,
+     "chg": -2.12,
+     "amt": 2959,
      "top": [
       "삼성SDI",
       "LG에너지솔루션",
@@ -321,8 +321,8 @@
     },
     {
      "name": "제약",
-     "chg": -2.0,
-     "amt": 2921,
+     "chg": -2.02,
+     "amt": 2946,
      "top": [
       "셀트리온",
       "보로노이",
@@ -335,70 +335,70 @@
      "name": "SK하이닉스",
      "code": "000660",
      "chg": 0.08,
-     "amt": 20949,
+     "amt": 21002,
      "industry": "반도체와반도체장비"
     },
     {
      "name": "삼성전자",
      "code": "005930",
-     "chg": 1.6,
-     "amt": 20600,
+     "chg": 1.66,
+     "amt": 20704,
      "industry": "반도체와반도체장비"
     },
     {
      "name": "제논",
      "code": "0158J0",
-     "chg": 186.25,
-     "amt": 15134,
+     "chg": 191.25,
+     "amt": 15571,
      "industry": "IT서비스"
     },
     {
      "name": "엔키화이트햇",
      "code": "0091L0",
-     "chg": 3.31,
-     "amt": 7453,
+     "chg": 3.21,
+     "amt": 7504,
      "industry": "소프트웨어"
     },
     {
      "name": "현대차",
      "code": "005380",
-     "chg": 3.16,
-     "amt": 4140,
+     "chg": 2.84,
+     "amt": 4157,
      "industry": "자동차"
     },
     {
      "name": "아주IB투자",
      "code": "027360",
-     "chg": 25.73,
-     "amt": 3157,
+     "chg": 26.94,
+     "amt": 3204,
      "industry": "창업투자"
     },
     {
      "name": "LG씨엔에스",
      "code": "064400",
-     "chg": 7.15,
-     "amt": 2655,
+     "chg": 6.74,
+     "amt": 2680,
      "industry": "IT서비스"
     },
     {
      "name": "삼성전기",
      "code": "009150",
-     "chg": 0.86,
-     "amt": 2166,
+     "chg": 0.75,
+     "amt": 2173,
      "industry": "전자장비와기기"
     },
     {
      "name": "삼성에스디에스",
      "code": "018260",
-     "chg": 5.17,
-     "amt": 2133,
+     "chg": 4.83,
+     "amt": 2141,
      "industry": "IT서비스"
     },
     {
      "name": "SK스퀘어",
      "code": "402340",
-     "chg": 2.74,
-     "amt": 1985,
+     "chg": 2.59,
+     "amt": 1992,
      "industry": "반도체와반도체장비"
     }
    ],
@@ -406,29 +406,22 @@
     {
      "name": "아주IB투자",
      "code": "027360",
-     "chg": 25.73,
-     "amt": 3157,
+     "chg": 26.94,
+     "amt": 3204,
      "industry": "창업투자"
     },
     {
      "name": "LG씨엔에스",
      "code": "064400",
-     "chg": 7.15,
-     "amt": 2655,
-     "industry": "IT서비스"
-    },
-    {
-     "name": "삼성에스디에스",
-     "code": "018260",
-     "chg": 5.17,
-     "amt": 2133,
+     "chg": 6.74,
+     "amt": 2680,
      "industry": "IT서비스"
     },
     {
      "name": "미래에셋벤처투자",
      "code": "100790",
-     "chg": 12.71,
-     "amt": 1901,
+     "chg": 12.24,
+     "amt": 1929,
      "industry": "창업투자"
     },
     {
@@ -439,25 +432,32 @@
      "industry": "소프트웨어"
     },
     {
-     "name": "LG전자",
-     "code": "066570",
-     "chg": 5.52,
-     "amt": 1768,
-     "industry": "전자제품"
-    },
-    {
      "name": "비에이치",
      "code": "090460",
-     "chg": 22.46,
-     "amt": 1189,
+     "chg": 22.33,
+     "amt": 1203,
      "industry": "전자장비와기기"
     },
     {
      "name": "현대오토에버",
      "code": "307950",
-     "chg": 8.95,
-     "amt": 1130,
+     "chg": 8.62,
+     "amt": 1137,
      "industry": "IT서비스"
+    },
+    {
+     "name": "LG이노텍",
+     "code": "011070",
+     "chg": 7.13,
+     "amt": 830,
+     "industry": "전자장비와기기"
+    },
+    {
+     "name": "한라캐스트",
+     "code": "125490",
+     "chg": 6.16,
+     "amt": 376,
+     "industry": "자동차부품"
     }
    ],
    "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
