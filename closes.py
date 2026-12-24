@@ -3,7 +3,7 @@
 왜 필요한가: 2026년 9월쯤부터 네이버 일봉(FinanceDataReader가 쓰는 곳)의 국내 '종가'가
 15:30 정규장 종가가 아니라 20:00까지 하는 넥스트레이드(야간 거래) 가격으로 들어온다.
 예측·채점은 정규장 종가 기준이라 여기서 받은 값으로 바꿔 쓴다.
-야후 일봉은 하루가 통째로 비는 일이 있어서(예: 2026-12-22 미국) 최근 5일은 5분봉으로 메운다.
+야후 일봉은 하루가 통째로 비거나(예: 2026-12-22 미국) 마감 직후 몇 시간 비어 있어서 최근 5일은 5분봉으로 메운다.
 """
 import datetime as dt
 
@@ -12,7 +12,7 @@ import pandas as pd
 import requests
 
 URL = "https://query2.finance.yahoo.com/v8/finance/chart/"
-INDEX = {"US500": "^GSPC", "IXIC": "^IXIC", "SOX": "^SOX"}
+INDEX = {"KS11": "^KS11", "US500": "^GSPC", "IXIC": "^IXIC", "SOX": "^SOX"}
 COLS = {"open": "Open", "high": "High", "low": "Low", "close": "Close", "volume": "Volume"}
 
 
@@ -32,7 +32,7 @@ def _daily(symbol, days):
     df.index = pd.to_datetime(df.index.date)
     df = df[~df.index.duplicated(keep="last")]
     today = pd.Timestamp(now.astimezone(tz).date())
-    empty = [d for d in df.index if pd.isna(df.Close[d]) and d < today]
+    empty = [d for d in df.index if pd.isna(df.Close[d]) and finished(d, tz)]
     if empty and empty[-1] >= today - pd.Timedelta(days=7):
         try:
             m = _chart(symbol, interval="5m", range="5d").dropna(subset=["Close"])
@@ -56,14 +56,19 @@ def regular(code, days=60):
     """(정규장 일봉, 시간대). 못 받으면 예외."""
     if not code.isdigit():
         return _daily(INDEX.get(code, code), days)
-    err = None
-    for sfx in (".KS", ".KQ"):
+    err, best = None, None
+    today = pd.Timestamp(dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date())
+    for sfx in (".KS", ".KQ"):            # 코스닥 종목도 .KS로 하루 늦은 자료가 나올 때가 있어서 더 최신인 쪽을 쓴다
         try:
             df, tz = _daily(code + sfx, days)
-            if len(df) and df.index[-1] >= pd.Timestamp.now() - pd.Timedelta(days=12):
-                return df, tz
+            if len(df) and df.index[-1] >= today - pd.Timedelta(days=12) and (best is None or df.index[-1] > best[0].index[-1]):
+                best = df, tz
+            if best and best[0].index[-1] >= today:
+                break
         except Exception as e:
             err = e
+    if best:
+        return best
     raise ValueError(f"{code} 정규장 시세를 못 받았어요 ({type(err).__name__ if err else '자료 없음'})")
 
 

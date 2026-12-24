@@ -84,7 +84,11 @@
    "price": null,
    "ret": null,
    "hit": null,
-   "why": "간밤 미국 반도체 반등(+1.7%). 최근 시장보다 약하고 일본 MLCC 경쟁사도 하락"
+   "why": "간밤 미국 반도체 반등(+1.7%). 최근 시장보다 약하고 일본 MLCC 경쟁사도 하락",
+   "now": {
+    "date": "2026-12-24",
+    "price": 928000.0
+   }
   },
   {
    "made_at": "2026-12-24T08:43+09:00",
@@ -99,7 +103,11 @@
    "price": null,
    "ret": null,
    "hit": null,
-   "why": "채점일 12/29가 배당락일 (예상 배당 2.5~3.5%)"
+   "why": "채점일 12/29가 배당락일 (예상 배당 2.5~3.5%)",
+   "now": {
+    "date": "2026-12-24",
+    "price": 182500.0
+   }
   },
   {
    "made_at": "2026-12-24T08:43+09:00",
@@ -114,7 +122,11 @@
    "price": null,
    "ret": null,
    "hit": null,
-   "why": "원래 오르는 날이 많고(약 57%) 연말 강세 구간. 5일 +5.8% 급등은 부담"
+   "why": "원래 오르는 날이 많고(약 57%) 연말 강세 구간. 5일 +5.8% 급등은 부담",
+   "now": {
+    "date": "2026-12-23",
+    "price": 7378.44
+   }
   },
   {
    "made_at": "2026-12-24T08:55+09:00",
@@ -130,7 +142,11 @@
    "ret": null,
    "hit": null,
    "basis": "예측 당시 가격 (장 시작 전)",
-   "why": "간밤 미국장 호재가 이미 가격에 반영됨. 비슷하게 높게 출발한 날 뒤 3일째 종가가 더 높았던 비율 약 46%"
+   "why": "간밤 미국장 호재가 이미 가격에 반영됨. 비슷하게 높게 출발한 날 뒤 3일째 종가가 더 높았던 비율 약 46%",
+   "now": {
+    "date": "2026-12-24",
+    "price": 928000.0
+   }
   },
   {
    "made_at": "2026-12-24T09:11+09:00",
@@ -146,7 +162,11 @@
    "target_date": "2026-12-29",
    "price": null,
    "ret": null,
-   "hit": null
+   "hit": null,
+   "now": {
+    "date": "2026-12-24",
+    "price": 1183000.0
+   }
   },
   {
    "made_at": "2026-12-24T09:11+09:00",
@@ -162,7 +182,11 @@
    "target_date": "2026-12-29",
    "price": null,
    "ret": null,
-   "hit": null
+   "hit": null,
+   "now": {
+    "date": "2026-12-24",
+    "price": 287500.0
+   }
   },
   {
    "made_at": "2026-12-24T09:13+09:00",
@@ -178,7 +202,11 @@
    "target_date": "2026-12-29",
    "price": null,
    "ret": null,
-   "hit": null
+   "hit": null,
+   "now": {
+    "date": "2026-12-24",
+    "price": 27900.0
+   }
   },
   {
    "made_at": "2026-12-24T09:11+09:00",
@@ -194,7 +222,11 @@
    "target_date": "2026-12-29",
    "price": null,
    "ret": null,
-   "hit": null
+   "hit": null,
+   "now": {
+    "date": "2026-12-24",
+    "price": 101500.0
+   }
   },
   {
    "made_at": "2026-12-24T09:13+09:00",
@@ -210,7 +242,11 @@
    "target_date": "2026-12-29",
    "price": null,
    "ret": null,
-   "hit": null
+   "hit": null,
+   "now": {
+    "date": "2026-12-24",
+    "price": 13760.0
+   }
   },
   {
    "made_at": "2026-12-24T09:11+09:00",
@@ -226,7 +262,11 @@
    "target_date": "2026-12-29",
    "price": null,
    "ret": null,
-   "hit": null
+   "hit": null,
+   "now": {
+    "date": "2026-12-24",
+    "price": 369250.0
+   }
   },
   {
    "made_at": "2026-12-24T09:10+09:00",
@@ -242,7 +282,11 @@
    "target_date": "2026-12-29",
    "price": null,
    "ret": null,
-   "hit": null
+   "hit": null,
+   "now": {
+    "date": "2026-12-24",
+    "price": 12600.0
+   }
   },
   {
    "made_at": "2026-12-24T09:11+09:00",
@@ -258,7 +302,11 @@
    "target_date": "2026-12-29",
    "price": null,
    "ret": null,
-   "hit": null
+   "hit": null,
+   "now": {
+    "date": "2026-12-24",
+    "price": 24950.0
+   }
   },
   {
    "made_at": "2026-12-24T09:12+09:00",
@@ -274,7 +322,11 @@
    "target_date": "2026-12-29",
    "price": null,
    "ret": null,
-   "hit": null
+   "hit": null,
+   "now": {
+    "date": "2026-12-24",
+    "price": 527000.0
+   }
   },
   {
    "made_at": "2026-12-24T09:11+09:00",
@@ -290,7 +342,11 @@
    "target_date": "2026-12-29",
    "price": null,
    "ret": null,
-   "hit": null
+   "hit": null,
+   "now": {
+    "date": "2026-12-24",
+    "price": 331000.0
+   }
   },
   {
    "made_at": "2026-12-24T09:11+09:00",
@@ -306,7 +362,11 @@
    "target_date": "2026-12-29",
    "price": null,
    "ret": null,
-   "hit": null
+   "hit": null,
+   "now": {
+    "date": "2026-12-24",
+    "price": 741000.0
+   }
   },
   {
    "made_at": "2026-12-24T09:12+09:00",
@@ -322,7 +382,11 @@
    "target_date": "2026-12-29",
    "price": null,
    "ret": null,
-   "hit": null
+   "hit": null,
+   "now": {
+    "date": "2026-12-24",
+    "price": 347000.0
+   }
   },
   {
    "made_at": "2026-12-24T09:12+09:00",
@@ -338,7 +402,11 @@
    "target_date": "2026-12-29",
    "price": null,
    "ret": null,
-   "hit": null
+   "hit": null,
+   "now": {
+    "date": "2026-12-24",
+    "price": 433500.0
+   }
   },
   {
    "made_at": "2026-12-24T09:11+09:00",
@@ -354,7 +422,11 @@
    "target_date": "2026-12-29",
    "price": null,
    "ret": null,
-   "hit": null
+   "hit": null,
+   "now": {
+    "date": "2026-12-24",
+    "price": 2200000.0
+   }
   },
   {
    "made_at": "2026-12-24T09:12+09:00",
@@ -370,7 +442,11 @@
    "target_date": "2026-12-29",
    "price": null,
    "ret": null,
-   "hit": null
+   "hit": null,
+   "now": {
+    "date": "2026-12-24",
+    "price": 553000.0
+   }
   },
   {
    "made_at": "2026-12-24T09:11+09:00",
@@ -386,7 +462,11 @@
    "target_date": "2026-12-29",
    "price": null,
    "ret": null,
-   "hit": null
+   "hit": null,
+   "now": {
+    "date": "2026-12-24",
+    "price": 160300.0
+   }
   },
   {
    "made_at": "2026-12-24T09:13+09:00",
@@ -401,7 +481,11 @@
    "target_date": "2026-12-29",
    "price": null,
    "ret": null,
-   "hit": null
+   "hit": null,
+   "now": {
+    "date": "2026-12-23",
+    "price": 152.91
+   }
   },
   {
    "made_at": "2026-12-24T09:13+09:00",
@@ -416,7 +500,11 @@
    "target_date": "2026-12-29",
    "price": null,
    "ret": null,
-   "hit": null
+   "hit": null,
+   "now": {
+    "date": "2026-12-23",
+    "price": 154.91
+   }
   },
   {
    "made_at": "2026-12-24T09:13+09:00",
@@ -431,7 +519,11 @@
    "target_date": "2026-12-29",
    "price": null,
    "ret": null,
-   "hit": null
+   "hit": null,
+   "now": {
+    "date": "2026-12-23",
+    "price": 140.81
+   }
   },
   {
    "made_at": "2026-12-24T09:13+09:00",
@@ -446,7 +538,11 @@
    "target_date": "2026-12-29",
    "price": null,
    "ret": null,
-   "hit": null
+   "hit": null,
+   "now": {
+    "date": "2026-12-23",
+    "price": 217.51
+   }
   },
   {
    "made_at": "2026-12-24T09:13+09:00",
@@ -461,7 +557,11 @@
    "target_date": "2026-12-29",
    "price": null,
    "ret": null,
-   "hit": null
+   "hit": null,
+   "now": {
+    "date": "2026-12-23",
+    "price": 95.31
+   }
   },
   {
    "made_at": "2026-12-24T09:13+09:00",
@@ -476,7 +576,11 @@
    "target_date": "2026-12-29",
    "price": null,
    "ret": null,
-   "hit": null
+   "hit": null,
+   "now": {
+    "date": "2026-12-23",
+    "price": 730.22
+   }
   },
   {
    "made_at": "2026-12-24T09:24+09:00",
@@ -493,7 +597,11 @@
    "basis": "예측 당시 가격 (장중)",
    "price": null,
    "ret": null,
-   "hit": null
+   "hit": null,
+   "now": {
+    "date": "2026-12-24",
+    "price": 71500.0
+   }
   },
   {
    "made_at": "2026-12-24T09:23+09:00",
@@ -510,7 +618,11 @@
    "basis": "예측 당시 가격 (장중)",
    "price": null,
    "ret": null,
-   "hit": null
+   "hit": null,
+   "now": {
+    "date": "2026-12-24",
+    "price": 491000.0
+   }
   },
   {
    "made_at": "2026-12-24T09:22+09:00",
@@ -527,7 +639,11 @@
    "basis": "예측 당시 가격 (장중)",
    "price": null,
    "ret": null,
-   "hit": null
+   "hit": null,
+   "now": {
+    "date": "2026-12-24",
+    "price": 12600.0
+   }
   },
   {
    "made_at": "2026-12-24T09:24+09:00",
@@ -544,7 +660,11 @@
    "basis": "예측 당시 가격 (장중)",
    "price": null,
    "ret": null,
-   "hit": null
+   "hit": null,
+   "now": {
+    "date": "2026-12-24",
+    "price": 29500.0
+   }
   },
   {
    "made_at": "2026-12-24T09:23+09:00",
@@ -561,7 +681,291 @@
    "basis": "예측 당시 가격 (장중)",
    "price": null,
    "ret": null,
-   "hit": null
+   "hit": null,
+   "now": {
+    "date": "2026-12-24",
+    "price": 70200.0
+   }
+  },
+  {
+   "made_at": "2026-12-24T10:05+09:00",
+   "round": 0,
+   "group": "미국섹터",
+   "ticker": "XLK",
+   "name": "기술 (XLK)",
+   "direction": "오름",
+   "prob_up": 62.1,
+   "ref_date": "2026-12-23",
+   "ref_price": 166.81,
+   "nth_close": 21,
+   "target_date": null,
+   "price": null,
+   "ret": null,
+   "hit": null,
+   "now": {
+    "date": "2026-12-23",
+    "price": 166.81
+   }
+  },
+  {
+   "made_at": "2026-12-24T10:05+09:00",
+   "round": 0,
+   "group": "미국섹터",
+   "ticker": "SMH",
+   "name": "반도체 (SMH)",
+   "direction": "오름",
+   "prob_up": 60.6,
+   "ref_date": "2026-12-23",
+   "ref_price": 451.68,
+   "nth_close": 21,
+   "target_date": null,
+   "price": null,
+   "ret": null,
+   "hit": null,
+   "now": {
+    "date": "2026-12-23",
+    "price": 451.68
+   }
+  },
+  {
+   "made_at": "2026-12-24T10:05+09:00",
+   "round": 0,
+   "group": "미국섹터",
+   "ticker": "XLC",
+   "name": "통신·인터넷 (XLC)",
+   "direction": "오름",
+   "prob_up": 61.2,
+   "ref_date": "2026-12-23",
+   "ref_price": 116.62,
+   "nth_close": 21,
+   "target_date": null,
+   "price": null,
+   "ret": null,
+   "hit": null,
+   "now": {
+    "date": "2026-12-23",
+    "price": 116.62
+   }
+  },
+  {
+   "made_at": "2026-12-24T10:05+09:00",
+   "round": 0,
+   "group": "미국섹터",
+   "ticker": "XLY",
+   "name": "경기소비재 (XLY)",
+   "direction": "오름",
+   "prob_up": 61.1,
+   "ref_date": "2026-12-23",
+   "ref_price": 118.39,
+   "nth_close": 21,
+   "target_date": null,
+   "price": null,
+   "ret": null,
+   "hit": null,
+   "now": {
+    "date": "2026-12-23",
+    "price": 118.39
+   }
+  },
+  {
+   "made_at": "2026-12-24T10:05+09:00",
+   "round": 0,
+   "group": "미국섹터",
+   "ticker": "XLP",
+   "name": "필수소비재 (XLP)",
+   "direction": "오름",
+   "prob_up": 60.5,
+   "ref_date": "2026-12-23",
+   "ref_price": 88.37,
+   "nth_close": 21,
+   "target_date": null,
+   "price": null,
+   "ret": null,
+   "hit": null,
+   "now": {
+    "date": "2026-12-23",
+    "price": 88.37
+   }
+  },
+  {
+   "made_at": "2026-12-24T10:05+09:00",
+   "round": 0,
+   "group": "미국섹터",
+   "ticker": "XLV",
+   "name": "헬스케어 (XLV)",
+   "direction": "오름",
+   "prob_up": 61.0,
+   "ref_date": "2026-12-23",
+   "ref_price": 179.76,
+   "nth_close": 21,
+   "target_date": null,
+   "price": null,
+   "ret": null,
+   "hit": null,
+   "now": {
+    "date": "2026-12-23",
+    "price": 179.76
+   }
+  },
+  {
+   "made_at": "2026-12-24T10:05+09:00",
+   "round": 0,
+   "group": "미국섹터",
+   "ticker": "XLF",
+   "name": "금융 (XLF)",
+   "direction": "오름",
+   "prob_up": 59.6,
+   "ref_date": "2026-12-23",
+   "ref_price": 55.52,
+   "nth_close": 21,
+   "target_date": null,
+   "price": null,
+   "ret": null,
+   "hit": null,
+   "now": {
+    "date": "2026-12-23",
+    "price": 55.52
+   }
+  },
+  {
+   "made_at": "2026-12-24T10:05+09:00",
+   "round": 0,
+   "group": "미국섹터",
+   "ticker": "XLE",
+   "name": "에너지 (XLE)",
+   "direction": "오름",
+   "prob_up": 58.3,
+   "ref_date": "2026-12-23",
+   "ref_price": 61.54,
+   "nth_close": 21,
+   "target_date": null,
+   "price": null,
+   "ret": null,
+   "hit": null,
+   "now": {
+    "date": "2026-12-23",
+    "price": 61.54
+   }
+  },
+  {
+   "made_at": "2026-12-24T10:05+09:00",
+   "round": 0,
+   "group": "미국섹터",
+   "ticker": "XLI",
+   "name": "산업재 (XLI)",
+   "direction": "오름",
+   "prob_up": 60.1,
+   "ref_date": "2026-12-23",
+   "ref_price": 168.57,
+   "nth_close": 21,
+   "target_date": null,
+   "price": null,
+   "ret": null,
+   "hit": null,
+   "now": {
+    "date": "2026-12-23",
+    "price": 168.57
+   }
+  },
+  {
+   "made_at": "2026-12-24T10:05+09:00",
+   "round": 0,
+   "group": "미국섹터",
+   "ticker": "XLB",
+   "name": "소재 (XLB)",
+   "direction": "오름",
+   "prob_up": 59.1,
+   "ref_date": "2026-12-23",
+   "ref_price": 49.31,
+   "nth_close": 21,
+   "target_date": null,
+   "price": null,
+   "ret": null,
+   "hit": null,
+   "now": {
+    "date": "2026-12-23",
+    "price": 49.31
+   }
+  },
+  {
+   "made_at": "2026-12-24T10:05+09:00",
+   "round": 0,
+   "group": "미국섹터",
+   "ticker": "XLU",
+   "name": "유틸리티·전력 (XLU)",
+   "direction": "오름",
+   "prob_up": 59.9,
+   "ref_date": "2026-12-23",
+   "ref_price": 43.35,
+   "nth_close": 21,
+   "target_date": null,
+   "price": null,
+   "ret": null,
+   "hit": null,
+   "now": {
+    "date": "2026-12-23",
+    "price": 43.35
+   }
+  },
+  {
+   "made_at": "2026-12-24T10:05+09:00",
+   "round": 0,
+   "group": "미국섹터",
+   "ticker": "XLRE",
+   "name": "부동산 (XLRE)",
+   "direction": "오름",
+   "prob_up": 58.3,
+   "ref_date": "2026-12-23",
+   "ref_price": 44.64,
+   "nth_close": 21,
+   "target_date": null,
+   "price": null,
+   "ret": null,
+   "hit": null,
+   "now": {
+    "date": "2026-12-23",
+    "price": 44.64
+   }
+  },
+  {
+   "made_at": "2026-12-24T10:05+09:00",
+   "round": 0,
+   "group": "미국섹터",
+   "ticker": "SPY",
+   "name": "S&P 500 (SPY)",
+   "direction": "오름",
+   "prob_up": 63.0,
+   "ref_date": "2026-12-23",
+   "ref_price": 734.44,
+   "nth_close": 21,
+   "target_date": null,
+   "price": null,
+   "ret": null,
+   "hit": null,
+   "now": {
+    "date": "2026-12-23",
+    "price": 734.44
+   }
+  },
+  {
+   "made_at": "2026-12-24T10:05+09:00",
+   "round": 0,
+   "group": "미국섹터",
+   "ticker": "QQQ",
+   "name": "나스닥 100 (QQQ)",
+   "direction": "오름",
+   "prob_up": 62.5,
+   "ref_date": "2026-12-23",
+   "ref_price": 677.26,
+   "nth_close": 21,
+   "target_date": null,
+   "price": null,
+   "ret": null,
+   "hit": null,
+   "now": {
+    "date": "2026-12-23",
+    "price": 677.26
+   }
   }
  ],
  "summary": {
