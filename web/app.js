@@ -579,7 +579,7 @@ function drawScore() {
       <div class="sc-bar"><i style="width:${r || 0}%"></i><u></u><em>동전 던지기 50%</em></div><p>${verdict}</p></div>
     <div class="score-big sc-3">${small("⭐ 확신 예측", done.filter(p => p.src === "확신"))}${small("맞추기 놀이", done.filter(p => p.src === "놀이"))}${small("관심종목", done.filter(p => p.src === "관심"))}
       <div>확률 오차<b>${brier == null ? "—" : brier.toFixed(3)}</b>0.25보다 낮아야 실력</div></div>
-    <div class="sc-h">⭐ 확신 예측 <span class="sub">매일 아침 75종목 중 확신이 큰 것만 최대 5개 · 과거 검증 적중 57%</span></div>
+    <div class="sc-h">⭐ 확신 예측 <span class="sub">장 마감 뒤 75종목 중 확신이 큰 것만 최대 5개 · 과거 검증 적중 약 58% · 없는 날이 더 많아요</span></div>
     ${sure.length ? `<div class="sc-many">${sure.slice(0, 15).map(mrow).join("")}</div>` : `<div class="sub" style="margin:4px 0 0">지금은 기준을 넘은 종목이 없어요.</div>`}
     ${live.length ? `<div class="sc-h">지금 걸어둔 예측 <span class="sub">${live.length}개</span></div><div class="pks">${live.map(card).join("")}</div>` : ""}
     ${many.length ? `<div class="sc-h">관심종목 예측 <span class="sub">${many.length}개 · ${md(many[0].to)} 종가로 채점${priced.length ? ` · 지금 ${priced.length}개 중 ${priced.filter(side).length}개 맞는 쪽` : ""}</span></div>
@@ -587,7 +587,7 @@ function drawScore() {
     ${daily.length ? `<div class="sc-wait">채점 기다리는 매일 평가 ${daily.length}건: ${daily.map(p => `${esc(p.name)} ${p.dir === "오름" ? "↑" : "↓"}`).join(" · ")}</div>` : ""}
     ${done.length ? `<div class="sc-h">채점 끝난 예측 <span class="sub">최근 순 · 3거래일 동안 등락</span></div>${done.slice(0, 5).map(row).join("")}
       ${done.length > 5 ? `<details class="sc-more"><summary>나머지 ${done.length - 5}건 더 보기</summary>${done.slice(5).map(row).join("")}</details>` : ""}` : ""}
-    <div class="mn-f" style="margin:10px 0 0">기준 가격 → 3거래일 뒤 정규장 종가로 자동 채점해요 (국내 15:30). 확신 예측은 예측한 날을 포함해 3번째 종가예요. 배당은 더하지 않아요. '지금' 가격은 몇십 분 늦을 수 있어요.</div>`;
+    <div class="mn-f" style="margin:10px 0 0">기준 가격 → 3거래일 뒤 정규장 종가로 자동 채점해요 (국내 15:30). 배당은 더하지 않아요. '지금' 가격은 몇십 분 늦을 수 있어요.</div>`;
 }
 function drawNotes() {
   const ns = [...(state.latest?.notes || [])];

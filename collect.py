@@ -649,7 +649,7 @@ def main(argv):
     rec = collect_slot(s)
     print(f"{rec['label']} 자료 저장 · 뉴스 {len(rec['headlines'])}건 · 안내 {rec['notes']}")
     score_evals()
-    if s == "mid":
+    if s == "close":
         try:
             auto.run(save=True)
         except Exception as e:

@@ -27,7 +27,7 @@ def score():
             print(f"맞추기 놀이: {p['name']} 시세를 못 받아서 나중에 채점해요 ({type(e).__name__})")
             continue
         b = pd.Timestamp(p["ref_date"])
-        if not p.get("target_date"):          # 확신 예측: 예측한 날을 포함해 n번째 정규장 종가
+        if not p.get("target_date"):          # 확신 예측: 기준일을 포함해 n번째 정규장 종가
             after = df.index[df.index >= b]
             if len(after) < p["nth_close"] or after[0] != b or not closes.finished(after[p["nth_close"] - 1], tz):
                 continue
