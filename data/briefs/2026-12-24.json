@@ -124,6 +124,244 @@
      "time": "2026-12-24T07:34+09:00"
     }
    ]
+  },
+  "mid": {
+   "slot": "mid",
+   "label": "장중 한국장",
+   "collected_at": "2026-12-24T09:27+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5278.9,
+     "chg": 1.06,
+     "date": "2026-12-24",
+     "src": "네이버",
+     "status": "OPEN"
+    },
+    {
+     "name": "코스닥",
+     "value": 742.08,
+     "chg": 0.21,
+     "date": "2026-12-24",
+     "src": "네이버",
+     "status": "OPEN"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1334.83,
+     "chg": -0.11,
+     "date": "2026-12-24"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "다우 5만·나스닥 2만5,000선 동반 탈환…미 11월 PCE 월간 둔화·엔비디아 반등에 코스피 외국인 순매수 이어갈까",
+     "source": "https://www.newscenterkorea.com/",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ybElTT093aG1uTW44clpOWmR0X3FsdGlDcllIR0oxZlhuTlFObGRiNXV5MGNBdEFFNnFmVEtlYkJXaWJkdUoxNm9JdXV1QUdFMTBOSWtLNDM3WThYbUxDVEt5TjlnU25GSy10NnlLSm95QQ?oc=5",
+     "time": "2026-12-24T08:52+09:00"
+    },
+    {
+     "title": "\"삼전닉스 담아볼까\" 돌아온 외국인, 14거래일 만에 '순매수' 찍고 사들인 종목은",
+     "source": "파이낸셜뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zVy1KQ1V1RGpiR1RTTVV2cG9jX0ItU3p2Z2pyZHY4RmtqNHhaT0hrVHFpLWFINDR2SFVUbzlncFR5ZW45bFQ4czVlVnhvNndIMzAwUVBZeElFdw?oc=5",
+     "time": "2026-12-24T08:51+09:00"
+    },
+    {
+     "title": "코스피, 미·중 무역 휴전 연장에 상승 기대…외국인 수급 관건",
+     "source": "산경투데이",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wLTFNN05ZQXlqbF9ZMUhvYW1jVVI2aU92d0x5cjFGYWpaTXlBVHFoU2lNOUxMay14TGtuNkk3bzlEbXRuNmNhcDJ0azRZbkU3QmpzZzdYU3kwRjdlTG1ka0U2WVU0Tk0xSWJiSkFNbk_SAXRBVV95cUxOVl95UjA0bFJkd1FwU3ZJeHZBRGxHNkpSdXRmRVVoSnNSTm01RTB2UUJNaHB5YmhNY0VVS1JfNEZPcDJMcE10X2l0XzRpYmlXVmswWHgyOVhfTFY5NUpicnA0MElYX1UtWWRtTFJCS3ZYTmRGbw?oc=5",
+     "time": "2026-12-24T08:40+09:00"
+    },
+    {
+     "title": "13일 연속 팔던 외인 \"K주식 줍줍\" 돌변...코스피 2% 반등",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pbjVFRkZQYTFncnlKaHRBcXRfUmUwTjhaOW9sT19haDRrNWg5ekdJWE8yRmZmNmYza0I1bkt4TGhHRlVWdnlrLV9VOGdYLUsySnkyMkdaV3V6aFhsMG9OVjgtMTRRczZz0gFuQVVfeXFMUHZic3dKN0lzU3NsWk9QQnF0YzBzcFhSTUd2NlVKaWVnUEJfcWFrcnJoeHJpdENkWUpzc1ppY0pYR2ZfblNmMkFaQTdMcDlJdXVxLVJRR0NOdUl1OVgzU0pONUFGeHhhWjdMMHpPRUE?oc=5",
+     "time": "2026-12-24T06:23+09:00"
+    },
+    {
+     "title": "14거래일 만에 돌아온 외국인…삼전·SK하닉부터 담았다",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03clJpck5QTEdmeHFsdEVwSW9kODhnVHBGM25xWWVpZWVURXBFYWVfaENhaHZxVS1tb0RSWjRIbzBPRzUtTl9nZUVkcnNuTGhCd3ZSVDhXcWsyakJfUk1wVdIBeEFVX3lxTE1iUTVsRjh0bFBCdGpaVGh1TjQtZ1NNaUp0ZXVJaG5xREhiU3hZdjVWLS1ESlBJY0ViRzNiU3piVDItQmJwaGpCWDNFUGF1ejdqaWZLY3Z2UUFJQWc2UDNPOThFSnN5bkYyR01RMEtQblNZUkVGbkRCWA?oc=5",
+     "time": "2026-12-24T06:00+09:00"
+    },
+    {
+     "title": "[경제 PICK] 삼성전자·SK하이닉스 10조원 가까이 던진 외국인…14거래일 만에 돌아왔다",
+     "source": "데일리25",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NNDhkM0UteW15c3lra05NUDAweDVwTGFYQ3FvV0xxa2hUYTRiME9BaEtZcGtIc1RVSUZWdmtndExqcHFUYVRTYUs1OWMyRGlWcHJkc0RqQzJ2ellIc2JwSEJsajhQclNBM19VX19B?oc=5",
+     "time": "2026-12-24T00:40+09:00"
+    },
+    {
+     "title": "외국인 매수 지속 감소, 외국인 순매도 규모 Rp152.27 billion으로 확대",
+     "source": "IDNFinancials",
+     "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNT0w5aVpPVTBIM2dhTlZCMWgyRzkzS2h2bHpzMUlNc1Q0c1hScUpDMG1tVXM2RzhiaENZU2VTODhJTndNZlpLNThua094OFM5SFZaUjJMV3huNmF0R3Y2SkRheFdMRnR6RjZUdTdoQ051Z2d0WUUwSFJYSHBkNi1OQlF2dzJUNzh4X1FPeGVKYTVVUTExYWpiVjlpd1FYWEo5MFNESVR1dTVYWnJZVFZxdFZhU1IxZE14N0R5SDVIZlNNWURLVVh1d0oyRVEzMHJRaS1Xd2k4d1NOT0p6UXZycXY5OVZ6X2xZZ3FNc3JXQ3hfVmlHSXNUdkVWQUJLbkhWS1NDcXhkbmNrWWtwQlJERThEclF1ZG4yd2NScWdrdFpNVXJxSmowaGl3VExxanZTYjlUV2c3SHR2NHpMc1NJMWxZcHZ0V1JFTk82bVU4cENDRmRhOENJd0hvZzhueUViTWgwSjRiYV9QSkFoQTlZTkNaZw?oc=5",
+     "time": "2026-12-23T23:30+09:00"
+    },
+    {
+     "title": "코스피 하루 만에 5,200선 탈환…외국인 13거래일 만에 순매수 전환·기관 9,550억 매수",
+     "source": "https://www.newscenterkorea.com/",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE02WVg0dnQtMUhtR0p1T1A4OW9sX3BVSUJCWlNsX0lXZVVKcGhWdnhTdDdRUFhOUTVjWmtteTgxbjVzV29famNmbmgwbTVMT0Y5ZTdRdi1ORnhqTUk4TGxiU2tFNTNEWFg1Z190UEQ0YWlUUQ?oc=5",
+     "time": "2026-12-23T22:19+09:00"
+    },
+    {
+     "title": "코스피, 0.97% 오른 5천223.44 마감…기관·외국인 쌍끌이에 5천200 사수",
+     "source": "공감신문",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wYmFNZ1Y0MTBpSW50Sm5hRDlFNGpvVk1UbERyd3Brd3dLaWdjZFVvb2FyYS0xY3JmYlV3b1lnamptaW1sbFZ2WlpUNkw4TkdTZ05aMUZWQ2VTS1YxNlB3czVQV3QtT1o1?oc=5",
+     "time": "2026-12-23T21:38+09:00"
+    },
+    {
+     "title": "외국인 순매수 전환에 코스피 5223 반등, 원전·희토류 상승",
+     "source": "네이버페이 머니스토리",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QS2hRT2FWaEhaTk9qM1hhUHhfeWRoUkVIdEhxWUw2UnY2WHpYaEp5b3NVZUQ4SUg4Z0V4aDR2WExPczlFczg1QXc4S3B5cTQwd09PRXFLTVF4dw?oc=5",
+     "time": "2026-12-23T18:53+09:00"
+    },
+    {
+     "title": "코스피 오전 장중 2%대 강세…외국인 13거래일 만에 ‘사자’ 전환",
+     "source": "공감신문",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iLWZ4bUFsdWI4RHc5TDFINEdCenZnZVZnODZ5ay1pdHotVU41TWxRYWo4Wm55ZnZUV2o2Xy1JZUt4ZS1mX2xIRnlob1BSaF9XaTI3WE5LZ1BNVk94V0hrdWpUcHo2alhQ?oc=5",
+     "time": "2026-12-23T18:43+09:00"
+    },
+    {
+     "title": "[클로징 벨] 코스피, 5,300선 찍고 5,223.44 마감…기관 9,566억원 순매수",
+     "source": "https://www.standingout.kr/",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KUEF1N05qNEdKaHctbmNHLWNoaXMtSHd0NXlFM042SDNIWEZETTZHOFdHSHNtazV1clk3N1JrNERDVkZGWmNMejRLcExaMkVHbXR6UkQ1ZEhxVURBVU53dWRTY0pfSi14Z2lr?oc=5",
+     "time": "2026-12-23T16:42+09:00"
+    }
+   ],
+   "strong_sectors": [
+    {
+     "name": "소프트웨어",
+     "chg": 3.08,
+     "amt": 3881,
+     "top": [
+      "엔키화이트햇",
+      "인터엑스",
+      "안랩"
+     ]
+    },
+    {
+     "name": "반도체와반도체장비",
+     "chg": 1.81,
+     "amt": 6591,
+     "top": [
+      "삼성전자",
+      "SK하이닉스",
+      "주성엔지니어링"
+     ]
+    }
+   ],
+   "weak_sectors": [
+    {
+     "name": "반도체와반도체장비",
+     "chg": 1.81,
+     "amt": 6591,
+     "top": [
+      "삼성전자",
+      "SK하이닉스",
+      "주성엔지니어링"
+     ]
+    },
+    {
+     "name": "소프트웨어",
+     "chg": 3.08,
+     "amt": 3881,
+     "top": [
+      "엔키화이트햇",
+      "인터엑스",
+      "안랩"
+     ]
+    }
+   ],
+   "leaders": [
+    {
+     "name": "삼성전자",
+     "code": "005930",
+     "chg": 1.55,
+     "amt": 3155,
+     "industry": "반도체와반도체장비"
+    },
+    {
+     "name": "SK하이닉스",
+     "code": "000660",
+     "chg": 1.87,
+     "amt": 2582,
+     "industry": "반도체와반도체장비"
+    },
+    {
+     "name": "엔키화이트햇",
+     "code": "0091L0",
+     "chg": 4.65,
+     "amt": 2106,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "제논",
+     "code": "0158J0",
+     "chg": 125.75,
+     "amt": 1736,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "현대차",
+     "code": "005380",
+     "chg": 5.85,
+     "amt": 1023,
+     "industry": "자동차"
+    },
+    {
+     "name": "아주IB투자",
+     "code": "027360",
+     "chg": 11.04,
+     "amt": 711,
+     "industry": "창업투자"
+    },
+    {
+     "name": "인터엑스",
+     "code": "480200",
+     "chg": 1.87,
+     "amt": 627,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "데스틴파워",
+     "code": "273940",
+     "chg": 11.45,
+     "amt": 507,
+     "industry": "전기장비"
+    },
+    {
+     "name": "주성엔지니어링",
+     "code": "036930",
+     "chg": 2.78,
+     "amt": 383,
+     "industry": "반도체와반도체장비"
+    },
+    {
+     "name": "삼성전기",
+     "code": "009150",
+     "chg": 1.29,
+     "amt": 374,
+     "industry": "전자장비와기기"
+    }
+   ],
+   "hot": [
+    {
+     "name": "현대차",
+     "code": "005380",
+     "chg": 5.85,
+     "amt": 1023,
+     "industry": "자동차"
+    },
+    {
+     "name": "비에이치",
+     "code": "090460",
+     "chg": 21.96,
+     "amt": 340,
+     "industry": "전자장비와기기"
+    }
+   ],
+   "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
+   "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
   }
  }
 }
