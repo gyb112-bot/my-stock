@@ -283,3 +283,18 @@ html{scroll-behavior:smooth} section.card{scroll-margin-top:100px}
 .score-big .main{grid-column:1/-1;background:#fff4e5} .score-big .main b{font-size:26px}
 .mn-t.mix{color:#b45309}
 .mn-warn{font-size:12px;background:#fff7e6;border:1px solid #ffd59e;border-radius:8px;padding:6px 10px;margin-bottom:8px;color:#8a5300}
+
+/* 예측 성적 (맨 위) */
+.sc-hero{background:#fff4e5;border-radius:16px;padding:16px 18px;margin:12px 0 8px}
+.sc-num{display:flex;align-items:center;gap:14px} .sc-num b{font-size:46px;font-weight:800;letter-spacing:-0.04em;line-height:1} .sc-num span{font-size:14px;color:var(--sub);line-height:1.5}
+.sc-bar{position:relative;height:10px;background:#fff;border-radius:5px;margin:14px 0 22px} .sc-bar i{position:absolute;left:0;top:0;bottom:0;border-radius:5px;background:var(--warn)}
+.sc-bar u{position:absolute;left:50%;top:-3px;bottom:-3px;width:2px;background:var(--text)} .sc-bar em{position:absolute;left:50%;top:14px;transform:translateX(-50%);font-style:normal;font-size:11px;color:var(--sub);white-space:nowrap}
+.sc-hero p{margin:0;font-size:13.5px;color:var(--sub);line-height:1.5}
+.score-big.sc-3{grid-template-columns:repeat(3,1fr);margin:0 0 4px}
+.pks{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:8px;margin-top:6px}
+.pk{border:1px solid var(--line);border-radius:14px;padding:12px 14px;min-width:0}
+.pk-t{display:flex;justify-content:space-between;align-items:center;font-size:15px} .pk-n{font-weight:700}
+.pk-p{height:6px;border-radius:3px;background:var(--dn);opacity:.85;margin:8px 0;overflow:hidden} .pk-p i{display:block;height:100%;background:var(--up)}
+.pk-m{font-size:12.5px;color:var(--sub);line-height:1.6} .pk-g{font-weight:700} .pk-g.ok{color:#16a34a} .pk-g.no{color:var(--muted)}
+.pk-w{font-size:12px;color:var(--muted);line-height:1.5;margin-top:6px;border-top:1px solid var(--line);padding-top:6px}
+@media(max-width:600px){.score-big.sc-3{gap:6px} .score-big.sc-3 div{padding:10px;font-size:11px} .score-big.sc-3 b{font-size:19px} .pks{grid-template-columns:1fr}}

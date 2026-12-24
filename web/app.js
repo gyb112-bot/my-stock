@@ -1,7 +1,7 @@
 // 나만의 증권 — data/*.json 을 읽어 그리기만 한다 (주문 기능 없음)
 const SLOT_ORDER = [["us", "07:00 미국장"], ["mid", "장중 한국장"], ["close", "18:00 마감"]];
 const state = {
-  latest: null, index: null, briefs: {}, claude: {}, claudeDates: [], flows: null, score: null,
+  latest: null, index: null, briefs: {}, claude: {}, claudeDates: [], flows: null, score: null, game: null,
   date: null, slot: null, open: null, allNews: false,
   mkt: localStorage.getItem("mkt") || "전체", filter: "전체", sort: localStorage.getItem("sort") || "기본",
   tab: localStorage.getItem("tab") || "관심",
@@ -530,24 +530,54 @@ function drawGuide() {
   $("guide-flow").innerHTML = guideHTML(GUIDE);
   $("guide-box").innerHTML = guideHTML(BOX_GUIDE);
 }
+// 매일 평가(score.json)와 맞추기 놀이(game.json)를 한 모양으로 합친다
+function predictions() {
+  const a = (state.score?.rows || []).filter(r => r.direction).map(r => ({ src: "평가", ticker: r.ticker, name: r.name, dir: r.direction,
+    from: r.ref_date, ret: r.ret3, hit: r.status === "끝" ? r.dir_hit : null }));
+  const b = (state.game?.picks || []).map(p => ({ src: "놀이", ticker: p.ticker, name: p.name, dir: p.direction, prob: p.prob_up, from: p.ref_date,
+    to: p.target_date, ref: p.ref_price, basis: p.basis, why: p.why, ret: p.ret, hit: p.hit }));
+  return [...a, ...b];
+}
+// 기다리는 예측의 지금 가격 (기준일 뒤에 새로 받은 가격이 있을 때만)
+function nowPrice(p) {
+  const s = (state.latest?.stocks || []).find(x => x.ticker === p.ticker)?.stats;
+  let v = s?.price, d = s?.date;
+  if (!s) for (const slot of Object.values(state.briefs[(state.index?.briefs || []).slice(-1)[0]]?.slots || {}))
+    for (const x of slot.indices || []) if (x.name === p.name) { v = x.value; d = x.date; }
+  if (v == null || !d || !(p.basis ? d >= p.from : d > p.from)) return null;
+  return { v, ret: (v / p.ref - 1) * 100 };
+}
 function drawScore() {
-  const sc = state.score;
-  if (!sc || !sc.rows?.length) { $("score").innerHTML = `<div class="sub" style="margin:10px 0 0">아직 채점할 평가가 없어요. 평가하고 3거래일이 지나면 자동으로 채점돼요.</div>`; return; }
-  const box = (k, label) => { const x = sc.summary[k] || { n: 0, hit: 0 }; return `<div${k === "방향" ? ' class="main"' : ""}>${label || k + " 적중"}<b>${x.n ? Math.round(x.hit / x.n * 100) + "%" : "—"}</b>${x.hit}/${x.n}건</div>`; };
-  // 날짜 → 종목 순. 끝난 것만 결과를 보여 주고, 기다리는 건 이름만 한 줄로 묶는다.
-  const rows = sc.rows.filter(r => r.direction || r.rating !== "보류").sort((a, b) => b.ref_date.localeCompare(a.ref_date) || a.name.localeCompare(b.name));
-  const done = rows.filter(r => r.status === "끝"), wait = rows.filter(r => r.status !== "끝");
-  const d5 = s => s.slice(5).replace("-", "/");
-  const row = r => `<div class="sc-row"><span class="d">${d5(r.ref_date)}</span><span class="n">${esc(r.name)}</span>
-    <span class="rt ${r.direction === "오름" ? "up" : r.direction === "내림" ? "dn" : ""}">${esc(r.rating)}${r.direction ? ` · ${r.direction === "오름" ? "↑오름" : "↓내림"}` : ""}</span><span class="${cls(r.ret3)} v">${pct(r.ret3, 1)}</span>
-    <span class="h ${(r.dir_hit ?? r.hit) ? "ok" : "no"}">${(r.dir_hit ?? r.hit) ? "맞음" : "틀림"}</span></div>`;
-  const byDay = {};
-  wait.forEach(r => (byDay[r.ref_date] ||= []).push(r.name));
-  $("score").innerHTML = `<div class="score-big">${box("방향", "오를지 내릴지 맞힘")}${box("추천")}${box("비추천")}</div><div class="sub">${esc(sc.rule)}</div>` +
-    (done.length ? `<div class="sc-h">채점 끝난 평가 <span class="sub">${done.length}건 · 최근 순</span></div>${done.slice(0, 8).map(row).join("")}
-      ${done.length > 8 ? `<details class="sc-more"><summary>나머지 ${done.length - 8}건 더 보기</summary>${done.slice(8).map(row).join("")}</details>` : ""}` : "") +
-    (wait.length ? `<details class="sc-more"><summary>채점 기다리는 평가 ${wait.length}건 (평가하고 3거래일 뒤 채점)</summary>
-      ${Object.entries(byDay).map(([d, ns]) => `<div class="sc-wait"><span class="d">${d5(d)}</span> ${ns.map(esc).join(" · ")}</div>`).join("")}</details>` : "");
+  const all = predictions();
+  if (!all.length) { $("score").innerHTML = `<div class="sub" style="margin:10px 0 0">아직 채점할 예측이 없어요. 예측하고 3거래일이 지나면 자동으로 채점돼요.</div>`; return; }
+  const done = all.filter(p => p.hit != null).sort((a, b) => b.from.localeCompare(a.from) || a.name.localeCompare(b.name));
+  const wait = all.filter(p => p.hit == null);
+  const hits = l => l.filter(p => p.hit).length, rate = l => l.length ? Math.round(hits(l) / l.length * 100) : null;
+  const r = rate(done), arrow = d => `<b class="${d === "오름" ? "up" : "dn"}">${d === "오름" ? "↑ 오름" : "↓ 내림"}</b>`;
+  const val = (v, t) => /^\d+$/.test(t) ? num(v) + "원" : v.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const verdict = r == null ? "아직 채점이 끝난 예측이 없어요." :
+    `동전 던지기(50%)${r > 50 ? "보다 잘 맞히고 있어요" : r < 50 ? "보다 못 맞히고 있어요" : "와 같아요"}.${done.length < 30 ? ` 다만 ${done.length}건뿐이라 실력을 말하기엔 아직 적어요.` : ""}`;
+  const small = (label, l) => `<div>${label}<b>${rate(l) == null ? "—" : rate(l) + "%"}</b>${hits(l)}/${l.length}건</div>`;
+  const brier = state.game?.summary?.brier;
+  const card = p => { const n = nowPrice(p), good = n && (p.dir === "오름" ? n.ret > 0 : n.ret < 0);
+    return `<div class="pk"><div class="pk-t"><span class="pk-n">${esc(p.name)}</span>${arrow(p.dir)}</div>
+      <div class="pk-p"><i style="width:${p.prob}%"></i></div><div class="pk-m">오를 확률 <b>${p.prob}%</b> · ${md(p.to)} 종가로 채점</div>
+      <div class="pk-m">기준 ${val(p.ref, p.ticker)}${p.basis ? " (장 시작 전 가격)" : ` (${md(p.from)} 종가)`}</div>
+      <div class="pk-m">${n ? `지금 ${val(n.v, p.ticker)} <b class="${cls(n.ret)}">${pct(n.ret, 1)}</b> · <span class="pk-g ${good ? "ok" : "no"}">${n.ret === 0 ? "그대로" : good ? "맞는 쪽" : "틀리는 쪽"}</span>` : "아직 새 가격이 없어요"}</div>
+      ${p.why ? `<div class="pk-w">${esc(p.why)}</div>` : ""}</div>`; };
+  const row = p => `<div class="sc-row"><span class="d">${md(p.from)}</span><span class="n">${esc(p.name)}</span>
+    <span class="rt ${p.dir === "오름" ? "up" : "dn"}">${p.dir === "오름" ? "↑오름" : "↓내림"}${p.prob != null ? ` · ${p.dir === "오름" ? p.prob : 100 - p.prob}%` : ""}</span><span class="${cls(p.ret)} v">${pct(p.ret, 1)}</span>
+    <span class="h ${p.hit ? "ok" : "no"}">${p.hit ? "맞음" : "틀림"}</span></div>`;
+  const live = wait.filter(p => p.src === "놀이").sort((a, b) => a.name.localeCompare(b.name)), daily = wait.filter(p => p.src === "평가");
+  $("score").innerHTML = `<div class="sc-hero"><div class="sc-num"><b>${r == null ? "—" : r + "%"}</b><span>오를지 내릴지<br>${done.length}개 중 ${hits(done)}개 맞음</span></div>
+      <div class="sc-bar"><i style="width:${r || 0}%"></i><u></u><em>동전 던지기 50%</em></div><p>${verdict}</p></div>
+    <div class="score-big sc-3">${small("맞추기 놀이", done.filter(p => p.src === "놀이"))}${small("매일 평가", done.filter(p => p.src === "평가"))}
+      <div>확률 오차 (놀이)<b>${brier == null ? "—" : brier.toFixed(3)}</b>0.25보다 낮아야 실력</div></div>
+    ${live.length ? `<div class="sc-h">지금 걸어둔 예측 <span class="sub">${live.length}개</span></div><div class="pks">${live.map(card).join("")}</div>` : ""}
+    ${daily.length ? `<div class="sc-wait">채점 기다리는 매일 평가 ${daily.length}건: ${daily.map(p => `${esc(p.name)} ${p.dir === "오름" ? "↑" : "↓"}`).join(" · ")}</div>` : ""}
+    ${done.length ? `<div class="sc-h">채점 끝난 예측 <span class="sub">최근 순 · 3거래일 동안 등락</span></div>${done.slice(0, 5).map(row).join("")}
+      ${done.length > 5 ? `<details class="sc-more"><summary>나머지 ${done.length - 5}건 더 보기</summary>${done.slice(5).map(row).join("")}</details>` : ""}` : ""}
+    <div class="mn-f" style="margin:10px 0 0">기준 가격 → 3거래일 뒤 정규장 종가로 자동 채점해요 (국내 15:30). 배당은 더하지 않아요. '지금' 가격은 몇십 분 늦을 수 있어요.</div>`;
 }
 function drawNotes() {
   const ns = [...(state.latest?.notes || [])];
@@ -894,7 +924,7 @@ function drawFlow() {
 let _rz; window.addEventListener("resize", () => { clearTimeout(_rz); _rz = setTimeout(() => { if (state.flowView === "등락률 지도") drawFlow(); }, 200); });
 function drawAll() { drawTop(); drawBoard(); drawFlow(); drawDates(); drawBrief(); drawList(); drawGuide(); drawScore(); drawNotes(); }
 (async function init() {
-  [state.latest, state.index, state.score, state.flows] = await Promise.all([getJSON("../data/latest.json"), getJSON("../data/index.json"), getJSON("../data/score.json"), getJSON("../data/flows.json")]);
+  [state.latest, state.index, state.score, state.flows, state.game] = await Promise.all([getJSON("../data/latest.json"), getJSON("../data/index.json"), getJSON("../data/score.json"), getJSON("../data/flows.json"), getJSON("../data/game.json")]);
   if (!state.latest) { document.querySelector(".wrap").innerHTML = `<section class="card"><h2>자료가 아직 없어요</h2><p class="sub">GitHub 자동 수집이 한 번 돌면 채워져요.</p></section>`; return; }
   state.date = (state.index?.briefs || []).slice(-1)[0] || null;
   const days = recentDays(7);
