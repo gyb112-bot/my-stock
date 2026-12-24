@@ -1,0 +1,129 @@
+{
+ "date": "2026-12-25",
+ "slots": {
+  "us": {
+   "slot": "us",
+   "label": "07:00 미국장",
+   "collected_at": "2026-12-25T07:42+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "나스닥",
+     "value": 25187.15,
+     "chg": 0.63,
+     "date": "2026-12-24"
+    },
+    {
+     "name": "S&P 500",
+     "value": 7430.93,
+     "chg": 0.71,
+     "date": "2026-12-24"
+    },
+    {
+     "name": "다우존스",
+     "value": 50539.15,
+     "chg": 0.86,
+     "date": "2026-12-24"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1332.98,
+     "chg": -0.25,
+     "date": "2026-12-24"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "뉴욕증시, ‘산타 랠리’ 첫날 일제히 상승… 반도체주는 약세",
+     "source": "Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWljQVpHUWd2bFlHZkF3R1J5TXM4aFN2d1JvZXFDMGJXdzJ0OVpxbDNGZjQ0dVJDYkMtNWV6OTlOTUJEdHB5UnU5d29pM0RZcngydnRGbWd6bG1DUU1SRGo0bXNobl9WanlOMGc0SnkzbHQxS2RKa1JyaGRWaEFZMktQTFI4NndwRFVBcmtSNDNDWHAxUDNMd2RpUk4tUdIBsgFBVV95cUxQbFBWa3hvS0ZDaTJXWFc3anVjdE1PNGtXQ0xCVlFVM01TN2dGNUU4T2VyREpVbnFQWmxtUGswYWdCV19sQUJCQllFZ3N0UmZaWE9fSGFXSHdCLVlPYU5GUVBNVXdyaUJBWjRHSGlSQktVZlozLUtQdTloOUQyV2pySlJ2RlV4dTR3Z0RVRVlZSURmNHRHZ0Z4VkplSThJMkhqcGcwNnFsWHB3NXU1NEF4d1Bn?oc=5",
+     "time": "2026-12-25T07:28+09:00"
+    },
+    {
+     "title": "'산타랠리' 기대감 커진 美 증시…반도체주는 나홀로 약세 [뉴욕증시 브리핑]",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9seTJrYXdmMEhWQUstLW81LW1yWWRrUVJZdXB5c0RFbzM0NW9jd0VHVnk3ZTJldmZxeFROM01RX0g3dnBEZGJkc3RVc0tOTTFLZk05enFnbkFJUQ?oc=5",
+     "time": "2026-12-25T07:22+09:00"
+    },
+    {
+     "title": "‘산타 랠리’ 기대감에 뉴욕증시 상승 마감…반도체는 제외",
+     "source": "월요신문",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rYnlvR2lsN19nanpWXzl6d3V3cFlPeGdtODBPdjJudkM1cC1QVTFlMVpWNm5KdkdZZEVYSzdVZmRJNWJkXzZBWERfRFFXb3Vpei1oMU9kY0tSNkg4UHktak1PX0h2cnNrRGc?oc=5",
+     "time": "2026-12-25T07:20+09:00"
+    },
+    {
+     "title": "배스앤바디웍스 뉴욕증시서 하락 마감 목표가 하향 조정",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA4YTdndHZCZE9EUzJDVEdIUEhsOERMLXRFd2M2SUhxLU1QMWtnWGlqRnJLelZELXEwbDd2UG5fUWdZWmJ3cGRCemtSOA?oc=5",
+     "time": "2026-12-25T07:17+09:00"
+    },
+    {
+     "title": "미중 휴전 연장에 뉴욕증시 웃었다…반도체주는 수출 규제에 발목",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0ZC1RcnAzN1pJRzZxVHU0QWZUWlZ2eFVoUURENHN5TV95VjN0bS03T0ZqRjc1alZhb2ZNajQyTnZnVHR3WjFmSTY5ZEtrbmRNVGhCUl9ZSWQwYXlYb2VjQ1BrOGIwWFR1ckZpVFo1aUdJYjjSAXdBVV95cUxPTlhOd1FkdnhGcmM1U3JMSDlsYmZlUTJGODlKLVV4QlhaMEM0QW5pVzFDLUVFYXRBT2ZUWThQaG9LQ3RNMGU2VzMwOXh1YUhVOUFmaDlUS1VnU3ZsU0FxNXloTnA3Z3hxQjdEUzN6eV9vNzF2RHhlaw?oc=5",
+     "time": "2026-12-25T07:08+09:00"
+    },
+    {
+     "title": "느낌이 쎄합니다..미국 증시 조정을 대비하세요",
+     "source": "연합인포맥스",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCUTdTMXBHQmlnWldiMmpmbDZvSDZfcUIzVTJZblNTZU54UVpkR0VWNzBibTQ4ZTBlNko0bzlDT28tLVRick1OMVhqUGxoVWtRa3Rhc3h6LXo5bkdFNGd6VGJnWGEzWWh5Z1c3dFZIMzPSAXRBVV95cUxNZ213U3hxLWIxazVGR1VIMkRQNTdUeF8xM3JsYnpqTUZMLWN1djVQU3l1RnowWm9LS1FFdklXRHhvYklXUWlBX3BNQWFBdzBXNU9lTjBXOG5VS1BrUUZFOWNlc3VVbEtZM183QTVfSTM2N3FqQQ?oc=5",
+     "time": "2026-12-25T07:04+09:00"
+    },
+    {
+     "title": "산타랠리 첫날 뉴욕증시 동반 상승…반도체는 약세",
+     "source": "뉴시안",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4YnFkcTFHMWpfSVhXenBFYUQxcEdGWkNmTzJVaVNCQXJBQkJJSk5EVGNYWEx4MmRKZTBBWXZRbHJXa3hnQWx3eXQzR2djdlhaMktCOW1oNHBEVG1ab2c4WHpRNlFaTUhUYVFSRA?oc=5",
+     "time": "2026-12-25T07:04+09:00"
+    },
+    {
+     "title": "뉴욕 증시 3대 지수 상승 마감...'산타 랠리' 시작",
+     "source": "YTN",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhUWxVcFp3TjI2MzFXekJMY3pLX1NOanZXR0c3UFhuaWZRVHp1WmhlQWNOYWdOZ2JEUk52UG9KUGRnRENDQXlqcUJkaTkyYjlvR0FsbXdDRnhhODE4THc?oc=5",
+     "time": "2026-12-25T06:45+09:00"
+    },
+    {
+     "title": "[뉴욕증시] 기술주 강세에 나스닥 0.63% 상승…‘산타클로스 랠리’ 시동",
+     "source": "글로벌이코노믹",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLU85clRtWkRlM3BFVVJrZHcxOEp3cFo1UHUwaXB6VFVTQlNSNC1SRHBUNTgycWNFdUlGaTZDSG8zV1RxQ05OcHZSYVI2bW5kVXN3VHJLMXVnckhrSXhZblM0TW9wZkd4SU9XMVVPMzRLQzZLYU1PeHFRVlhZci1YdE5B?oc=5",
+     "time": "2026-12-25T06:45+09:00"
+    },
+    {
+     "title": "어도비, 뉴욕 증시서 2.07% 상승 마감",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8ycWlJQ1haaGsxYkRzN3hVRHBwR0Y1eHBlTjRSQkVnOEpxbUVjanhmSi1YblVQTmZuRHhuaWhxbjRQQ2o1WWlOVk1Xaw?oc=5",
+     "time": "2026-12-25T06:40+09:00"
+    },
+    {
+     "title": "산타랠리 문턱서 美증시 한주간 반도체만 뒷걸음",
+     "source": "연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BN2pEWXl0U21mMVBqdTFTYWdKZzBpMkhQbF9BX3BLb1I1amxGaXB5bFpPb2RPbkduM1BFalBJYTMxR1RJQ1JuWE41QkxCMnowa0J2NkRRT3NWZVnSAWBBVV95cUxOWDN1NGs2akhBSWFjWl9RQ2VMdkVhTGJQekx6a1NqbWFsd0w2UGg0RFJXRkdaRjJJWnU2S3NOVUFwNzVIbzNJOUFpX2JFc2tLSUVLMUZRWTdnQ1dZOEFRcUQ?oc=5",
+     "time": "2026-12-25T06:25+09:00"
+    },
+    {
+     "title": "뉴욕증시, 성탄절 앞두고 동반 상승…나스닥 2만 5,187선 마감",
+     "source": "제민일보",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LR1NGMWl0YjRXN2ZQZFU5dy1rZ0hIN21mQ3plUnAyYWNZWTh4UHNLZk9CZDJoVHEyd01PUzZSekhpeEY5alJuY0MtODc5RFF6b09RQk1DampmSENYeVlsRDVBd29qRXc?oc=5",
+     "time": "2026-12-25T06:15+09:00"
+    },
+    {
+     "title": "뉴욕증시, 산타 랠리 기대에 상승 마감⋯나스닥 0.6%↑",
+     "source": "이투데이",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JNmlTNmh2VkhnZkQySEZNdWpLMHNiOFI1OERNR0xsVko2QXpmY1I4cHU0OFROZlcwUWMtMk9EaTh3dnhJYVlmbG9xZGs1NXpGRW9UcA?oc=5",
+     "time": "2026-12-25T06:11+09:00"
+    },
+    {
+     "title": "[밤사이 외신] 비트코인 5만 달러 앞 멈칫…오늘 12조 옵션 만기",
+     "source": "코인리더스",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1nRWtRNkluU0k2QkhfY1ZFSzI0LXIwbFVJTjA2X2t0TGJWbVAtMGhEZkQweFFiUk5feEhkU2lDUU5IclduN1hBbEdR?oc=5",
+     "time": "2026-12-25T06:03+09:00"
+    },
+    {
+     "title": "[1225주요일정] 국내·홍콩·대만·영국·프랑스·독일·미국 증시 휴장",
+     "source": "인포스탁데일리",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55R29WV1FlZnlqVzdwbEtrcFJ2VUtHcmt0TmpidGJvQkpfNnlRcndGY21yV1ZCeVJ6NjF6NzlQWU1RYWlTRVViM0tfMmtCUTBGVnFFTE5RNVNacllNeEFKQXIwSU5hT21sWkpDQ1Q3aEo2V1ktLXc?oc=5",
+     "time": "2026-12-25T06:00+09:00"
+    }
+   ]
+  }
+ }
+}
