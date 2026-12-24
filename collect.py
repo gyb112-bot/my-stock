@@ -36,6 +36,7 @@ import numpy as np
 import pandas as pd
 import requests
 
+import auto
 import closes
 import game
 from sectors import ABOUT, SECTORS, US_DOMAINS
@@ -648,6 +649,11 @@ def main(argv):
     rec = collect_slot(s)
     print(f"{rec['label']} 자료 저장 · 뉴스 {len(rec['headlines'])}건 · 안내 {rec['notes']}")
     score_evals()
+    if s == "mid":
+        try:
+            auto.run(save=True)
+        except Exception as e:
+            print("확신 예측 실패:", type(e).__name__, e)
     try:
         game.score()
     except Exception as e:

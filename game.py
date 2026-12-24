@@ -26,7 +26,13 @@ def score():
         except Exception as e:
             print(f"맞추기 놀이: {p['name']} 시세를 못 받아서 나중에 채점해요 ({type(e).__name__})")
             continue
-        t, b = pd.Timestamp(p["target_date"]), pd.Timestamp(p["ref_date"])
+        b = pd.Timestamp(p["ref_date"])
+        if not p.get("target_date"):          # 확신 예측: 예측한 날을 포함해 n번째 정규장 종가
+            after = df.index[df.index >= b]
+            if len(after) < p["nth_close"] or after[0] != b or not closes.finished(after[p["nth_close"] - 1], tz):
+                continue
+            p["target_date"] = after[p["nth_close"] - 1].strftime("%Y-%m-%d")
+        t = pd.Timestamp(p["target_date"])
         if t not in df.index or b not in df.index or not closes.finished(t, tz):
             continue
         p["price"] = round(float(df.Close[t]), 2)
