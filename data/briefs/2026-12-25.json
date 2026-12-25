@@ -128,7 +128,7 @@
   "mid": {
    "slot": "mid",
    "label": "장중 한국장",
-   "collected_at": "2026-12-25T12:53+09:00",
+   "collected_at": "2026-12-25T13:35+09:00",
    "notes": [],
    "indices": [
     {
@@ -149,12 +149,18 @@
     },
     {
      "name": "달러 환율",
-     "value": 1334.08,
-     "chg": -0.16,
+     "value": 1333.02,
+     "chg": -0.24,
      "date": "2026-12-25"
     }
    ],
    "headlines": [
+    {
+     "title": "외국인 日 주식 순매수 13년 만에 최대…‘아베노믹스’ 이후 최고｜Global Money Club",
+     "source": "중앙일보",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Qbk1lNVlxWm0yOTE2amplLWYxdmlpNEplZ0U0ZVNPS1lxeGQxSnQ3ZDFKcFdMSXo5UXo5djYzd0dVMFB2c011VFIwMy0tclJLWXc0VzVvRmlvVlk?oc=5",
+     "time": "2026-12-25T12:52+09:00"
+    },
     {
      "title": "삼성전자·SK하이닉스 외국인 1.1조 팔 때 기관 2.3조 샀다…반등 신호일까",
      "source": "데일리25",
