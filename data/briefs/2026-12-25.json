@@ -128,7 +128,7 @@
   "mid": {
    "slot": "mid",
    "label": "장중 한국장",
-   "collected_at": "2026-12-25T11:02+09:00",
+   "collected_at": "2026-12-25T11:31+09:00",
    "notes": [],
    "indices": [
     {
@@ -149,12 +149,18 @@
     },
     {
      "name": "달러 환율",
-     "value": 1333.06,
+     "value": 1333.04,
      "chg": -0.24,
      "date": "2026-12-25"
     }
    ],
    "headlines": [
+    {
+     "title": "삼성전자·SK하이닉스 외국인 1.1조 팔 때 기관 2.3조 샀다…반등 신호일까",
+     "source": "데일리25",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0MzBSSHNxVWttSC1kOWZEMFlzZ0V6cnV3U2k2NzdOQWhBZkVuejNaWXd1aENhbXF4aEx6S3R4RVNMQlJLX3FWQUZ6bUtiRjA2UEw1SkJLTS1GdDRSX2hxRDJsbjYtWUJOTFhVVm1R?oc=5",
+     "time": "2026-12-25T10:00+09:00"
+    },
     {
      "title": "코스피 5246.43 이틀째 상승…기관 1.5조 순매수, 장중 오름폭은 반납",
      "source": "ISSUE ON (이슈온)",
