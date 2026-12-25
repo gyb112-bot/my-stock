@@ -128,7 +128,7 @@
   "mid": {
    "slot": "mid",
    "label": "장중 한국장",
-   "collected_at": "2026-12-25T10:00+09:00",
+   "collected_at": "2026-12-25T10:46+09:00",
    "notes": [],
    "indices": [
     {
@@ -149,7 +149,7 @@
     },
     {
      "name": "달러 환율",
-     "value": 1333.02,
+     "value": 1333.06,
      "chg": -0.24,
      "date": "2026-12-25"
     }
@@ -202,18 +202,6 @@
      "source": "https://www.standingout.kr/",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCYV9xdm5ZcXlubTVCck1vSUFheXY4SjM5TENPX2UwVjVEZUNuY3c2ZldPb1BaLTRQQm9MUTREZkxWWWExRm55MnFSM0hNZkVHdng0YTEzOFNxelNmUTBPanNQU0ZjX0tlOEZn?oc=5",
      "time": "2026-12-24T16:50+09:00"
-    },
-    {
-     "title": "'낯선 사람들의 불친절'에 코스피 출렁…급락도 급등도 외인과 함께",
-     "source": "한국경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wUkd4eGZ0am9mSTl4R2pMQzJKZkk4MmhOYnk0TjZ2QmJsTy1xaXBZcHVsUW8xZ3NSSmxJcHZ0elJVanM1M1plTHNhQmNHVVdKSDQxbFJ0eUk4UQ?oc=5",
-     "time": "2026-12-24T16:33+09:00"
-    },
-    {
-     "title": "기관 순매수 코스피↑, 코스닥은↓",
-     "source": "KB Think",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIOU0weUcxUzYweVFvbWNFa04zX1Uzc0VrWkYwQjVRMUhHbGFHcTdKcGxJSnNzSzBNYTd1VmF3eHEtSHJpbkhUTEFVTV9mRGhVNC1NNmtTS21qSlBoRnJ5VGJmdEZpZkIzX1RlTA?oc=5",
-     "time": "2026-12-24T16:03+09:00"
     }
    ],
    "strong_sectors": [
