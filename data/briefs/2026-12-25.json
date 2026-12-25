@@ -128,7 +128,7 @@
   "mid": {
    "slot": "mid",
    "label": "장중 한국장",
-   "collected_at": "2026-12-25T13:35+09:00",
+   "collected_at": "2026-12-25T13:57+09:00",
    "notes": [],
    "indices": [
     {
@@ -149,7 +149,7 @@
     },
     {
      "name": "달러 환율",
-     "value": 1333.02,
+     "value": 1333.03,
      "chg": -0.24,
      "date": "2026-12-25"
     }
@@ -184,12 +184,6 @@
      "source": "블루밍비트",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBneTRzeWtDZTEyT2NHLXlyckxXdHhCTkF3bXpCRk5FYzFJWkhZTEdYbV8zbVc5cFoxdlB4MHNJekVoNHVhQTdQMGFUTjFpMkJL?oc=5",
      "time": "2026-12-24T20:32+09:00"
-    },
-    {
-     "title": "SK하이닉스·삼성전자 또 3,000억 던진 외국인! 오늘의 양매수 TOP 10 종목 (12.24)",
-     "source": "네이버 프리미엄콘텐츠",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRmpFMWg5OFYzZVBqTzVXQkZTZ2FQbGZYS3R0cHVDSXc2cEZwSUZHUDFlS0JSdTkxcVpqTGlQTy1RV19wbkhCNDNzMXhnd0NpaDA3OEZSTlpsMW0xNUxaWXp1MEJYMjhHVVQ4anJzZlMtbjI1SXFqZVhvOEgxWjhLUjBxa0pwTmkyclE?oc=5",
-     "time": "2026-12-24T19:36+09:00"
     }
    ],
    "strong_sectors": [
