@@ -1,0 +1,129 @@
+{
+ "date": "2026-12-26",
+ "slots": {
+  "us": {
+   "slot": "us",
+   "label": "07:00 미국장",
+   "collected_at": "2026-12-26T07:39+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "나스닥",
+     "value": 25187.15,
+     "chg": 0.63,
+     "date": "2026-12-24"
+    },
+    {
+     "name": "S&P 500",
+     "value": 7430.93,
+     "chg": 0.71,
+     "date": "2026-12-24"
+    },
+    {
+     "name": "다우존스",
+     "value": 50539.15,
+     "chg": 0.86,
+     "date": "2026-12-24"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1332.78,
+     "chg": -0.26,
+     "date": "2026-12-25"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "할리버튼 뉴욕 증시 상승 마감 31달러선 회복",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vSnd2M3pXZm1qXzBtdFRyQmFYLWkxM0lzcTUzSzlDbWs2TFB3Yy02R3dGQVBLVEtpS2NyQWdEaWhlWWJhZ1RmZ2N0TQ?oc=5",
+     "time": "2026-12-26T07:09+09:00"
+    },
+    {
+     "title": "인튜이트 뉴욕 증시서 1.94% 상승 마감",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52eUFLWEZZM2V2VXkySW8zUll2bEFuTzA5QzA0Z25DcmlfSlFkY0FIcnhWR3lXMmNvcmZxX3ZGbkhUOXVyYWticzRvSQ?oc=5",
+     "time": "2026-12-26T06:49+09:00"
+    },
+    {
+     "title": "[서울데이터랩]미국 증시, 성탄 전 거래일 일제히 상승 마감…반도체는 차별화",
+     "source": "서울신문",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56M25jUlBvWFhELUlPaDJRLXk2QnNKcm55anh1RUw3aFltcnAtQzB6S290cXo5V2dISWN6ZWEzVlpkVTdWSUIwRHBWaEJwVlRxLUd6NzBaRGpmU3hmdVpRbnVudEhYRGpKbldQaWVPM3BtT1l4Zzg3NW53?oc=5",
+     "time": "2026-12-26T06:28+09:00"
+    },
+    {
+     "title": "태피스트리 뉴욕 증시서 5.79% 상승 마감",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VbHhEbVhZQVh4ZUtlTjBMVUlzc3dUUmE3b2l6QmZ6YzRTdkJYRjRnUWE2bUMzandDd1M2WDlZa1VEcWJfV2pJVUpuVQ?oc=5",
+     "time": "2026-12-26T06:07+09:00"
+    },
+    {
+     "title": "[밤사이 외신] 비트코인 성탄 반등에도…외신은 ‘얇은 장’을 봤다",
+     "source": "코인리더스",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5mck1jYm52Wl91VE9naFdpTHl3cWl5bmhRNTFsMS1IUnc4MVRzLVRWcGFDcFNvRHBaWG1Hd1lRWnpOQjhIQ2EtT1Jn?oc=5",
+     "time": "2026-12-26T06:04+09:00"
+    },
+    {
+     "title": "삼성전자·SK하이닉스 주주들 긴장…美 산타랠리에도 반도체주 하락, 월요일은",
+     "source": "데일리25",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MaXNLalNvSHFwbWxUMWM5R1ZMU3pSdURhVDd0NTN6Qm5nOWVPMmN5dHlxeUVXMzhsY2l3WWpLamRIR1pjRlV0SHRCaXNVcFBjQWx1dDcxaTBQNkZmbmNrZ3dlMjdidHZ1Z0FkOE53?oc=5",
+     "time": "2026-12-26T01:20+09:00"
+    },
+    {
+     "title": "미국 주식 20% 올라도 손해라고?…서학개미 덮친 환율 복병",
+     "source": "경북매일",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52c01wNHlZcGw1VGpWQXVlbHlUUEd1NElZb3FwQW1PZS1CVnBJNGd4VnNPQnhLblF5dzEyNnFEdW1Dc1IwclJTZHQ1SVFnNVA5T0pVdmpnSmZqQQ?oc=5",
+     "time": "2026-12-25T22:58+09:00"
+    },
+    {
+     "title": "[2027년 미국주식 투자전략] 세상이 멈추면 비로소 가치가 드러나는 필수 기술 기업 7선",
+     "source": "네이버 프리미엄콘텐츠",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeXNqUTd0Um9lZ1I0MGNWOEYwTUxpaGVtakc3VnFYdkluOHNZczducUliQ0hfYjdsb09jQVZISlQ2NmZwU1ctbHE1aWxzZ3MxLU5ZVV9rOEFvdjZwOTV6WjNPRV9LRTFiS1J1b0F3YWhMSlVmQ1RsSE43Z1pYeVlRZmlpZEpBTG1Bb3FSOWFrRmRLdw?oc=5",
+     "time": "2026-12-25T22:03+09:00"
+    },
+    {
+     "title": "메드트로닉, 연말 증시서 반등…수술로봇 사업 확장에 관심",
+     "source": "제민일보",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVWVZfSXpiVUdMM29WWGtiRHJzc3k5TzVzcWFlT3lockk0Sl9fUzFVYzlYSG5CMG55bG9NY0Ric3VoZ0lwVThTSjl2SzZTRUlsVDZFOE55WUhpSHk5TlVFYWJiUWM3VUk?oc=5",
+     "time": "2026-12-25T20:18+09:00"
+    },
+    {
+     "title": "＂3일 뒤면 늦는다＂…서학개미, 미국 주식 세금 110만원 아끼려면",
+     "source": "한국경제TV",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ucmdtSkVrZXp0bjRrVThLTXZ0LUt5MTQxUi16REJzbmY1SFVENlN0OVh3TlJJQjhvZWZ0Vm9CVVhDSzFtYUxELS1sV1FDZWd1SVJZbFpHdDNLemg5eTAtTzFjSzktU0RhMXFZbkYyeUZPYUpnSFAw?oc=5",
+     "time": "2026-12-25T20:14+09:00"
+    },
+    {
+     "title": "\"미국 주식 20% 올라도 본전 못 찾는다?\"…서학개미들에 날아온 1230원의 경고 [머니 시그널]",
+     "source": "파이낸셜뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaYjJTYU1QekNDMFY2SWlUd01OTlBkZVc1R1lfdkREOHlpTU9SUXh6d0xSdTJvSkNHX3lsRFRma0hBaEpGWDFPZ3Z2SXkzN3RscUM4Vld3YU1mdw?oc=5",
+     "time": "2026-12-25T18:13+09:00"
+    },
+    {
+     "title": "나스닥도 엔비디아도 올랐는데, 반도체지수는 왜 내렸나",
+     "source": "얼리어답터뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1NUC0xZTREeGxEUklhUGotaFJQUzRIWmg2d05EZTlEdVlFaUw4Q3g5ZEE0VHZTWDVPV0hqYmhielRkVFhfLUE4aEJn?oc=5",
+     "time": "2026-12-25T18:00+09:00"
+    },
+    {
+     "title": "다우 5만539·S&P500 7,430 동반 상승…미·중 무역휴전 6개월 연장에 성탄절 산타랠리 시동",
+     "source": "https://www.newscenterkorea.com/",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tNVlMdGNzTThXWGxZZTVsS0NQUVpqQm9ra2FiYW9mVmJlcXA0eS1UZGFZQmg0TlFKTENmWnVvTU8zYjYyUkljS2Q5b2Z2aDl0V0xLUkMxYzNMSHotX3lZQ3R5Qy0yb0hfZ2dzdWlwR0RRUQ?oc=5",
+     "time": "2026-12-25T15:48+09:00"
+    },
+    {
+     "title": "미중 '관세 휴전' 6개월 연장에 뉴욕증시 상승…다우 5만500선 마감",
+     "source": "콕스뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VRVFFVW9wTmplSUpiNHdlb0NELXNleGR1am9HbHo5NFEzaGYzTlotc3JGcjJzeklCWlZqR01wLUpENjBBaUt3R3BxZV9TeTE0UVR1TFFOWC1jYlh6dmZ1Rnpnd1dCRE9rR0E?oc=5",
+     "time": "2026-12-25T15:20+09:00"
+    },
+    {
+     "title": "\"미국 주식만 담는 건 바람직하지 않다\"…전문가의 중장기 투자 전망",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wakRlNDFKTF9SM1hzSFd2R1AzVi02bEFHZXY3aG11b21GX183SWY0ZmdDdi1HSGR6RzFRN20zWlRaLTY0QnVsZmVhb3M5SVM3SHFsaW56Z0RrM2twNFVEa9IBeEFVX3lxTFBsdkxJbEZqYWxWdnpweGdvUlFHUGtUbi1xdXFBVG9RVlBaWlVoa1NBYi1BNWc4QVpHT3BqNmNmQmxHOWtSVzVfYkhRVzE0STdXMG9UeW1USXVocXRlNXUtbThRMWNJYU03ZWVWTlpCYzdpcEMzMWtEQg?oc=5",
+     "time": "2026-12-25T15:04+09:00"
+    }
+   ]
+  }
+ }
+}
