@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-28",
+ "slots": {
+  "us": {
+   "slot": "us",
+   "label": "07:00 미국장",
+   "collected_at": "2026-12-28T07:35+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "나스닥",
+     "value": 25187.15,
+     "chg": 0.63,
+     "date": "2026-12-24"
+    },
+    {
+     "name": "S&P 500",
+     "value": 7430.93,
+     "chg": 0.71,
+     "date": "2026-12-24"
+    },
+    {
+     "name": "다우존스",
+     "value": 50539.15,
+     "chg": 0.86,
+     "date": "2026-12-24"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1332.78,
+     "chg": -0.26,
+     "date": "2026-12-27"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "올해 마지막 3거래일…美 금리·반도체 규제에 쏠린 눈 [주간 증시 전망]",
+     "source": "서울경제",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00VFRiTVFsZTVSWXd6UG9LRG5aRldwUmZCTnNwNnJKYzMxY3RpV1lvQ0tmMzgwVzNnM3BFdHhKTWhLOGlnV3kzd0Y3YjROZ2VSOGfSAVNBVV95cUxPQ1phNkpxZXRHUkpSYzFUNWl0dzYtNXJZbzZBRXV2dHBfX1pyQTNFcDFVV1lnQWtXVkViSm5FNlJOQUdlM0lndkVvZk1aX01kTGpHYw?oc=5",
+     "time": "2026-12-28T06:15+09:00"
+    },
+    {
+     "title": "연말 휴가로 거래 한산…FOMC 의사록 발표 속 산타 랠리 이어지나[이번주 美 증시는]",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10ZlZzZjVPZTJnS1pYbmxqRkZMMzFWeWRHdXlrSlNQQ1F3QWpwZU9QV1VVcTNSMlQ2WEtqVjJ6TTZPZnFNbmp4aXJkR2ZaeEFoX1o0b3kzUENjQ1FKbmZPVE5XaGx0eThP0gFuQVVfeXFMUFEza3RWV1hLc3pTOElXNnRyNWxNWElkUXpjX3ZNa0Q1aGFMX3g3T3JTTVg5U0RMUjdyOHZ6SHZGTXFNYlhwSU95bXFYeVlkVmM5cTlKajhlb2tLWHJISkx0YWNpdkVtcDJ4QWwwUXc?oc=5",
+     "time": "2026-12-28T05:35+09:00"
+    },
+    {
+     "title": "비트코인 1만 달러 하락 전망 유지…미국 증시 장기 약세 가능성도",
+     "source": "토큰포스트",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lRFYxSWdKNi0wLUdTNGJIcmFnQm9mR213WkRnTDJRUU9xSE1LZ2R2SlNFUzM0WGkxUzFVcGNCOVZhUzNKMEh3MW40Nms2ZC1vOWNsY2M4RUxIZUE4U2E4S9IBZkFVX3lxTFB6RkcwVy1mMDZvY2dOVUlDbFFoMEdVTVB0X1p3QVlpYUcxUG9qSlpWZFNNTFB1YzQ4LWZUWnk1ZzU3XzRsQUY2M1RUYzB5Q1ZiZkFVd3J1WTlTQVJVeThmZExqWlRFUQ?oc=5",
+     "time": "2026-12-28T04:38+09:00"
+    },
+    {
+     "title": "美 추가 인상론에 글로벌 머니무브…유럽으로 몰린다",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcjNuUG5XZmkwanNxVGZ5OFh4WFZLbFJlS2drV1lrZTQ2RE52TVI5RXMtZENRb1dOMk5zbTVpdzlUQ01rRHBsQml6Vklpa19jRHpLUEd1aU1EdmY2REZVRm1UbGpqWkNVQnExN1l2MEVoVWpwbUZGT0RkVmVSdW92Qw?oc=5",
+     "time": "2026-12-28T04:00+09:00"
+    },
+    {
+     "title": "[증시 PICK] 미국에선 166만원인데 한국에선 117만원…SK하이닉스 주가 왜 이렇게 다를까",
+     "source": "데일리25",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JUHo2RGI4REVxb3RRUDVRQlFqYkZVZ3RocHNYRmpFTW9fT1FQUktZdGpnUFRIbkxJUmRycGhjcWQzd0ZvMkEzZU1fRHp3MUw3RVo3WTNTaEY5ZjRvMHFnaHhMeVRoTmpEcmlQX0xB?oc=5",
+     "time": "2026-12-28T03:40+09:00"
+    },
+    {
+     "title": "美 가치주, 성장주 26%P 앞섰다…닷컴버블 이후 최대 격차 [월가 업&다운]",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53WHp4ZzZHVHFhTjUwUmZyZk03eS0zU3IybDRWUE9sbVlmcDFBenEybHZmeHF6ZUp4N0RVYnc2cHBjUTgxMFFZQWo4R1RJVHJobjNhZmtYN3JLUQ?oc=5",
+     "time": "2026-12-28T00:40+09:00"
+    },
+    {
+     "title": "하버드 연구, 미국 증시 전체 버블 위험은 낮아",
+     "source": "데일리바이트",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTW5acGxHYUQ4MlhfNWV0bHlHSENYMEt3X3k0amlGcWdURTkyYVUxY3pVN0NZTDVWMnFRQTN2M3M3UGFDOVZNU1BFbGlaMTlBaDUyX2VCRlRkUEVqdlFjMGo0ZE9xNWc1NHhld3VUVWFPTWhPMjh3ZWt4dUtRT3ZIM21nLXZGMTNyNkxNc0tHRnlpeDZTTTE3Mw?oc=5",
+     "time": "2026-12-27T22:15+09:00"
+    },
+    {
+     "title": "미국 10년물 국채금리 5.04%, 물가 기대만 오른 걸까요?",
+     "source": "네이버 프리미엄콘텐츠",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNy1PUVJtVm90bThxUkowSDVEeW5Ld09kcFNIQzdHMXM0eDgyMnFMWjZtSXpNWmM3OENJUGlCZUJpWmZNSXBBTVJodEJmbTFzR29SSEZqek9RS05JSG1ua21scEQ3SW9OVk9JaWJQbFFKLU5BRGtxWEZsSDZzR015XzJFaVRoZHBRMXhFcWhoRlE?oc=5",
+     "time": "2026-12-27T21:32+09:00"
+    },
+    {
+     "title": "[서학개미 레이더] 비트코인 5만 달러 코앞…이더리움도 1,600달러 눈앞",
+     "source": "코인리더스",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9zbXhDd1NaTFZlV3gwT3VMSHhIVWRCaU0xSlVHcjAwLVdXT2VleXI0cW9kX1prUmJiTks4NHlEOUp4eXZQOUhyb29B?oc=5",
+     "time": "2026-12-27T20:46+09:00"
+    },
+    {
+     "title": "\"내년 美 소비 줄고 증시 출렁인다…AI 거품 꺼지면 韓 반도체도 '휘청'\"",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MQXRCN2ZITFNPb3EzcldOYl9ZejdSUzZQbldXLU9CaXZ1bkpwdFphLUViTV9KTl9tT0lrbEplTUU0cDN4OFZzekdxa1p4WlJmMVVTT21zY2tUZUV1YkFqN9IBeEFVX3lxTFBWVVpNQzlvNVdrakNyU3ZoREgtUFN0MmN1Njc1Ung4NXpZM2UwRzR1bi16UXliS29LaThmNnc1b18xMEZ0dTdCOHRUWV9TUHp3U05vc3BQTXppd1gtSXQ3UFA2d3pmMzE4VVcwWEE4MXNaS2VPS216dQ?oc=5",
+     "time": "2026-12-27T20:38+09:00"
+    },
+    {
+     "title": "[3분증시] 뉴욕증시, 우량주 강세 속 혼조 마감",
+     "source": "연합뉴스TV",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUY1FhT3ZPUV82azVzWEh2bzZxRUxQSW5uMTBZZUVnWEVoTTVxeW90cmJVcVVQUUVYRE5COU5id0tfaWdBZVc2TEI0WUVCQmtOcVVJLQ?oc=5",
+     "time": "2026-12-27T15:57+09:00"
+    },
+    {
+     "title": "[3분증시] 뉴욕증시, 저가 매수세 유입 속 혼조 마감",
+     "source": "연합뉴스TV",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yVmNrZWplbkZhZEtfcUVPVU9VN3dILWpZcXJON2VRNS02LXBNZUJPSVRiQ0VBVUdlRFp0UjJDNmZ1eGJYMVFvQ3VscVBxcTdhY01Zdg?oc=5",
+     "time": "2026-12-27T15:54+09:00"
+    }
+   ]
+  }
+ }
+}
