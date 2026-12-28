@@ -106,6 +106,264 @@
      "time": "2026-12-27T15:54+09:00"
     }
    ]
+  },
+  "mid": {
+   "slot": "mid",
+   "label": "장중 한국장",
+   "collected_at": "2026-12-28T10:06+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5234.55,
+     "chg": -0.23,
+     "date": "2026-12-28",
+     "src": "네이버",
+     "status": "OPEN"
+    },
+    {
+     "name": "코스닥",
+     "value": 742.83,
+     "chg": 0.76,
+     "date": "2026-12-28",
+     "src": "네이버",
+     "status": "OPEN"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1335.94,
+     "chg": -0.02,
+     "date": "2026-12-28"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "[개장시황] 외국인·기관 '팔자'에 코스피 1.4%↓…코스닥도 약세",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qcFd3U3hvREhmSDJ3R3ZucGpTMHlaWC1DeDdsaEhKT3JkNjJUbm9JVmxneHJsZVZZNnpFQ295Y255Vy1Nb2ozVFh6cERJdk93c29PYWZTZEFCRUE1?oc=5",
+     "time": "2026-12-28T09:34+09:00"
+    },
+    {
+     "title": "외국인 올해 코스피에서 232조원 ‘팔자’...외국인이 판 종목, 개인이 그대로 샀다",
+     "source": "Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaDBIcG45a2hWczdWdjV3cWxDc1ZVRVcteWJoVEp2eEtJMmNkZDdXRlZ1U0FFZHJfMjNlZHJpbEZ4TVZSWGhFYkMxRWJUTzRBUzJVall4clNuSVRVVktHVUJEdUxDamM5ZUdIWWVTY21HU3FjdDFYVGpZeUh0cjlLZXhNZjZFeHU40gGcAUFVX3lxTE5QQmVuelJpbnUwaS0xM0YzOWJqajV0MmZ2MWd4LW8tdEFxYy1hLW96alJtcDVkX2t2YlItMmRxX013SGNaMEM4MDMwazRLNGJYQjMzTFZWak9VM3k1UnJ2Rnl4eW52cThYM2dmcGh0Q2pVVFBDcFphejlIU1dpdnF2elJiN2xNS2RMUzlYOWw3ekVFV2VyNThnNGcydA?oc=5",
+     "time": "2026-12-28T08:33+09:00"
+    },
+    {
+     "title": "코스피 내년말 목표치 9000→7500 하향…외인 순매수가 관건-현대차",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MVUpBVnQzc1RBTHctdjRsZDBlN2h2RVJFaGozTDRmTVVHZGZkZUNnQ1JTSmcyYjI1cUNZUkc5V0RjQ25GaFk3bTNmVjNiZ2piRDZUSTBRUEctaDhvUXlaNktfc3o1d1Iy0gFuQVVfeXFMTUNreVRtQ0NKLXBNdWtDQ25QTlBuSXY2bFlBTkh4dHJnMWZRZ3JQaHFRel9MSzRfRlhiODFjZ05pcy1kMklpTk9taFN5VDNsMXhkc3ZzZllwLUc2X0pILWRRMXlyZDJfQktIeUR3bmc?oc=5",
+     "time": "2026-12-28T08:30+09:00"
+    },
+    {
+     "title": "외국인 팔자 지속…이달 삼전닉스 던지고 꽂힌 종목은",
+     "source": "MTN 머니투데이방송",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40OTdHbHZ0V05RdWVLbDFWcHh2U19BNGRKYkJPUFl0YndSc1ZfYnViOHdCUzB5QzRuMENvemE5WnRORTU4a2Y2VW5wWG9MRDdEbUkzS3NvU2d2V3o0Vnpj?oc=5",
+     "time": "2026-12-28T06:00+09:00"
+    }
+   ],
+   "strong_sectors": [
+    {
+     "name": "IT서비스",
+     "chg": 13.96,
+     "amt": 4700,
+     "top": [
+      "제논",
+      "LG씨엔에스",
+      "한국정보인증"
+     ]
+    },
+    {
+     "name": "전기장비",
+     "chg": 8.33,
+     "amt": 1586,
+     "top": [
+      "LS에코에너지",
+      "데스틴파워",
+      "LS ELECTRIC"
+     ]
+    },
+    {
+     "name": "기계",
+     "chg": 4.52,
+     "amt": 1750,
+     "top": [
+      "로보티즈",
+      "레인보우로보틱스",
+      "에이엘로봇"
+     ]
+    },
+    {
+     "name": "소프트웨어",
+     "chg": 3.83,
+     "amt": 4954,
+     "top": [
+      "엔키화이트햇",
+      "안랩",
+      "지니언스"
+     ]
+    },
+    {
+     "name": "자동차부품",
+     "chg": 3.48,
+     "amt": 2323,
+     "top": [
+      "한라캐스트",
+      "현대모비스",
+      "삼현"
+     ]
+    }
+   ],
+   "weak_sectors": [
+    {
+     "name": "반도체와반도체장비",
+     "chg": -0.72,
+     "amt": 10864,
+     "top": [
+      "삼성전자",
+      "SK하이닉스",
+      "주성엔지니어링"
+     ]
+    },
+    {
+     "name": "자동차부품",
+     "chg": 3.48,
+     "amt": 2323,
+     "top": [
+      "한라캐스트",
+      "현대모비스",
+      "삼현"
+     ]
+    },
+    {
+     "name": "소프트웨어",
+     "chg": 3.83,
+     "amt": 4954,
+     "top": [
+      "엔키화이트햇",
+      "안랩",
+      "지니언스"
+     ]
+    }
+   ],
+   "leaders": [
+    {
+     "name": "엔키화이트햇",
+     "code": "0091L0",
+     "chg": 3.96,
+     "amt": 2362,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "제논",
+     "code": "0158J0",
+     "chg": 26.7,
+     "amt": 2060,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "LG씨엔에스",
+     "code": "064400",
+     "chg": 2.58,
+     "amt": 1074,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "KH바텍",
+     "code": "060720",
+     "chg": 18.87,
+     "amt": 938,
+     "industry": "핸드셋"
+    },
+    {
+     "name": "LS에코에너지",
+     "code": "229640",
+     "chg": 14.67,
+     "amt": 682,
+     "industry": "전기장비"
+    },
+    {
+     "name": "안랩",
+     "code": "053800",
+     "chg": 0.56,
+     "amt": 660,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "로보티즈",
+     "code": "108490",
+     "chg": 6.78,
+     "amt": 614,
+     "industry": "기계"
+    },
+    {
+     "name": "한라캐스트",
+     "code": "125490",
+     "chg": 5.29,
+     "amt": 577,
+     "industry": "자동차부품"
+    },
+    {
+     "name": "지니언스",
+     "code": "263860",
+     "chg": 0.93,
+     "amt": 541,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "셀트리온",
+     "code": "068270",
+     "chg": 4.95,
+     "amt": 511,
+     "industry": "제약"
+    }
+   ],
+   "hot": [
+    {
+     "name": "제논",
+     "code": "0158J0",
+     "chg": 26.7,
+     "amt": 2060,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "KH바텍",
+     "code": "060720",
+     "chg": 18.87,
+     "amt": 938,
+     "industry": "핸드셋"
+    },
+    {
+     "name": "다비오",
+     "code": "0012G0",
+     "chg": 18.57,
+     "amt": 444,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "삼성에피스홀딩스",
+     "code": "0126Z0",
+     "chg": 6.44,
+     "amt": 340,
+     "industry": "제약"
+    },
+    {
+     "name": "데스틴파워",
+     "code": "273940",
+     "chg": 8.7,
+     "amt": 326,
+     "industry": "전기장비"
+    },
+    {
+     "name": "이글루",
+     "code": "067920",
+     "chg": 17.66,
+     "amt": 315,
+     "industry": "IT서비스"
+    }
+   ],
+   "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
+   "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
   }
  }
 }
