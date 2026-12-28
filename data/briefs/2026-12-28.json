@@ -432,6 +432,337 @@
    ],
    "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
    "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
+  },
+  "close": {
+   "slot": "close",
+   "label": "18:00 한국장 마감",
+   "collected_at": "2026-12-28T18:46+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5139.09,
+     "chg": -2.05,
+     "date": "2026-12-28",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "코스닥",
+     "value": 737.7,
+     "chg": 0.06,
+     "date": "2026-12-28",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1340.79,
+     "chg": 0.34,
+     "date": "2026-12-28"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "코스피, 개인 매도세에 5140선 코앞 하락 마감...희토류株 ‘강세’도",
+     "source": "www.ksdaily.co.kr",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zaTdoMldGSDc4dlRucTNyYkJGTGVDa3Nfa0tRUFFuQmdXS01hUnBqdkNSMW10MHVlMTRIbmxBUWVOVHF2aXhNckswZ2JRWEZLOFh6UFRYTEM2WDVEQzdhMHl2Y01WQ2U2cW5V?oc=5",
+     "time": "2026-12-28T18:36+09:00"
+    },
+    {
+     "title": "코스피 2.05% 하락 마감…배당락 앞두고 양도세 매물",
+     "source": "아시아투데이",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sTlphUXRESnlQdV9YYm00dS1FS1VuekR3aWNXMzBPS2dLQ2lGVXBUSEh0cXpsUmJYc0RLeGxQUzBPLWFHdTJmRUxxUUhLU2ZnZ3NVQkhvS1Flc2hZbHdwVTJBNGprYmROaUxqQ0FR?oc=5",
+     "time": "2026-12-28T18:02+09:00"
+    },
+    {
+     "title": "[인도 특징주] 인테그리스 메드테크, 상장 후 첫 성적표 '쾌조'...임상 진단 사업이 견인",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zbzdhN3JXdDJfX3g3YlI1bnAzTVdFaDA1MXdWM21xWTEzQWtaSU5wSEtXNmpFM3pWYnR0VUgzcFo2Y3FaMFFqUllzWjR6V1UxLWlRRFBPbWpuMkdT?oc=5",
+     "time": "2026-12-28T17:47+09:00"
+    },
+    {
+     "title": "[마감시황] 코스피 2.05% 급락 5139.09···美반도체 수출통제 우려에 반도체주 약세",
+     "source": "폴리뉴스 Polinews",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUbFZnajdKTHdHcHpaRUJxQklrcnY3TEJXTGNWOXNOaDZibHg2TVBpbllCZVhIX003TWw3ZTJjNmZJTExlWVhIdHZqRHpTX2hIcDhEbG9xakdMcF9scjdDSjBRYjhUT0pRSW50MV9R?oc=5",
+     "time": "2026-12-28T17:29+09:00"
+    },
+    {
+     "title": "반도체 규제·배당락일 앞두고 코스피 하락 마감",
+     "source": "YTN",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8yTkdfQmN6MzBaZUl0ZVVBVkk4YjVEbEVxd3ZpSEdjYnMtMHRyNWk2YWhlQTJBbzVDTXoyTWRsOEFielVpWG9Ld1JiQ0M1eHpQWnFwekIwcU50elA5TVMtSDc3SFZWMlB4TW1DN1lFdw?oc=5",
+     "time": "2026-12-28T17:04+09:00"
+    },
+    {
+     "title": "[1228마감체크] 코스피, 美 대중 반도체 수출 규제 우려에 2.05% 급락... 5200선 붕괴",
+     "source": "인포스탁데일리",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PN3VaNDNrTzZoOEZkM1Etb0NYczNqd0R1cW1rQlNGVkZWaWl0TVhOSmRxdUhBb09oTTFpYzVPaE93UzR5cDdVYy1aMzExcnpTcURrWUVyVmlKMU9rQXBDV25zNWJpXzFkb0hVRFJYQmt1SUc5V2c?oc=5",
+     "time": "2026-12-28T17:02+09:00"
+    },
+    {
+     "title": "[마감시황] 코스피 배당 막차에도 급락…개인 2조대 순매도",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pQnhKbHAtZVF6ZGo4eGh0cmxuWWNGdkl2SEVVWjJuT1JlTjJFLVpBblZ1TGN3cUhRSDFkNGcyRlc2Wkoxcmk4OXdYVXNQVVR4WnNLVEJqT3llbnJBc2UwckJkbzAtelpX?oc=5",
+     "time": "2026-12-28T17:00+09:00"
+    },
+    {
+     "title": "반도체 규제 강화 우려…코스피 2.05% 하락 마감·코스닥은 강보합",
+     "source": "KBS 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12UmdGQmtRNUd0Wi1HS2RKQVlTY1B3Ql90SW01RHdQbkNRY3JkMlpRbm9YclozQ2ptUEg4TVQyUHY4SGJRcVBrQURqUDB0M29UYTZWRndxMTNSMTg?oc=5",
+     "time": "2026-12-28T16:55+09:00"
+    },
+    {
+     "title": "코스피 2% 급락 마감…’美 반도체 규제’ 타격",
+     "source": "연합뉴스TV",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HZEN6eHoya3VQT0paRVJjdUw3VjQ2ZUtOdVpwRnREZ1g4OVhKQUpFOWxkakQyb2pxendVZjA0OXlFV2FMVnpkU0MzRDRtWVRVTUtaZENtTnphRTZLMVd6NnktVzF2NzQ?oc=5",
+     "time": "2026-12-28T16:51+09:00"
+    },
+    {
+     "title": "[마감 시황] 코스피, 반도체주 약세에 2.05% 하락...5130선 후퇴",
+     "source": "한양경제",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE01SVpRU3pyRG5uSnppbWl4dHg5RXdoVEZJZVdRYTkyYkpzTnFUSmthREdlVUMzUG0xOFRxUC1lSjBtdlRYOUs5TTZXRTZXbk9HQkdNR0ZJbWRGMjM1WTFZNVRxZ3hZWXp2bXdiQ0NqOGRPUQ?oc=5",
+     "time": "2026-12-28T16:40+09:00"
+    },
+    {
+     "title": "[ETF 특징주] 역대 최대 자금 몰린 파생 인컴 펀드, 수익률 '실망'",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4U2ZaT3ExNVQwdnNGVUdRQXd5S1BYUVdFc1hNdWZoOWFWR0tja3EzQnZPZFo2eS1Xb3NTcXdVUHNSck9EdG1ZbVczdUNaYW9rUTJLVTE1QWZvYy1Z?oc=5",
+     "time": "2026-12-28T16:40+09:00"
+    },
+    {
+     "title": "[인도 특징주] \"인도 주식, 이것 모르고 투자했다간…\" 2027년 꼭 살펴야 할 4가지 사각지대",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FVVVIZGpyby1qMWtFNlV6T19pLU15WEU4VGMtZENXTjdEaEZvNjZ2MTdoV21oZnRCSWlPeXhJZ1V5bkl3Q0ItUkVaX19leHRwNlN1S1Z3NWg2VEt4?oc=5",
+     "time": "2026-12-28T16:36+09:00"
+    },
+    {
+     "title": "[마감] 코스피 2% 하락… 美 반도체 수출규제에 투심 위축",
+     "source": "IT조선",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uOTdMTXZYeWx1U2U0WWhsc1V2OVY3dTE1T0ZWcmhXWHA3OXRpc3hBOHNnZG0yREphMmhfc2tNV3J4LTVSTjBKTFhGSzFFNDE1VmhxVVV5WGxuaEJqdGNrN3JJRWRmNThQb3J0ZmJTWEzSAXRBVV95cUxOQ29uUEhkNFFwMkdsNTl2VXFnVWNOdE5vQUxHMTVuY2NXYVN2MTBHc1NQNTk3Tk9IamhwOF9Nc0JSNUhadU1yZUw1elJ2bm13cTFrNWlkdjNWYjZjMWZEQ1laQXRZdVQ1UjRnM2E2eUlIS19pVw?oc=5",
+     "time": "2026-12-28T16:25+09:00"
+    },
+    {
+     "title": "[특징주] 현대차 4.75% 급락…로봇보다 실적 걱정",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yTUR0Wm5HbURyUkhQLTlhaE5OYUx0ZWQtXzh2OWtSWHhxdzBheHdfSDBYTXlBS3FhUi1tUWphR1poNlVQWjFaOU5MLThJWnRrazNzb09QMXUwT2Jrci1DOFI3dGpKelVs?oc=5",
+     "time": "2026-12-28T16:16+09:00"
+    },
+    {
+     "title": "[ETF 특징주] 같은 배당주 펀드? 빅테크 품은 FDVV가 SCHD 이겨",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qVXVITVlKWFdweG96S0plQl9ZTTVNckZ3cU9HVXgycXNsMHV5VXhOQXRpSGFYWE9EQnlPMkx0U191X0JoOFRhV0NTRHlMaVBNcGxOTlZhMXJTRGR5?oc=5",
+     "time": "2026-12-28T16:05+09:00"
+    }
+   ],
+   "strong_sectors": [
+    {
+     "name": "생명과학도구및서비스",
+     "chg": 15.19,
+     "amt": 2862,
+     "top": [
+      "마크로젠",
+      "지씨지놈",
+      "올릭스"
+     ]
+    },
+    {
+     "name": "핸드셋",
+     "chg": 11.2,
+     "amt": 2262,
+     "top": [
+      "KH바텍",
+      "디케이티",
+      "제이앤티씨"
+     ]
+    },
+    {
+     "name": "건강관리기술",
+     "chg": 9.54,
+     "amt": 1784,
+     "top": [
+      "GC메디아이",
+      "루닛",
+      "쓰리빌리언"
+     ]
+    },
+    {
+     "name": "IT서비스",
+     "chg": 8.0,
+     "amt": 8969,
+     "top": [
+      "제논",
+      "LG씨엔에스",
+      "삼성에스디에스"
+     ]
+    },
+    {
+     "name": "소프트웨어",
+     "chg": 7.39,
+     "amt": 16261,
+     "top": [
+      "안랩",
+      "엔키화이트햇",
+      "인터엑스"
+     ]
+    }
+   ],
+   "weak_sectors": [
+    {
+     "name": "건설",
+     "chg": -4.31,
+     "amt": 1529,
+     "top": [
+      "삼성E&A",
+      "현대건설",
+      "GS건설"
+     ]
+    },
+    {
+     "name": "반도체와반도체장비",
+     "chg": -3.79,
+     "amt": 72719,
+     "top": [
+      "삼성전자",
+      "SK하이닉스",
+      "SK스퀘어"
+     ]
+    },
+    {
+     "name": "전자장비와기기",
+     "chg": -3.33,
+     "amt": 6826,
+     "top": [
+      "삼성전기",
+      "LG이노텍",
+      "대덕전자"
+     ]
+    }
+   ],
+   "leaders": [
+    {
+     "name": "안랩",
+     "code": "053800",
+     "chg": 14.53,
+     "amt": 5033,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "엔키화이트햇",
+     "code": "0091L0",
+     "chg": 3.37,
+     "amt": 4897,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "제논",
+     "code": "0158J0",
+     "chg": 29.98,
+     "amt": 2372,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "KH바텍",
+     "code": "060720",
+     "chg": 13.09,
+     "amt": 1785,
+     "industry": "핸드셋"
+    },
+    {
+     "name": "인터엑스",
+     "code": "480200",
+     "chg": 9.63,
+     "amt": 1706,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "셀트리온",
+     "code": "068270",
+     "chg": 4.48,
+     "amt": 1662,
+     "industry": "제약"
+    },
+    {
+     "name": "LS에코에너지",
+     "code": "229640",
+     "chg": 19.33,
+     "amt": 1564,
+     "industry": "전기장비"
+    },
+    {
+     "name": "로보티즈",
+     "code": "108490",
+     "chg": 6.97,
+     "amt": 1263,
+     "industry": "기계"
+    },
+    {
+     "name": "지니언스",
+     "code": "263860",
+     "chg": 3.47,
+     "amt": 1124,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "다비오",
+     "code": "0012G0",
+     "chg": 7.21,
+     "amt": 1114,
+     "industry": "소프트웨어"
+    }
+   ],
+   "hot": [
+    {
+     "name": "제논",
+     "code": "0158J0",
+     "chg": 29.98,
+     "amt": 2372,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "페스카로",
+     "code": "0015S0",
+     "chg": 27.44,
+     "amt": 1017,
+     "industry": "자동차부품"
+    },
+    {
+     "name": "삼성에피스홀딩스",
+     "code": "0126Z0",
+     "chg": 7.9,
+     "amt": 834,
+     "industry": "제약"
+    },
+    {
+     "name": "마크로젠",
+     "code": "038290",
+     "chg": 26.67,
+     "amt": 633,
+     "industry": "생명과학도구및서비스"
+    },
+    {
+     "name": "흥구석유",
+     "code": "024060",
+     "chg": 16.93,
+     "amt": 493,
+     "industry": "석유와가스"
+    },
+    {
+     "name": "메쥬",
+     "code": "0088M0",
+     "chg": 16.88,
+     "amt": 370,
+     "industry": "건강관리장비와용품"
+    },
+    {
+     "name": "나노신소재",
+     "code": "121600",
+     "chg": 10.75,
+     "amt": 317,
+     "industry": "화학"
+    }
+   ],
+   "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
+   "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
   }
  }
 }

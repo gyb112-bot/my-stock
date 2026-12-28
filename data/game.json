@@ -966,6 +966,48 @@
     "date": "2026-12-24",
     "price": 680.84
    }
+  },
+  {
+   "made_at": "2026-12-28T18:47+09:00",
+   "round": 0,
+   "group": "확신",
+   "sector": "광통신",
+   "ticker": "230240",
+   "name": "에치에프알",
+   "direction": "내림",
+   "prob_up": 37.2,
+   "ref_date": "2026-12-28",
+   "ref_price": 15270.0,
+   "nth_close": 4,
+   "target_date": null,
+   "price": null,
+   "ret": null,
+   "hit": null,
+   "now": {
+    "date": "2026-12-28",
+    "price": 15270.0
+   }
+  },
+  {
+   "made_at": "2026-12-28T18:47+09:00",
+   "round": 0,
+   "group": "확신",
+   "sector": "우주항공",
+   "ticker": "189300",
+   "name": "인텔리안테크",
+   "direction": "내림",
+   "prob_up": 37.6,
+   "ref_date": "2026-12-28",
+   "ref_price": 72200.0,
+   "nth_close": 4,
+   "target_date": null,
+   "price": null,
+   "ret": null,
+   "hit": null,
+   "now": {
+    "date": "2026-12-28",
+    "price": 72200.0
+   }
   }
  ],
  "summary": {
@@ -973,5 +1015,5 @@
   "hit": 2,
   "brier": 0.285
  },
- "auto_last": "2026-12-24"
+ "auto_last": "2026-12-28"
 }
