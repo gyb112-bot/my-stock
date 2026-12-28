@@ -110,7 +110,7 @@
   "mid": {
    "slot": "mid",
    "label": "장중 한국장",
-   "collected_at": "2026-12-28T15:36+09:00",
+   "collected_at": "2026-12-28T16:27+09:00",
    "notes": [],
    "indices": [
     {
@@ -131,12 +131,24 @@
     },
     {
      "name": "달러 환율",
-     "value": 1334.08,
-     "chg": -0.16,
+     "value": 1338.11,
+     "chg": 0.14,
      "date": "2026-12-28"
     }
    ],
    "headlines": [
+    {
+     "title": "[거래소 외국인] 삼성전자 팔고 SK하이닉스 샀다…LS·효성중공업·HD현대일렉트릭도 '러브콜'",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ta3dySWFZbERYbU5wOFNzZzgwMDlSMWVETFk2WVdpZk1ISjF2S3lNMGhyYkZPU0xGYlNIN1R4YlViNWs3bU1rWFdxZTJFSEhxVHpaaHFMNXNmaUwzMlhoUXZ2N010bHh0OEtRdFllcG9TR00?oc=5",
+     "time": "2026-12-28T16:10+09:00"
+    },
+    {
+     "title": "[코스닥 외국인] 안랩 집중 매수…로보티즈·레인보우로보틱스도 담았다",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ySFhGWUFRMzFhLWxIcmVLZEYya3pVOTlnbi1wSHJOWlpVRGN5RVZ4eVZfUUx2SkJ4N185VW9uT0JSVHB3M25JUzRBdURBWlRvcXNVbmw4cGpIMVlGZTlPVjlLdWhreW9GZ3BWZC1kZW1jNVE?oc=5",
+     "time": "2026-12-28T16:04+09:00"
+    },
     {
      "title": "[기획] 외인 232조 '셀코리아' 폭탄…'삼전닉스' 쏠림이 부른 변동성 늪",
      "source": "매일일보",
@@ -162,15 +174,15 @@
      "time": "2026-12-28T13:05+09:00"
     },
     {
-     "title": "[장중수급포착] 마크로젠, 외국인/기관 동시 순매수… 주가 +27.18%",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpX0hoeGMzTnVfbEo1em9LZ2N2LUxwc2JhUUlBRE9RNXNCWFpNZXNhZTZOYi1PM3RyODEtY0FrNF9PYWtycEhyNGlMNFJyblE4dmxPOUJ2R3lDd1I1?oc=5",
-     "time": "2026-12-28T11:30+09:00"
-    },
-    {
      "title": "[장중수급포착] 셀트리온, 외국인/기관 동시 순매수… 주가 +5.66%",
      "source": "뉴스핌",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwRlliaXRzRXFRS0FJY2JVY2ZzRU5QMWJOeEMxY1d2WmQ1aWRNVHFBNTlHN3RJSVdMelVoOVBUSXU0eTc4cHEwcDJKdGNTQ3VoQlRzYmRnZE9MckEy?oc=5",
+     "time": "2026-12-28T11:30+09:00"
+    },
+    {
+     "title": "[장중수급포착] 마크로젠, 외국인/기관 동시 순매수… 주가 +27.18%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpX0hoeGMzTnVfbEo1em9LZ2N2LUxwc2JhUUlBRE9RNXNCWFpNZXNhZTZOYi1PM3RyODEtY0FrNF9PYWtycEhyNGlMNFJyblE4dmxPOUJ2R3lDd1I1?oc=5",
      "time": "2026-12-28T11:30+09:00"
     },
     {
@@ -192,18 +204,6 @@
      "time": "2026-12-28T11:30+09:00"
     },
     {
-     "title": "[장중수급포착] 루닛, 외국인/기관 동시 순매수… 주가 +9.75%",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2aHNVZkZxZlBtX3I3eDVnYjk3b1BPMVplNEZDMUdSWDlXNnBhN0dpc0RST1c2UnVrU2tDSjdYTzdaV1pSX0ZUcVNjVEtybXNCRkxFYVdjLW1jRWMw?oc=5",
-     "time": "2026-12-28T11:30+09:00"
-    },
-    {
-     "title": "[장중수급포착] 디아이씨, 외국인/기관 동시 순매수… 주가 +6.34%",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BYkdaWjBRcHgxN0ZYYTRlaWFDM2tNQVBGVldORHcyQzhHRDJ6TkFTbXFJd1hNMUI4SEpIa0FhcV9yZ3ZmeWZUc21JdFVCaVIxZ1NsYTNLWjF6RlBN?oc=5",
-     "time": "2026-12-28T11:30+09:00"
-    },
-    {
      "title": "코스피, 반도체주 약세에 5200선 하회…외국인·기관 매수에도 하락[fn오전시황]",
      "source": "파이낸셜뉴스",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DbE13dWEyWndSemUyZUdrLUNNVDRfU2hiXzVfU0xzaVdpb0cwRnRnUTdObDNGcF82bE5nT251NkRld0kxUkFPQmR2eFMxU0VabVpnc2hTTXpHQQ?oc=5",
@@ -213,8 +213,8 @@
    "strong_sectors": [
     {
      "name": "생명과학도구및서비스",
-     "chg": 16.29,
-     "amt": 2794,
+     "chg": 14.46,
+     "amt": 2820,
      "top": [
       "마크로젠",
       "지씨지놈",
@@ -223,8 +223,8 @@
     },
     {
      "name": "핸드셋",
-     "chg": 13.25,
-     "amt": 2163,
+     "chg": 11.3,
+     "amt": 2201,
      "top": [
       "KH바텍",
       "디케이티",
@@ -233,8 +233,8 @@
     },
     {
      "name": "건강관리기술",
-     "chg": 11.72,
-     "amt": 1717,
+     "chg": 9.2,
+     "amt": 1737,
      "top": [
       "GC메디아이",
       "루닛",
@@ -243,8 +243,8 @@
     },
     {
      "name": "IT서비스",
-     "chg": 9.25,
-     "amt": 8636,
+     "chg": 8.31,
+     "amt": 8713,
      "top": [
       "제논",
       "LG씨엔에스",
@@ -253,8 +253,8 @@
     },
     {
      "name": "소프트웨어",
-     "chg": 8.05,
-     "amt": 15757,
+     "chg": 7.63,
+     "amt": 16025,
      "top": [
       "안랩",
       "엔키화이트햇",
@@ -265,8 +265,8 @@
    "weak_sectors": [
     {
      "name": "반도체와반도체장비",
-     "chg": -3.15,
-     "amt": 69907,
+     "chg": -3.64,
+     "amt": 70866,
      "top": [
       "삼성전자",
       "SK하이닉스",
@@ -275,8 +275,8 @@
     },
     {
      "name": "조선",
-     "chg": -3.08,
-     "amt": 1709,
+     "chg": -3.42,
+     "amt": 1716,
      "top": [
       "삼성중공업",
       "한화오션",
@@ -285,8 +285,8 @@
     },
     {
      "name": "전자장비와기기",
-     "chg": -2.02,
-     "amt": 6556,
+     "chg": -3.34,
+     "amt": 6633,
      "top": [
       "삼성전기",
       "LG이노텍",
@@ -299,70 +299,70 @@
      "name": "안랩",
      "code": "053800",
      "chg": 14.53,
-     "amt": 5022,
+     "amt": 5033,
      "industry": "소프트웨어"
     },
     {
      "name": "엔키화이트햇",
      "code": "0091L0",
-     "chg": 4.26,
-     "amt": 4741,
+     "chg": 3.37,
+     "amt": 4816,
      "industry": "소프트웨어"
     },
     {
      "name": "제논",
      "code": "0158J0",
      "chg": 29.98,
-     "amt": 2365,
+     "amt": 2367,
      "industry": "IT서비스"
     },
     {
      "name": "LG씨엔에스",
      "code": "064400",
-     "chg": 1.24,
-     "amt": 2148,
+     "chg": 0.29,
+     "amt": 2174,
      "industry": "IT서비스"
     },
     {
      "name": "KH바텍",
      "code": "060720",
-     "chg": 15.12,
-     "amt": 1713,
+     "chg": 13.03,
+     "amt": 1744,
      "industry": "핸드셋"
-    },
-    {
-     "name": "셀트리온",
-     "code": "068270",
-     "chg": 4.72,
-     "amt": 1627,
-     "industry": "제약"
     },
     {
      "name": "인터엑스",
      "code": "480200",
-     "chg": 9.17,
-     "amt": 1599,
+     "chg": 9.81,
+     "amt": 1644,
      "industry": "소프트웨어"
+    },
+    {
+     "name": "셀트리온",
+     "code": "068270",
+     "chg": 3.54,
+     "amt": 1637,
+     "industry": "제약"
     },
     {
      "name": "LS에코에너지",
      "code": "229640",
-     "chg": 21.78,
-     "amt": 1500,
+     "chg": 19.33,
+     "amt": 1516,
      "industry": "전기장비"
     },
     {
      "name": "로보티즈",
      "code": "108490",
-     "chg": 7.91,
-     "amt": 1223,
+     "chg": 6.4,
+     "amt": 1235,
      "industry": "기계"
     },
     {
      "name": "지니언스",
      "code": "263860",
      "chg": 3.47,
-     "amt": 1122,
+     "amt": 1124,
      "industry": "소프트웨어"
     }
    ],
@@ -371,57 +371,50 @@
      "name": "제논",
      "code": "0158J0",
      "chg": 29.98,
-     "amt": 2365,
+     "amt": 2367,
      "industry": "IT서비스"
-    },
-    {
-     "name": "LS에코에너지",
-     "code": "229640",
-     "chg": 21.78,
-     "amt": 1500,
-     "industry": "전기장비"
-    },
-    {
-     "name": "로보티즈",
-     "code": "108490",
-     "chg": 7.91,
-     "amt": 1223,
-     "industry": "기계"
-    },
-    {
-     "name": "한컴위드",
-     "code": "054920",
-     "chg": 6.65,
-     "amt": 878,
-     "industry": "비철금속"
     },
     {
      "name": "페스카로",
      "code": "0015S0",
-     "chg": 23.33,
-     "amt": 855,
+     "chg": 20.55,
+     "amt": 878,
      "industry": "자동차부품"
     },
     {
      "name": "삼성에피스홀딩스",
      "code": "0126Z0",
-     "chg": 9.11,
-     "amt": 813,
+     "chg": 7.78,
+     "amt": 821,
      "industry": "제약"
-    },
-    {
-     "name": "프로티나",
-     "code": "468530",
-     "chg": 13.21,
-     "amt": 705,
-     "industry": "생물공학"
     },
     {
      "name": "마크로젠",
      "code": "038290",
-     "chg": 27.44,
-     "amt": 612,
+     "chg": 24.36,
+     "amt": 620,
      "industry": "생명과학도구및서비스"
+    },
+    {
+     "name": "루닛",
+     "code": "328130",
+     "chg": 7.75,
+     "amt": 442,
+     "industry": "건강관리기술"
+    },
+    {
+     "name": "메쥬",
+     "code": "0088M0",
+     "chg": 16.2,
+     "amt": 361,
+     "industry": "건강관리장비와용품"
+    },
+    {
+     "name": "나노신소재",
+     "code": "121600",
+     "chg": 11.25,
+     "amt": 312,
+     "industry": "화학"
     }
    ],
    "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
