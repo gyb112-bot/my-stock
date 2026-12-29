@@ -4,7 +4,7 @@
   "us": {
    "slot": "us",
    "label": "07:00 미국장",
-   "collected_at": "2026-12-29T07:42+09:00",
+   "collected_at": "2026-12-29T10:22+09:00",
    "notes": [],
    "indices": [
     {
@@ -27,101 +27,101 @@
     },
     {
      "name": "달러 환율",
-     "value": 1338.36,
-     "chg": 0.16,
-     "date": "2026-12-28"
+     "value": 1333.98,
+     "chg": 0.05,
+     "date": "2026-12-29"
     }
    ],
    "headlines": [
     {
-     "title": "뉴욕증시, 쿠바 공습·반도체 규제에 하락…나스닥 0.38%↓",
-     "source": "스페셜타임스",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKSjk0NDU5Zk1qQTJIbjlzbmw5SkxacklfVmpqZnZ3dHQ4dmdpUUp0dHFtR19PY3ktZnMxWGdJeXRJVmFfcFFhLTFFc3FFTFVpRVlOMHJDaDkzUGpGMHhhNEJDX2JLNnB0eGZ4bEhicG9fdw?oc=5",
-     "time": "2026-12-29T07:37+09:00"
+     "title": "뉴욕증시, 칩 통제법·美쿠바 공습 속 하락 마감…나스닥 0.38% 내려",
+     "source": "시사뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qdWp3MXVIbENVTFB1SUdkVE5TUGYwWEdCcGZsaEVFVjdUOGZvaXhGRFdlRDhGcmlHNGVSQ0lvMkJ4TWNTaV8yTlNib19TdlhtOWQxQWF4bFhEMEhheTFqaEhCQQ?oc=5",
+     "time": "2026-12-29T10:09+09:00"
     },
     {
-     "title": "뉴욕증시, 쿠바 공습·반도체 규제 여파에 3대 지수 동반 하락",
+     "title": "코스피, 반도체주 강세에 1%대 반등…5,200선 회복",
      "source": "산경투데이",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jU011TkdtQVV0dG1jTXdtSkJDbTNiNHpJNmdkMGMzajJzRXFZRzJ4dTRtWXBnYVZrTmZ3WEZNb0dUTnBzbk84Y0RSckltMFU1VmdDX01BMF8wUG5aQ3VGRjduR0JBOEh0cWdRMWZxVF_SAXRBVV95cUxNX0xtTUljVGk2U0FCR0RORklaNnYzZjhkeC1ReE81a29jNW1NRWdRT016S200OXBCVGdxOGFPNnhtTFl6Zm1qajVCUXA0bktsaTFuT0hUa1BTT2xhWHNNQXJpVUNwdi0zSVBmNXlhYmxLb2c0ZA?oc=5",
-     "time": "2026-12-29T07:33+09:00"
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56UE9DWVhZRnhfTVYwVEJoQ2cxRDhuZ1BaRlNPaTVHbC1PSHpET1dSZm5KNVMwZ0JoMGg3ZkZDZzlUbjJLTDNWZmVsX292bExuZnpBcXVHN0tDTE5oY1N0NVNUZkxPTFRMN2dIU3NnRXjSAXRBVV95cUxQZWRYbFNzU29mcEZTTW9FRnpUVHQzOV9ORHAtcWotWXBKM21xdURiNjJSOFBjUmRTMzU0ZDV4dDJGeGdLcVdnc0ZKQmx4a1ZUUndnMkVlbDhPU2hFYW5RaGVqa2gxUklpMHd3N0NMcmE5bzAtdw?oc=5",
+     "time": "2026-12-29T10:05+09:00"
     },
     {
-     "title": "뉴욕증시, 쿠바 공습에 하락 마감…나스닥 0.38%↓",
-     "source": "더팩트",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ITDhJYzdIRkFiSEZBR3NCdzBGVFRSNzlMOGFkMFVHT283V0ZyNFhLclR0RXNRZENHNlM0Ujg1bVVSbFhVTkplbEpxejJ1RkNXa3RyakFZSdIBUkFVX3lxTE40VHNkdzNqZUpzOGFqOHNIT2JiT2VvUXdvWjZONkhJT29FMldLSzdCdWo5QVIyMmlSS3JBblBYb3ZISjZ3QTQ1U2hRTEc2bkpRc0E?oc=5",
-     "time": "2026-12-29T07:31+09:00"
+     "title": "코스피, 장 초반 1% 넘게 상승...삼전·닉스 동반 강세",
+     "source": "M이코노미뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wSjhBdFU5NndydDRaUm53V2FYTWhuaEFydXJpVElXNEFaTjJVcHFMOEgxTW9lMVJOZEozNDN6OHd0b3Y2dmZxV1NZcTNKLURzQnhyYi1pQXJwVFA3SGFfYndyaEU2VGc?oc=5",
+     "time": "2026-12-29T09:39+09:00"
     },
     {
-     "title": "뉴욕 증시, 미국의 쿠바 공습에 일제히 하락 마감",
-     "source": "YTN",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEX1NBN2RXMXhnQ1NXSkY4ZEVndFhoYmtlMGp3cXZXVkIzT0ZOb3p4NHNmVDcwUkJrc2ZSbnVxSmRlb2tOSzhzbUUyS3BiRE5TYUt2cnVDT0VxZ2dUZUE?oc=5",
-     "time": "2026-12-29T07:29+09:00"
+     "title": "코스피, 상승 출발…반도체주 강세에 5200선 회복",
+     "source": "스마트비즈",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91UDU0MHJoeXlRTHF5REJMMk90TzRvMGJnbTV6Ni1TZ2U0ZnY1OGtrSUVFT2k4VjZVdGJibWE2ekxuTGVBcFBCYkxOVGhsaGNHNEtaTk1CbXFHQk9SLVVaaGVSaktvOTJFME92aA?oc=5",
+     "time": "2026-12-29T09:37+09:00"
     },
     {
-     "title": "뉴욕증시, 기술주 약세·美쿠바 공습여파에 하락…나스닥 0.4%↓",
-     "source": "조세금융신문",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kSmU2NU41VlZkMGNXMnB3bVIxVGszWXhRaHFHNFhHWURlWndNSld2QWNRRXBvSVluNUFoQjR3bTVOZFpsMjI4Zm1jNmlVUk43cUx1alNCa2JYNWdKVmd0RQ?oc=5",
-     "time": "2026-12-29T07:25+09:00"
+     "title": "증권가 \"美 쿠바 공격, 국내 증시 영향은 제한적\"...뉴욕증시는 하락 마감",
+     "source": "생생비즈플러스",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83NjFTdkJFaUZvREtoaWtfRDNfWXlBQXJPdjRQRE5FRUlycE4tOXVZaXJicEY4XzgtVlh1dlIteXlzdUpTRzVBMUtjbFFMaER1R1ZFekZ3Ym5RLTlzU1ZuVWY1UFBSMWF2UGZ0aQ?oc=5",
+     "time": "2026-12-29T09:32+09:00"
     },
     {
-     "title": "[오늘의 증시]쿠바 공습 속 美 증시 약세…코스피, 배당락에 하락 출발 전망",
-     "source": "뉴시스",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YZWcwVl91X05ZazNQcjdoMXBQa2FyVjA1U1Q0WElzSDN3QjZJRnF4V0lneng5Z0pJTTF4Ykh0VkVIY21HbkMwQm9WWkZfbHhuUFlFLU12T012VnpCTFV2R9IBeEFVX3lxTE84bE5HU1RMSFVESGswUzg4Y1I2QlhPcUVoV1ExaUJBcHB0X2hpNmcxR2JLMnRobndYRjVtZkpTMHJqTjdzUl9lVklzekgwU1V1ZDNfMlphTTVCU2RSc3FpSXFHWERFY2tKMDlKOWZCQklvaHdDT0VvRw?oc=5",
-     "time": "2026-12-29T07:25+09:00"
+     "title": "코스피, 장 초반 1%대 상승 5200선 탈환…코스닥도 강세",
+     "source": "강원도민일보",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Eck9seVd6Y3NUX3NCbW9FcTIyOG9WMl8zQ0FPeTVoZ2JtVlZJbTN4THZOVmFGX2JOQjJkb2lsMjlSbS1aYkpqYmZobDYzbmpqQXZRcVJ2d0R0d2NTRWI2aEdWQVdPZ0VN?oc=5",
+     "time": "2026-12-29T09:28+09:00"
     },
     {
-     "title": "[뉴욕증시 마감] 美 쿠바 공습·대중 반도체 규제에 하락…나스닥 0.38%↓",
-     "source": "아주경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NbUlqX3hBTWQ5Z29sNzNvN1hOb19Ya1RtU002RUw1N1dOUFZxNXI5dE9KLUt0aDN1X01DUkhHU3Z5TGg4TVNDNy12amRkdzFoY3RKbDh5RUhVUQ?oc=5",
-     "time": "2026-12-29T07:24+09:00"
+     "title": "뉴욕증시, 쿠바 공습·대중 반도체 규제 여파에 일제히 하락… 나스닥 0.38%↓",
+     "source": "디지털데일리",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vWlJzY3RsZFhyUXpJS1RvZEVSVTJvandrMlR3eDJKNV93QjM2WlJVbm1mR1Fya0NYOERtM1J5cTcxd1o2Q04zbjJ3NDJHb1BpWVBsX0tzRjBJY3dCOTBNZ0RLRm0?oc=5",
+     "time": "2026-12-29T09:28+09:00"
     },
     {
-     "title": "[속보] 뉴욕증시, 미국 쿠바 공습 속 3대 지수 동반 하락…나스닥 0.38%↓",
-     "source": "CBC뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84UWljSVNWeVZhaUkyT0IwOE11dlB5SDlTNHNNUE1na1FzcndWODlEQ2l5S01hXzRPTkNiWnZMZXpGeGtid3c0QkVzcnpGZ1c5b2tXZkdWeXRmS3hBZjZ2dm1UNUwxNm5w?oc=5",
-     "time": "2026-12-29T07:24+09:00"
+     "title": "美 쿠바 공습에 뉴욕 증시 하락…코스피, 0.82% 상승 5181.18 개장",
+     "source": "전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5GcVI4TlJ0clQyZng0RFRKNHZqRGVNV1paVmdqREs0R19PZC1CeXBCbHA2Mk1lMGNMM0ZCS2IzR3VJMzVzb2pOTFlMaDUxUQ?oc=5",
+     "time": "2026-12-29T09:24+09:00"
     },
     {
-     "title": "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합)",
-     "source": "연합뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00d21pcWNURk11NDVfdVhkSkx5UkRHOVlqSWNfTGd2U0w5XzVmcVNRNVZIS0cxUzY1YUlfdmVvRDZOMlliWmI5N1o3ZEgzMjNEOFdubFhKSlhPTXfSAWBBVV95cUxPUXhfdTRMaXlNckhycDF5bmszSVFqYkMycDRzOFVERldwWmZ2NW9ISmdUODVsV3EyQ0daaTFWZEx0c25ZZlBqNlpxeWdxdEE2TDhDR0dlV0VCSHZpQVV6b2c?oc=5",
-     "time": "2026-12-29T07:14+09:00"
+     "title": "뉴욕증시, 쿠바 타격·반도체 수출통제법 악재에도 소폭 하락 마감",
+     "source": "국제뉴스",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50Z0lnd3VmVnM0cXB1bTEzclZGMG04T013SVp0aGlYanVlWEhLWFdFTy1NRktaX2N4NGdQNWNqRVcyY2VXSTlPWHdhcEM5SXlnWlNPelZydGRwaE4wOE92RU5VbUVtNDZabGRCclN3?oc=5",
+     "time": "2026-12-29T09:23+09:00"
     },
     {
-     "title": "[뉴욕증시] 미군 쿠바 공습에 나스닥 하락…반도체지수 올라",
-     "source": "자본시장뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44SFl2RUs2bGlLV3ZwY3JHNlppNFpXOVgzLWdySHdQQUs1SVdVdDhHUXk3TlhvNU5STjdnWWhHdjdtYVBidTh1Z2ZzZ0lKSkxEdjNHWjNFcmo0cFJveTVGQXRrNEZtUFZB?oc=5",
-     "time": "2026-12-29T07:10+09:00"
+     "title": "日 증시, 쿠바 공격발 美 약세장에도 상승",
+     "source": "KB Think",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xZUJhZkxBRm9IenpFY1gzSFRRUzd0cnVxVHBweGpZVkdZRFVhaHZSU053WGMwTXlsMzFDRFBpQ0V1dWVvdjZ2WWhRM01hRFJCTl9vVXlFX0JQaUx5Q2ZkVGowdEJDN0FxRGJwZ1Jqazh3Zw?oc=5",
+     "time": "2026-12-29T09:23+09:00"
     },
     {
-     "title": "나스닥 0.38% 하락에도 필라델피아 반도체지수 0.84% 상승…28일 코스피선 개인 2조2849억 순매도",
-     "source": "https://www.newscenterkorea.com/",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPTHExamFWWF82UFVVandXMFFtLVdLLVBkcUtnUzQ3YzdveE9aN1ZzdFJscG9YeVpzVlktcFNQb1k1TEFwVGZPVGFkYVQybU43bnVuRWluLXp2cTBLcWJJNWx5WDNlX1pJSkZyUmVrYzVQdw?oc=5",
-     "time": "2026-12-29T07:08+09:00"
+     "title": "미국 군사기업 명단 벗어난 CXMT…삼성·SK 위협하나",
+     "source": "한스경제",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ccll2ZG5kSWhPTXZXS0prU2JiWndtMzBEUFh0a0lld2REcVlvdEZ1cWFpNmNMVFk3QUR4Z2ktZXRmUDY4TE96Y1RxNW03bEZiTmlGM3lLZmozeS1jNGRLRi0wVVdxMG5vNzlvaNIBb0FVX3lxTE15X0NvajB2ay1KdXZfSWEyWnZGRGlfLXFSbmxqS255dnlnd0p2NHZ3cHVsLTRXR3lCWHpFdzFPZmFqdUVPbDM1V3BfWTFmcGUxTG9SNTB1bzJ4dTJwNjV0eXlEU3NERXBJVEhBdFo0Yw?oc=5",
+     "time": "2026-12-29T09:20+09:00"
     },
     {
-     "title": "[N2 모닝 경제 브리핑-12월 29일] 美 증시, 쿠바 공습·반도체 수출규제 우려에 3대 지수 하락…나스닥 0.38%↓",
-     "source": "뉴스투데이",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LcjM4US05WFgzQnc3bVJOOWRVeDFQUHg1RzMwNWF6YURUT21mSDhkWWw5SXVlRU5GOG1tbjBhNTJzb1ItQ1ZCU1lfbUlmVmxWVEZDdmVEa3hyaGRibmc?oc=5",
-     "time": "2026-12-29T07:07+09:00"
+     "title": "[서학개미 레이더] 나스닥 0.38% 밀렸다…반도체 규제 우려에 기술주 약세",
+     "source": "코인리더스",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBpaXJYT0RlZWZZaG4tSUIzaWhfUVhBV09hUlZBVHRrYks0bFZtNGZfcm00WV9YQzhpTWtKS1EzYkY4Y05JQ2FQd09R?oc=5",
+     "time": "2026-12-29T09:18+09:00"
     },
     {
-     "title": "뉴욕증시, 美 쿠바 공습·대중 반도체 규제에 하락 마감...나스닥 0.4%↓",
-     "source": "증권일보",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Kb3JkVmhpZFJSU3N0ckRjazN0UXVJMUJVa0dNZTZHQV9RLXhseVdMSUhvUzZ1R1dkTlh1MmZtYTVsSFVWalZ3MGczMU5KSFdfd3gyZFVUMW9JdTZGZzdncQ?oc=5",
-     "time": "2026-12-29T07:05+09:00"
+     "title": "[증시 헤드라인] 뉴욕증시 하락에도 반도체지수는 반등…삼성전자 배당락·SK하이닉스 주가 어디로",
+     "source": "데일리25",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yd2JPbHRyNFYyaUFlUV9LLUs0TWxCWUJ0UFc0eEptTHpjWElaYWxRVVBBbHFMY1A1czFJYkkyaEdQRjZaY0VxSEowRG5jdC1VYWw1MDZrdjdIdkc4dWNlakh3N0R5UFVSbVIzNXNn?oc=5",
+     "time": "2026-12-29T09:11+09:00"
     },
     {
-     "title": "쿠바 공습·대중 반도체 규제 우려에 뉴욕증시 하락…반도체지수는 0.84% 반등",
-     "source": "www.theconnectmoney.com",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tX25DT3ItZERVNHdqU1B4dnFZOW1mLVpNRGxfY2lldXZkeW9CbDU5VV83ME4zSHIwcVQ2NFgydWI1X2I4dHBocU91S0hOXzhWNU1WRkFIZkJZMkI2azVUbw?oc=5",
-     "time": "2026-12-29T07:05+09:00"
+     "title": "뉴욕증시, 빅테크 약세에 3대 지수 하락…반도체·방어주는 선방",
+     "source": "nbn 시사경제",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5NWtTcVkxY0ZYVkQweGpCNlZ2Q21Xdm5tbE44NmV2bDJxOWJSdW5RN2RsU2xsS3Bmam55VXg2Z1YtWUJqdlVIaG9EUGtxX0hlMjJJZDZJTWxmd21ZNTZjSmgwVzVMWjBqREE?oc=5",
+     "time": "2026-12-29T09:09+09:00"
     },
     {
-     "title": "미국 알루미늄 생산 확대…국내 소재주에 미칠 영향은?",
-     "source": "핀포인트뉴스",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kMXFhM3lTZkNwRUJnc0FGUHRJM2UxdEtXelhlaU1pakpmdDNpSnQwNVZoNHJxakpmcThZOUFCZk1Dc2F3UkplZ1pDZFZDSlZXaER0Z2pwQ0R1YW1Ga2U2SGNUaGZaYjZ3VW5mS2RnaDl3T0E?oc=5",
-     "time": "2026-12-29T07:03+09:00"
+     "title": "27화 공습과 반도체 규제에도, 뉴욕증시는 0.1%대 하락",
+     "source": "브런치",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Oa1o0UWRzZDNfZVR0U2tLR0lVdVVjbWdDcy04Q0h2TUNnVnQtWjlLb0dhS1gySXRUR096UU13NWEtc2xYSXVMU0NxWQ?oc=5",
+     "time": "2026-12-29T08:57+09:00"
     }
    ]
   }
