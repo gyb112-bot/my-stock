@@ -112,7 +112,8 @@ def predict(X, h=3):
 
 
 def recommend(P, X, sector, skip=()):
-    """섹터마다 오를 확률(1~5일 평균)이 가장 높은 종목 1개. 56% 이상은 추천(star), 52~56%는 약한 후보. 최대 10개.
+    """섹터마다 오를 확률(1~5일 평균)이 가장 높은 종목 1개. 18개 섹터를 모두 본다. 56% 이상은 추천(star).
+    1등도 50%가 안 되는 섹터는 none에 이름만 남긴다 (오를 종목이 안 보이는 섹터).
 
     2026-12-29 검증 (170종목, '그때까지의 자료만으로'): 섹터 1등이면서 56% 이상이면 1~5일 뒤 오른 비율
     2018~23년 54.2/53.7/54.3/55.5/55.2%, 2024~26년 54.2/55.9/57.2/56.3/56.5% (아무 종목은 48~49%). 날짜마다 따로 평균하면 5일 뒤 53%.
@@ -121,17 +122,18 @@ def recommend(P, X, sector, skip=()):
     그냥 섹터 1등이면 50~52%, 52~56%인 약한 후보만 따로 세면 49~52%라 동전과 같다. 56% 이상은 2024년 뒤 10일에 4일꼴로 나온다.
     """
     avg = pd.DataFrame({h: p.astype(float) for h, (p, _) in P.items()}).mean(axis=1).sort_values(ascending=False)
-    out, used = [], set()
+    out, none, used = [], [], set()
     for c in avg.index:
-        if avg[c] < .52 or len(out) >= 10:
-            break
         r5, s5, d20 = (float(X.loc[c, k]) for k in ("r5", "s5", "d20"))
         if c in skip or sector[c] in used or r5 <= -20 or r5 - s5 <= -20:
             continue
         used.add(sector[c])
+        if avg[c] < .5:
+            none.append((c, round(float(avg[c]) * 100, 1)))
+            continue
         why = f"최근 5일 {r5:+.1f}% (같은 섹터 {s5:+.1f}%), 20일 평균보다 {d20:+.1f}%"
         out.append((c, bool(avg[c] >= .56), why))
-    return out
+    return out, none
 
 
 def run(save=False, date=None):
@@ -171,7 +173,9 @@ def run(save=False, date=None):
                 out.append({"made_at": now.isoformat(timespec="minutes"), "round": 0, "group": "고정", "sector": sector[c], "ticker": c, "name": names[c],
                             "h": h, "direction": "오름" if p[c] > .5 else "내림", "prob_up": round(float(p[c]) * 100, 1),
                             "ref_date": day, "ref_price": price[c], "nth_close": h + 1, "target_date": None, "price": None, "ret": None, "hit": None})
-    for c, star, why in recommend(P, X, sector, FIXED):
+    reco, none = recommend(P, X, sector, FIXED)
+    g["reco_none"] = {"date": day, "rows": [{"sector": sector[c], "name": names[c], "avg": a} for c, a in none]}
+    for c, star, why in reco:
         for h, (p, th) in P.items():
             out.append({"made_at": now.isoformat(timespec="minutes"), "round": 0, "group": "추천", "sector": sector[c], "ticker": c, "name": names[c],
                         "h": h, "star": star, "why": why, "direction": "오름" if p[c] > .5 else "내림", "prob_up": round(float(p[c]) * 100, 1),
