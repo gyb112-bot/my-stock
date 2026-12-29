@@ -657,6 +657,10 @@ def main(argv):
             print("확신 예측 실패:", type(e).__name__, e)
     if s == "us":
         try:
+            auto.run_spx(save=True)
+        except Exception as e:
+            print("S&P 500 예측 실패:", type(e).__name__, e)
+        try:
             auto.run_us(save=True)
         except Exception as e:
             print("미국 섹터 예측 실패:", type(e).__name__, e)

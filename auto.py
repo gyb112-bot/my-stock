@@ -39,6 +39,7 @@ ROOT = Path(__file__).parent
 GAME = ROOT / "data" / "game.json"
 KST = dt.timezone(dt.timedelta(hours=9))
 MAX_PER_DAY = 10
+FIXED = ["009150", "000660", "005930"]        # 삼성전기, SK하이닉스, 삼성전자 (S&P 500은 run_spx). 화면 맨 위 4칸
 
 
 def asof(s, day):
@@ -141,13 +142,38 @@ def run(save=False, date=None):
             out.append({"made_at": now.isoformat(timespec="minutes"), "round": 0, "group": "확신", "sector": sector[c], "ticker": c, "name": names[c],
                         "h": h, "star": bool(sure.loc[c, h] >= 1), "direction": "오름" if p[c] > .5 else "내림", "prob_up": round(float(p[c]) * 100, 1),
                         "ref_date": day, "ref_price": price[c], "nth_close": h + 1, "target_date": None, "price": None, "ret": None, "hit": None})
+    for c in FIXED:                                       # 사용자가 늘 보는 종목은 확률과 상관없이 매일 적는다
+        for h, (p, th) in P.items():
+            if c in p.index:
+                out.append({"made_at": now.isoformat(timespec="minutes"), "round": 0, "group": "고정", "sector": sector[c], "ticker": c, "name": names[c],
+                            "h": h, "direction": "오름" if p[c] > .5 else "내림", "prob_up": round(float(p[c]) * 100, 1),
+                            "ref_date": day, "ref_price": price[c], "nth_close": h + 1, "target_date": None, "price": None, "ret": None, "hit": None})
     for q in out:
-        print(f"  [{q['sector']}] {q['name']} {q['h']}일 뒤 {q['direction']} (오름 {q['prob_up']}%){' ⭐' if q['star'] else ''} 기준 {q['ref_price']:,.0f}")
+        print(f"  [{q['sector']}] {q['name']} {q['h']}일 뒤 {q['direction']} (오름 {q['prob_up']}%){' ⭐' if q.get('star') else ''} 기준 {q['ref_price']:,.0f}")
     if save:
         g["auto_last"] = day
         g["picks"] += out
         GAME.write_text(json.dumps(g, ensure_ascii=False, indent=1), encoding="utf-8")
     return P, X
+
+
+def run_spx(save=False):
+    """S&P 500의 1~5거래일 예측. 확률은 2010년 뒤 그만큼 지나서 오른 비율 (개별 신호로는 이보다 잘 맞히지 못했다)."""
+    g = json.loads(GAME.read_text(encoding="utf-8"))
+    base = json.loads((ROOT / "auto_model.json").read_text(encoding="utf-8"))["spx"]
+    d, tz = closes.regular("US500", days=20)
+    d = d[[closes.finished(x, tz) for x in d.index]]
+    day = d.index[-1].strftime("%Y-%m-%d")
+    if any(p["ticker"] == "US500" and p["ref_date"] == day and p.get("h") == 5 for p in g["picks"]):
+        return None
+    out = [{"made_at": dt.datetime.now(KST).isoformat(timespec="minutes"), "round": 0, "group": "고정", "ticker": "US500", "name": "S&P 500", "h": int(h),
+            "direction": "오름" if b > 50 else "내림", "prob_up": b, "ref_date": day, "ref_price": round(float(d.Close.iloc[-1]), 2), "nth_close": int(h) + 1,
+            "target_date": None, "price": None, "ret": None, "hit": None} for h, b in base.items()]
+    print(f"S&P 500 예측: {day} 종가 {out[0]['ref_price']} 기준 " + ", ".join(f"{q['h']}일 {q['prob_up']}%" for q in out))
+    if save:
+        g["picks"] += out
+        GAME.write_text(json.dumps(g, ensure_ascii=False, indent=1), encoding="utf-8")
+    return out
 
 
 def run_us(save=False):

@@ -534,7 +534,7 @@ function drawGuide() {
 function predictions() {
   const a = (state.score?.rows || []).filter(r => r.direction).map(r => ({ src: "관심", ticker: r.ticker, name: r.name, dir: r.direction,
     from: r.ref_date, ret: r.ret3, hit: r.status === "끝" ? r.dir_hit : null }));
-  const b = (state.game?.picks || []).map(p => ({ src: p.group === "확신" ? "확신" : p.group === "미국섹터" ? "미국" : p.group ? "관심" : "놀이", ticker: p.ticker, name: p.name, dir: p.direction, prob: p.prob_up, from: p.ref_date,
+  const b = (state.game?.picks || []).map(p => ({ src: p.group === "확신" ? "확신" : p.group === "미국섹터" ? "미국" : p.group && p.group !== "고정" ? "관심" : "놀이", ticker: p.ticker, name: p.name, dir: p.direction, prob: p.prob_up, from: p.ref_date,
     to: p.target_date || p.due, ref: p.ref_price, basis: p.basis, why: p.why, sec: p.sector, now: p.now, rv: p.review, h: p.h || (p.group === "미국섹터" ? null : 3), star: p.star, at: p.made_at, pred: p.pred, lo: p.lo, hi: p.hi, end: p.price, inr: p.in_range, ret: p.ret, hit: p.hit }));
   return [...a, ...b];
 }
@@ -581,9 +581,18 @@ function drawScore() {
     <span class="rt ${p.dir === "오름" ? "up" : "dn"}">${p.dir === "오름" ? "↑오름" : "↓내림"}${p.prob != null ? ` · ${Math.round(p.dir === "오름" ? p.prob : 100 - p.prob)}%` : ""}</span><span class="${cls(p.ret)} v">${pct(p.ret, 1)}</span>
     <span class="h ${p.hit ? "ok" : "no"}">${p.hit ? "맞음" : "틀림"}</span>${why(p)}</div>`;
   // 예측 표: 종목 한 줄에 1일 뒤 ~ 5일 뒤를 나란히. 같은 예측일끼리 한 표로 묶는다
+  const FIXED = ["009150", "000660", "005930", "US500"];
+  const sets = l => { const m = new Map(); l.forEach(p => { const k = [p.ticker, p.from, p.ref, p.basis || ""].join("|"); m.has(k) || m.set(k, []); m.get(k).push(p); });
+    return [...m.values()].map(v => [...new Map(v.map(p => [p.h, p])).values()].sort((a, b) => a.h - b.h)); };
+  // 맨 위 4칸: 종목마다 가장 최근 예측 하나. 그 전 것은 접어 둔다
+  const four = () => { const S = sets(all.filter(p => p.src === "놀이" && FIXED.includes(p.ticker) && p.ref != null)), at = v => v[0].from + v[v.length - 1].at;
+    const top = FIXED.map(t => S.filter(v => v[0].ticker === t && v.length >= 4).sort((a, b) => at(b).localeCompare(at(a)))[0]).filter(Boolean), rest = S.filter(v => !top.includes(v) && v.some(p => p.hit == null)).sort((a, b) => at(b).localeCompare(at(a)));
+    const big = rest.filter(v => v.length >= 4), one = rest.filter(v => v.length < 4).flat().filter(p => p.hit == null);
+    return `<div class="sc-h">지금 걸어둔 예측 <span class="sub">국내는 장 마감 뒤, S&amp;P 500은 아침에 매일 새로 적어요</span></div><div class="fcs">${top.map(v => fcard(v, true)).join("")}</div>
+      ${rest.length ? `<details class="sc-more"><summary>전에 적은 예측 (채점 기다리는 중)</summary><div class="fcs">${big.map(v => fcard(v, false)).join("")}</div><div class="sc-many">${one.map(mrow).join("")}</div></details>` : ""}`; };
   const board = src => {
     const rows = new Map();
-    all.filter(p => p.src === src && p.h && p.ref != null).forEach(p => { const k = [p.ticker, p.from, p.ref].join("|"); rows.has(k) || rows.set(k, []); rows.get(k).push(p); });
+    all.filter(p => (p.src === src || (src === "관심" && p.src === "놀이" && !FIXED.includes(p.ticker))) && p.h && p.ref != null).forEach(p => { const k = [p.ticker, p.from, p.ref].join("|"); rows.has(k) || rows.set(k, []); rows.get(k).push(p); });
     // 같은 날 같은 가격으로 두 번 적은 칸은 한 번만. 마지막 날이 채점될 때까지 줄을 남겨 둔다
     const R = [...rows.values()].filter(v => v.some(p => p.hit == null)).map(v => [...new Map(v.map(p => [p.h, p])).values()].sort((a, b) => a.h - b.h));
     const full = R.filter(v => v.length >= 4), has = new Set(full.map(v => v[0].ticker + v[0].from));
@@ -619,7 +628,7 @@ function drawScore() {
       <div>확률 오차<b>${brier == null ? "—" : brier.toFixed(3)}</b>0.25보다 낮아야 실력</div></div>
     <div class="sc-key"><b>보는 법</b> “예측한 때”의 가격에서 출발해 1~5일 뒤 얼마가 될지예요. 굵은 가격이 예측 금액, 아래 흐린 글씨는 10번 중 7번 들어올 범위예요. <b>“반반”</b>은 안 움직인다는 뜻이 아니라 <b>오를지 내릴지 모른다</b>는 뜻이에요 (확률 53% 미만). 맞음/틀림은 채점일 종가가 그때 가격보다 올랐는지 내렸는지로 정해요.${state.game?.summary?.range?.n ? `<br>지금까지 범위 안에 들어온 것: ${state.game.summary.range.in}/${state.game.summary.range.n}` : ""}</div>
     <details class="sc-more" style="margin:2px 0 0"><summary>무엇을 보고 계산하나요?</summary><div class="sub" style="margin:0 0 6px"><b>넣은 것</b> 1·5·20·60일 등락, 20·200일 이평선과의 거리, 60일 고점·저점과의 거리, 변동폭, 거래량, 코스피, 같은 섹터 등락, 미국 증시, 환율, 공포지수(VIX)<br><b>시험했지만 뺀 것</b> RSI·CCI·OBV·MACD·볼린저 등 지표 11개 (넣어도 적중이 그대로였어요)<br><b>못 넣은 것</b> 뉴스·실적 발표·외국인과 기관 수급·공매도 (과거 자료가 없어 맞는지 시험할 수 없어요)<br>S&amp;P 500은 과거에 오른 비율로만 정해요.</div></details>
-    ${section("놀이", "지금 걸어둔 예측", "직접 물어본 종목 + 그날 가장 크게 기운 종목", 8)}
+    ${four()}
     ${section("확신", "⭐ 확신 예측", "매일 저녁 170종목을 계산해 확률이 크게 기운 것만, 섹터마다 1개 · 과거 적중 56~60%", 10)}
     ${section("관심", "관심종목 예측", "이 사이트에서 원래 보던 종목 · 누르면 하루씩 보여요", 5)}
     ${reviewHTML()}
