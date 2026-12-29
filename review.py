@@ -92,7 +92,8 @@ def run(news=None):
         except Exception:
             pass
 
-    R = [p for p in g["picks"] if p.get("review") and p.get("h", 3) == 3]     # 같은 종목의 1·2일 예측까지 세면 세 번 세게 된다
+    R = [p for p in g["picks"] if p.get("review") and p.get("h", 3) == 3]     # 같은 종목의 1~5일 예측을 다 세면 다섯 번 세게 된다
+    R = list({(p["ticker"], p["ref_date"], p.get("group")): p for p in reversed(R)}.values())     # 같은 날 다시 적은 것은 처음 것만
     wrong = [p for p in R if p["review"]["wrong"]]
     kinds = []
     for k in ("급등 뒤 내림", "내림 (평소 움직임)", "급락 뒤 오름", "오름 (평소 움직임)"):
