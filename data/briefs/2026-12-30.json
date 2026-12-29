@@ -1,0 +1,129 @@
+{
+ "date": "2026-12-30",
+ "slots": {
+  "us": {
+   "slot": "us",
+   "label": "07:00 미국장",
+   "collected_at": "2026-12-30T07:34+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "나스닥",
+     "value": 24936.33,
+     "chg": -0.61,
+     "date": "2026-12-29"
+    },
+    {
+     "name": "S&P 500",
+     "value": 7393.4,
+     "chg": -0.34,
+     "date": "2026-12-29"
+    },
+    {
+     "name": "다우존스",
+     "value": 50455.94,
+     "chg": -0.05,
+     "date": "2026-12-29"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1331.28,
+     "chg": -0.15,
+     "date": "2026-12-29"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "[뉴욕증시 마감] 美 국채금리 상승·기술주 약세에 하락…나스닥 0.61%↓",
+     "source": "아주경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqeWVRYVJUTmJuMmtpVU43Y0V3LS1qZUNDaEhuT2VDV2xWelhEZEp4Ykd2Q3JWazh5R21yWWxUZUtKOThkdnZQTzUzTUdaRkpseVFhTTh0WVhlUQ?oc=5",
+     "time": "2026-12-30T07:28+09:00"
+    },
+    {
+     "title": "루멘 테크놀로지스 뉴욕 증시서 1.59% 상승 마감",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1RbEhBM2c3QWFHTGwxdVFVdUJWb2FqeVBCdl9BRHRRZjl1NldkaEd1a21ZQkdoMU0yMjhZNDhqR3ZoUC1CSmpXWDVPdw?oc=5",
+     "time": "2026-12-30T07:19+09:00"
+    },
+    {
+     "title": "미국증시, 나스닥 0.62% 하락…마이크론·SK하이닉스 ADR 약세",
+     "source": "톱스타뉴스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oUVZjaERzbDRVSmJRUjlHZlJQRHJENGNvQ2ZJOGV4eHBjMFFWeXVtV3pFRlpiNHQwWk5Ca2duclhXcktBZV9sWHRsTE45czRWX0EySGhnbUN0NC1pZXdvSFdNX3prc3VlV1ZRNVZ2S1NQQQ?oc=5",
+     "time": "2026-12-30T07:18+09:00"
+    },
+    {
+     "title": "뉴욕증시, 국채 금리 상승·반도체 규제 우려에 하락…나스닥 0.62%↓[종합]",
+     "source": "이투데이",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MbWpaNkVDcGZ6U2FkZjZxMFBhcHlHUEJUZURxcXkzMldTZ2JkdDM0SmJmSHhpLXJBVjVFUUNqTXRTd20tTkU3eTNXOXhQMU9UcUJDbA?oc=5",
+     "time": "2026-12-30T07:14+09:00"
+    },
+    {
+     "title": "미국 증시 돈의 흐름 바뀌나… AI 반도체 넘어 전력·광통신까지",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42TU43RzJFS2xuWWFQM2dIemJ6TGl3cGF4QVdRLUxiN0pxR0xwdVRoN0YxS2dWUG5mWHdvMHJYdjlpbndLa0k2TE5uWWczc0hreVp5SkM1WDVJNmRiVUJnUVN3c3QyQ244Y1RldGhTWENpZzA?oc=5",
+     "time": "2026-12-30T07:09+09:00"
+    },
+    {
+     "title": "뉴욕증시, 미국 국채금리 상승 등 영향 2거래일 연속 하락⋯엔비디아·알파벳 1%대, 엔스로픽 2%대 하락-마이크론 4%대 급락세",
+     "source": "이코노뉴스",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGQ2U5S2RvMERYMnZTaGVwa3Nxa1dkZUlhSHJWbUN6QnpXNEtrdS1Xb2FJQW5US180Z3hoNGV0c19OenYtb3pVZjZZc2w2bFRrRWFvUWlVMTlCM1haaWhvSUpCcWlDY1BST1dSdVJ3SQ?oc=5",
+     "time": "2026-12-30T07:06+09:00"
+    },
+    {
+     "title": "뉴욕증시, 국채금리 상승·구글 해킹에 하락 마감...나스닥 0.6%↓",
+     "source": "증권일보",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1USXFaajhHYmtRSWFlcHkwbi1pVzlkemdrWjNnSDIxNEFSMlBCUjVpSFRZc1dxOTU2UVlTMm41bjJxNEJuSms1Vjg1MVRfSUZGaDNjSzZKRWpESjJRc3dxTw?oc=5",
+     "time": "2026-12-30T06:59+09:00"
+    },
+    {
+     "title": "코스피 반등, 뉴욕증시 주춤.. 삼성전자·SK하이닉스 상승세 이어가나 > 뉴스",
+     "source": "지데일리",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aS0VsbEIweTV2blp2Ml9mek9SZmNOakp2NU81WjJMQW96SGwyOTNzaFBMWm9TcTZVb3c1UHA2eDNOSTU0OTZ5Zk9tUG50dTRNeGdYcnRYdGY5WnRQeENZNWxLZjNyR1lHZTBTYw?oc=5",
+     "time": "2026-12-30T06:54+09:00"
+    },
+    {
+     "title": "태피스트리 뉴욕 증시서 2%대 상승 마감하며 133달러선 안착",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYcld3NG5RSW1VTzRDa2lXM0hzNDc5ZVYyZGtpZUk4Q3dhVHJDWEpydGhpWmZST2JMamc3bldRcjZfWHNBbUh0bDlXVQ?oc=5",
+     "time": "2026-12-30T06:45+09:00"
+    },
+    {
+     "title": "쿠바 지정학적 불안에 기술주 약세… 나스닥 0.6% 하락",
+     "source": "IT조선",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vOVN5dURJYjZ2aDNfWnQxUXJFRU5qTWtVVDlNQ2NkUndsMHlZX2YzZkNETU93dmV3d2RvNV9FM1RJdmR5LTQxWHZldTRDVXNJT0s2MVNySUV5NFEwcXVkRV9iX3dOWkFtMWRHdlFtbnDSAXRBVV95cUxQd0dMY05pSGZnQi1kMGlEaU5oN25BR1hRd3BlNGVUZEtzaWhMSXdxdzNiTEJCZlpZVlh3dGlJa2dXMVdXMDluRjdWQ3BkZnZhbXl2elJTVHVLUlMtazM1aEdpRVgzMzZNU0VPVGt1OHFaS3c0OA?oc=5",
+     "time": "2026-12-30T06:38+09:00"
+    },
+    {
+     "title": "[N2 모닝 경제 브리핑-12월 30일] 美 증시, 금리 부담·반도체 수출규제 우려에 3대 지수 하락…나스닥 0.62%↓",
+     "source": "뉴스투데이",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XN2hNRFdYZUpVcXNlOFYzcWM4TXFVQTZTYzl6ejE0anpoZ3JaS3lBdEIwRkkySFlqc19PYkNBeEN4MGl3Q1VseHozVDVyVTZlZGZKcDVHbEkybDZPUmc?oc=5",
+     "time": "2026-12-30T06:25+09:00"
+    },
+    {
+     "title": "S&P500 '데드크로스' 발생…美 국채 10년물 연 5.06%로 상승[월가 업&다운]",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hWmdfc2NLU2R6WFplbElGN20wUU4xUnlsNUFTVlBIamhKYkVacGVOeDJrS3FqdmYxX2xVRnBKaTV0TkJaYkhpYkxpZ3ViTjBDM2dWcEFSaldWdw?oc=5",
+     "time": "2026-12-30T06:24+09:00"
+    },
+    {
+     "title": "미 국채금리 상승·기술주 약세에 뉴욕증시 주요 지수 이틀째 하락 마감",
+     "source": "데일리바이트",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT2x4SEEwT2pWMUFUazFfT0VUSDlxLTNiaW1oYjZMUGp5T3FFTEpxR09FZjYybmYyTFZRWi1NVXJoc19BelFLTXQ1cFRic05XRlA3bWQ3YnpObldGUWhRUi1oa1dSLVE3WTVQUUlvQzVpYXd6aFRRMWdTWk1LQmloUlV4dnRxWDltd09CdWY2LVNOUGxGY1lWUg?oc=5",
+     "time": "2026-12-30T06:23+09:00"
+    },
+    {
+     "title": "[뉴욕증시] 3대 지수 하락 마감…국채금리 상승·구글 해킹에 기술주 약세",
+     "source": "아시아경제",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91d1NUbDlBZU55WnJsd1ZWWm44bDBUX19vSmZDWmgzQUtraW1xVFlWUThnWi0tc2pzdTdFWnZ3TGdROXROYTlSZzRNX2kxbEtHdXp3a19UNjFiUVZ0MnBkcw?oc=5",
+     "time": "2026-12-30T06:20+09:00"
+    },
+    {
+     "title": "[뉴욕증시 마감] 기술주 부진에 나스닥 0.61%↓…산타랠리 기대 약화",
+     "source": "블록미디어",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sLXdNcUhpTU5ybVdpZjZpUWs0RWhJQW5ISHh4cWg3VUZheTMtUmJrWWI4NFgwYUxIVC1PcWlZOG5JbDFJMVNDNkFvVXBGaFRyNWtvRHlZVU8?oc=5",
+     "time": "2026-12-30T06:15+09:00"
+    }
+   ]
+  }
+ }
+}
