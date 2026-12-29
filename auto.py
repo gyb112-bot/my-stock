@@ -5,12 +5,15 @@
     python auto.py --save              # 기록까지 (collect.py가 평일 18시 수집 때 자동으로 부른다)
     python auto.py --us --save         # 미국 섹터 한 달 예측 (07시 수집 때, 지난 예측이 다 끝났을 때만)
 
-국내 방법 (2026-12-24 검증, 170종목 2014~2026년, '그때까지의 자료만으로' 채점)
-  - 기준: 그날 15:30 정규장 종가 → 3거래일 뒤 정규장 종가. 재료(최근 등락, 이평선 거리, 변동폭, 거래량, 코스피,
-    섹터, 환율, VIX)를 로지스틱 회귀로 합친다. 계수는 auto_model.json
-  - 오를 확률이 50%에서 12.3%p 넘게 벗어난 것 중 섹터마다 가장 확실한 1개, 하루 최대 10개
-    → 방향 적중 2018~23년 58.2%, 2024~26년 64.2% (날짜별 평균 60.5%, 59.7%). 3일에 하루쯤 나온다
-    모든 종목을 다 예측하면 52% 안팎이라 고르는 것이 핵심이다
+국내 방법 (2026-12-29 검증, 170종목 2014~2026년, '그때까지의 자료만으로' 채점)
+  - 기준: 그날 15:30 정규장 종가 → 1·2·3거래일 뒤 정규장 종가. 재료(최근 등락, 이평선 거리, 변동폭, 거래량, 코스피,
+    섹터, 환율, VIX)를 날짜별 로지스틱 회귀로 합친다. 계수는 auto_model.json
+  - 1·2·3일 중 하나라도 오를 확률이 50%에서 문턱(9.5 / 10.9 / 12.2%p)을 넘으면 후보. 섹터마다 가장 확실한 1개,
+    하루 최대 10개를 골라 그 종목의 1·2·3일 예측을 모두 적는다 (문턱을 넘은 날에는 star)
+    → 방향 적중 2018~23년 1일 56.4%, 2일 56.1%, 3일 56.5% / 2024~26년 58.3%, 58.4%, 59.7%. 10일에 7일쯤 나온다
+    문턱을 넘은 것(star)만 보면 1일 56.6/58.6%, 2일 57.4/58.2%, 3일 58.0/64.2%
+  - 말하는 확률(60~67%)은 실제 적중보다 3~10%p 높게 나오는 편이다
+  - 12/24~12/28 기록은 3일 예측만 하던 때의 것 (문턱 12.2%p)
   - 75종목으로만 만든 계산을 한 번도 안 쓴 종목 68개에 써도 58.4%, 63.3%였다 (종목을 넓혀도 되는 근거)
   - 주의: 지금 살아남은 종목으로 검증해서 '오름' 쪽은 실제보다 조금 좋게 나왔을 수 있다
 
@@ -94,14 +97,16 @@ def features(codes, sector, today):
     return pd.DataFrame(rows).T, {c: float(d.Close.iloc[-1]) for c, d in D.items()}
 
 
-def predict(X):
+def predict(X, h=3):
+    """h거래일 뒤 오를 확률과 문턱."""
     M = json.loads((ROOT / "auto_model.json").read_text(encoding="utf-8"))
     Z = pd.DataFrame({f: ((X[f].clip(*M["clip"][f]) - M["mean"][f]) / M["std"][f]).fillna(0) for f in M["features"]})
-    s = M["intercept"] + sum(Z[f] * M["coef"][f] for f in M["features"])
+    H = M["horizons"][str(h)]
+    s = H["intercept"] + sum(Z[f] * H["coef"][f] for f in M["features"])
     for f, g in (("r5", "r5n"), ("m5", "m5n")):
-        s = s + np.minimum(Z[f], 0) ** 2 * M["coef"][g]
-    s = s + np.maximum(Z["vix"], 0) ** 2 * M["coef"]["vixp"]
-    return 1 / (1 + np.exp(-s)), M["threshold"]
+        s = s + np.minimum(Z[f], 0) ** 2 * H["coef"][g]
+    s = s + np.maximum(Z["vix"], 0) ** 2 * H["coef"]["vixp"]
+    return 1 / (1 + np.exp(-s)), H["threshold"]
 
 
 def run(save=False, date=None):
@@ -120,25 +125,28 @@ def run(save=False, date=None):
     if X is None:
         print(f"확신 예측: {day}은 장이 열리지 않은 날이라 건너뜀")
         return None
-    p, th = predict(X)
-    p = p.astype(float)
-    order = (p - .5).abs().sort_values(ascending=False)
+    P = {h: predict(X, h) for h in (1, 2, 3)}
+    sure = pd.DataFrame({h: (p.astype(float) - .5).abs() / th for h, (p, th) in P.items()})      # 1을 넘으면 문턱을 넘은 것
+    order = sure.max(axis=1).sort_values(ascending=False)
     pick, used = [], set()
     for c in order.index:                                 # 섹터마다 가장 확실한 1개
-        if order[c] >= th and sector[c] not in used and len(pick) < MAX_PER_DAY:
+        if order[c] >= 1 and sector[c] not in used and len(pick) < MAX_PER_DAY:
             pick.append(c)
             used.add(sector[c])
-    print(f"확신 예측 {day}: {len(p)}종목 계산, 문턱 ±{th * 100:.1f}%p 넘은 것 {(order >= th).sum()}개")
-    out = [{"made_at": now.isoformat(timespec="minutes"), "round": 0, "group": "확신", "sector": sector[c], "ticker": c, "name": names[c],
-            "direction": "오름" if p[c] > .5 else "내림", "prob_up": round(p[c] * 100, 1), "ref_date": day, "ref_price": price[c],
-            "nth_close": 4, "target_date": None, "price": None, "ret": None, "hit": None} for c in pick]
+    print(f"확신 예측 {day}: {len(X)}종목 계산, 문턱 넘은 종목 {(order >= 1).sum()}개, 고른 것 {len(pick)}개")
+    out = []
+    for c in pick:
+        for h, (p, th) in P.items():
+            out.append({"made_at": now.isoformat(timespec="minutes"), "round": 0, "group": "확신", "sector": sector[c], "ticker": c, "name": names[c],
+                        "h": h, "star": bool(sure.loc[c, h] >= 1), "direction": "오름" if p[c] > .5 else "내림", "prob_up": round(float(p[c]) * 100, 1),
+                        "ref_date": day, "ref_price": price[c], "nth_close": h + 1, "target_date": None, "price": None, "ret": None, "hit": None})
     for q in out:
-        print(f"  [{q['sector']}] {q['name']} {q['direction']} (오름 {q['prob_up']}%) 기준 {q['ref_price']:,.0f}")
+        print(f"  [{q['sector']}] {q['name']} {q['h']}일 뒤 {q['direction']} (오름 {q['prob_up']}%){' ⭐' if q['star'] else ''} 기준 {q['ref_price']:,.0f}")
     if save:
         g["auto_last"] = day
         g["picks"] += out
         GAME.write_text(json.dumps(g, ensure_ascii=False, indent=1), encoding="utf-8")
-    return p, X
+    return P, X
 
 
 def run_us(save=False):
