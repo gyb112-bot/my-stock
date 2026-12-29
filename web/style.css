@@ -323,3 +323,4 @@ html{scroll-behavior:smooth} section.card{scroll-margin-top:100px}
 .sc-key .up{color:var(--up)} .sc-key .dn{color:var(--dn)}
 @media(max-width:600px){.fcs{grid-template-columns:1fr} .fc{padding:10px 11px} .fc .st b{font-size:12.5px;letter-spacing:-.02em}}
 .fc tbody .pr b.rg{font-size:13px;letter-spacing:-.01em} .fc .hf{font-size:12.5px;color:var(--sub);font-weight:700} .fc .hf small{display:block;font-size:11px;font-weight:400;color:var(--muted)}
+.fc td.pr{white-space:nowrap} @media(max-width:600px){.fc tbody .pr b.rg{font-size:12.5px;letter-spacing:-.03em}}
