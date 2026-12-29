@@ -444,6 +444,344 @@
    ],
    "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
    "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
+  },
+  "close": {
+   "slot": "close",
+   "label": "18:00 한국장 마감",
+   "collected_at": "2026-12-29T18:40+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5238.44,
+     "chg": 1.93,
+     "date": "2026-12-29",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "코스닥",
+     "value": 761.8,
+     "chg": 3.27,
+     "date": "2026-12-29",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1329.58,
+     "chg": -0.28,
+     "date": "2026-12-29"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "[마감시황] 코스피 1.93% 오른 5238.44 마감···배당락일 개인 5245억 순매수",
+     "source": "위클리오늘",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pV1oyOERpZnY0LVp6RDdVV2lRTmxLdm1PcERKa1JrbVBrUUt3WWM3WGlHRkFIcFQxMjlQR2dsLWpkTVctTXZjdUtrQV9jbDBYYlZudEpkbGp4LWpSZGU0d0pxdTd6LUJzQjE2ejNB?oc=5",
+     "time": "2026-12-29T18:26+09:00"
+    },
+    {
+     "title": "[마감시황] 코스피, 급락 하루 만에 1.93% 반등···배당락일에도 5238선 회복",
+     "source": "폴리뉴스 Polinews",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kV3RGV3ZqY0J2c3dqaURXT2FwSHctZnBTcUpITWtiSjk1UGdKMFc2WmFfMW04R2VnWnJrVlVId2kwYlRfX3ZJSjEwTU5DdWVSRFUzb1hOVUlwVXB2OEx2Q1JFQ0lHc3lUdG5YZGhn?oc=5",
+     "time": "2026-12-29T18:04+09:00"
+    },
+    {
+     "title": "[마감시황]코스피, 하루 만에 5,200선 회복…1.93% 오른 5,238.44",
+     "source": "남도일보",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54Z1d3TVc1aTd4VDNqY0ZrTGsxV1AxYlgtVERIVThIckZtX0NXU1N2a0Y2M29PWDU3cE1fZUo5SlZUWVBOMkw4R19ZYUlxWlpDcWRMc3NrZzVFb0lwUDMwSG9oSHJ5ZkZ5alJvSNIBcEFVX3lxTE9oSTdSZWw2clRXU0lUbzNqRkNGUERLRUV5THg2RWZjeEdCQWs2bFNZOUk2VmlKVzdIOWFTZHpvUWdxb3ZNNU9MSGg0cXJDNHg3cTNxRGM1X1o1Q0FRbUpBU19uNXFMZTI1bVVBa2ZQcVY?oc=5",
+     "time": "2026-12-29T17:08+09:00"
+    },
+    {
+     "title": "[1229마감체크] 코스피, 대내외 불확실성에도 저가 매수세 유입에 1.93% 상승... 5200선 회복",
+     "source": "인포스탁데일리",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sc3lvWWRMYldBcUxhRmlwWFB2dmlnVGxaTnFrc0hrSHdtejVOV2dyakN1SGctdlhDZHd6NVIwejFJQVpZWnNpNkJTSEpzbGUxaGVwWHFTUHU5bEtlX0thVGV3S0RYV04wSXNpdGtGeVJCMXFzMFE?oc=5",
+     "time": "2026-12-29T17:03+09:00"
+    },
+    {
+     "title": "[마감시황] 배당락에도 코스피 1.93% 반등…개인 순매수",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHb3JpM3RoVzZ5eXZSUzBKamc5eS1GcDIwLTRUM095YWF6azExak5XSXQzbmFGZ01NT2otSE5DOEltVnpQMzM1bXY4V1g3N1ZSdHhDRkQ3NW5YZVhJb3Z4dVJVcFpoT0lR?oc=5",
+     "time": "2026-12-29T17:00+09:00"
+    },
+    {
+     "title": "[마감시황] 코스피, 개인 매수세에 1.93% 상승...5200선 회복",
+     "source": "한양경제",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE02UV9uRGZKckQ1Z3c1TTBPM1hlbUJrN2l0VHlMSmdLZkF1bksxMlNqZ2hxYXNNUXhYbEZVS3RXS2hyYW5wQ2QtQ2d5WEFJaHB0Ui16dlNrMEpuOG51MjE0QkdPUWVGaTVOSW8zNU1MQWhZQQ?oc=5",
+     "time": "2026-12-29T16:48+09:00"
+    },
+    {
+     "title": "코스피, 쿠바 사태에도 1.93% 상승 5230선 마감···태양광주 폭등",
+     "source": "서울파이낸스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xM3Jiak9JQmpMMjQ4Y0VMZ2tTcDFYUkM4Wk5naWZfSjRGdWN2cnpHU05pZ2x1ejg2S1RfZ21LUWFlSUI2cVNjcWxuWGVHeEphU2l4cWFjS01mQjlGOWZNZ2pvT2Flbm9nVWc?oc=5",
+     "time": "2026-12-29T16:48+09:00"
+    },
+    {
+     "title": "외인 '사자' 돌아섰는데...2조원 던진 개미, 코스피 2%대 하락 마감",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLS2hQaHN3ODFhaGVkb2pKeWZ2a1lmZ19OSEV2THUwWnIwTkJzTHRIbk9Bcm1mVzFRVU51akdRdE51aFl2dmxuUWZ2UFg5T3haejZTMmZuM2EwV3hvc0FtVldpQXBxMldS0gFuQVVfeXFMUGNOYU9BSnpxckdBVmZQRlVmTmx3My1veHM1REhMTl9pM0twendSWDBERDZHdHA1Q0w3MHktcC1qVENVREJvN3ZHMHVMTXZmY0h2VDJEYndQZ3ZQOG0wUi0xQW11SjJWUEFhNE9XRFE?oc=5",
+     "time": "2026-12-29T16:47+09:00"
+    },
+    {
+     "title": "쿠바 공습도 배당락도 이겨낸 코스피…폐장 하루 앞두고 5238.44 마감",
+     "source": "https://www.theconnectmoney.com/",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VY2ttR2FuQ2xnejhoU0pBZnI2TC02cWItaDJ0a21LOVltdVVETnJ4dnVHcUZubGkwSFBoQlZtWXluUDdVN3RDcEJHN1hlY2pGNFNZOVBOX0JHZG9QTk1PLQ?oc=5",
+     "time": "2026-12-29T16:42+09:00"
+    },
+    {
+     "title": "[ETF 특징주] '배당 ETF의 반란' SCHD, S&P500에 21%p 앞섰다",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90QTl5RXZwSlhCUUlxRE5XUEpvLW5sZF9iQTBqRVl4N3BWUmZINnB1Mk1DMWpKQzFkSHFfVHR2Qnp5UEJXaWlCVThUWDVKTTNBRTE5X3dlRnhVSzZQ?oc=5",
+     "time": "2026-12-29T16:40+09:00"
+    },
+    {
+     "title": "배당락일에도 코스피 5,238.44 마감…코스닥 3.27% 상승",
+     "source": "스페셜타임스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55d2dOU2loUmRsLWZ3ZXFDcGdKSFBTWTdfblE5NUR5S3J3OTd2MHdKXzV3ZkZ4SXpiTXVCTEttWllIVkU1R1lNTWJjTWxDNUwwcUVlYndhcktGU3pKTDMtaW5WMlVRakQ0b3prMjdwQlQ2QlU?oc=5",
+     "time": "2026-12-29T16:39+09:00"
+    },
+    {
+     "title": "[ETF 특징주] '채권 큰손' 된 켄 피셔…TLT 물량 1337배 늘렸다, 왜",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pUGE3Y1dqOXZseHA5bnFuZ295Q3Y3dFpnQkJvb0dUbVljOWtZaGZzMHE2cGg4NzBQTzdkUUhweDFWa25EWjhpMzR6Q0Rxbm9lVlctendBNkxsMVNN?oc=5",
+     "time": "2026-12-29T16:39+09:00"
+    },
+    {
+     "title": "[특징주] 삼전, 배당락에도 1%대 상승 마감…하닉은 2.0%↑(종합)",
+     "source": "연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nV0lVaDRYOF90eFlPVlY0NkhwakpqVjVXbWNwbURkU0o5MlZ1OEVmQVA2VE9tM1RJb3Y5WjJTd2NiQndvRHptNVBkckpGcm80a3JCRWZZWG5sRm_SAWBBVV95cUxQODlaV1VwNnY3b0dVQ0dZUDFncVRvcjZaLV9iVEVXdDlJM2FRZ3hKeUNaNkdyVUI0QjlDT3ZpY3M4X09ZU09uenlWdnVaQkVMSml2cHdjMnUzT2tKdjlodUE?oc=5",
+     "time": "2026-12-29T15:52+09:00"
+    },
+    {
+     "title": "[ETF 특징주] 성탄 주간 반도체 펀드 썰물·해외 주식 펀드 뭉칫돈",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSeXFvWXk5MTlUSXVHdV9QVGNUWnFEM0tzaVhYc0xzbTBBdllEd0tNNFpMbHZfOUJlbEwwU1VzU0YyclpvQnNjdThWTGRBUUVhQXgzT0RRTWpjWXBX?oc=5",
+     "time": "2026-12-29T15:50+09:00"
+    },
+    {
+     "title": "[특징주] 안랩, 8거래일만에 하락 마감…코스닥 시총 9위(종합)",
+     "source": "연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMeV9qTWVWRUR0aUFOMEJrOVMya3lzTkxiSDRMZ21QdVNhZ1hacndWNDhhc2l3LWd1SGJFaWJla2ZqSWF5NDlGM2J2MXY0ckJudWJVd1ZSeXI1TFnSAWBBVV95cUxObm5rcElFQTZnaGo2NXllN3VWM2FzYmRoNC1fQUVGTjBJM3VZdjcxclktWkxfd3NDTThqYVd1YWxnZEwydVRXVnVRdjdaUVNiZTUzVXgtcHJLeG0wNExCcFQ?oc=5",
+     "time": "2026-12-29T15:43+09:00"
+    }
+   ],
+   "strong_sectors": [
+    {
+     "name": "에너지장비및서비스",
+     "chg": 21.09,
+     "amt": 6100,
+     "top": [
+      "한화솔루션",
+      "HD현대에너지솔루션",
+      "SK이터닉스"
+     ]
+    },
+    {
+     "name": "전기장비",
+     "chg": 17.23,
+     "amt": 8865,
+     "top": [
+      "서진시스템",
+      "데스틴파워",
+      "효성중공업"
+     ]
+    },
+    {
+     "name": "IT서비스",
+     "chg": 13.75,
+     "amt": 13737,
+     "top": [
+      "제논",
+      "LG씨엔에스",
+      "삼성에스디에스"
+     ]
+    },
+    {
+     "name": "우주항공과국방",
+     "chg": 11.2,
+     "amt": 5916,
+     "top": [
+      "스피어",
+      "한화에어로스페이스",
+      "한화시스템"
+     ]
+    },
+    {
+     "name": "핸드셋",
+     "chg": 10.18,
+     "amt": 2866,
+     "top": [
+      "KH바텍",
+      "제이앤티씨",
+      "디케이티"
+     ]
+    }
+   ],
+   "weak_sectors": [
+    {
+     "name": "통신장비",
+     "chg": 0.22,
+     "amt": 3051,
+     "top": [
+      "아이씨티케이",
+      "AP위성",
+      "RFHIC"
+     ]
+    },
+    {
+     "name": "증권",
+     "chg": 0.78,
+     "amt": 1769,
+     "top": [
+      "키움증권",
+      "미래에셋증권",
+      "메리츠금융지주"
+     ]
+    },
+    {
+     "name": "은행",
+     "chg": 0.92,
+     "amt": 2087,
+     "top": [
+      "KB금융",
+      "신한지주",
+      "하나금융지주"
+     ]
+    }
+   ],
+   "leaders": [
+    {
+     "name": "삼성전자",
+     "code": "005930",
+     "chg": 0.84,
+     "amt": 25435,
+     "industry": "반도체와반도체장비"
+    },
+    {
+     "name": "SK하이닉스",
+     "code": "000660",
+     "chg": 1.94,
+     "amt": 24913,
+     "industry": "반도체와반도체장비"
+    },
+    {
+     "name": "엔키화이트햇",
+     "code": "0091L0",
+     "chg": 4.75,
+     "amt": 7461,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "제논",
+     "code": "0158J0",
+     "chg": 29.97,
+     "amt": 5919,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "삼성SDI",
+     "code": "006400",
+     "chg": 10.82,
+     "amt": 3987,
+     "industry": "전기제품"
+    },
+    {
+     "name": "한화솔루션",
+     "code": "009830",
+     "chg": 22.25,
+     "amt": 3348,
+     "industry": "에너지장비및서비스"
+    },
+    {
+     "name": "인터엑스",
+     "code": "480200",
+     "chg": 29.26,
+     "amt": 2874,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "KH바텍",
+     "code": "060720",
+     "chg": 11.32,
+     "amt": 2609,
+     "industry": "핸드셋"
+    },
+    {
+     "name": "서진시스템",
+     "code": "178320",
+     "chg": 29.94,
+     "amt": 2355,
+     "industry": "전기장비"
+    },
+    {
+     "name": "데스틴파워",
+     "code": "273940",
+     "chg": 26.62,
+     "amt": 2252,
+     "industry": "전기장비"
+    }
+   ],
+   "hot": [
+    {
+     "name": "제논",
+     "code": "0158J0",
+     "chg": 29.97,
+     "amt": 5919,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "삼성SDI",
+     "code": "006400",
+     "chg": 10.82,
+     "amt": 3987,
+     "industry": "전기제품"
+    },
+    {
+     "name": "한화솔루션",
+     "code": "009830",
+     "chg": 22.25,
+     "amt": 3348,
+     "industry": "에너지장비및서비스"
+    },
+    {
+     "name": "인터엑스",
+     "code": "480200",
+     "chg": 29.26,
+     "amt": 2874,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "KH바텍",
+     "code": "060720",
+     "chg": 11.32,
+     "amt": 2609,
+     "industry": "핸드셋"
+    },
+    {
+     "name": "서진시스템",
+     "code": "178320",
+     "chg": 29.94,
+     "amt": 2355,
+     "industry": "전기장비"
+    },
+    {
+     "name": "데스틴파워",
+     "code": "273940",
+     "chg": 26.62,
+     "amt": 2252,
+     "industry": "전기장비"
+    },
+    {
+     "name": "다비오",
+     "code": "0012G0",
+     "chg": 14.1,
+     "amt": 1505,
+     "industry": "소프트웨어"
+    }
+   ],
+   "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
+   "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
   }
  }
 }
