@@ -624,7 +624,7 @@ function drawScore() {
     return `<div class="sc-h">📈 추천 <span class="sub">섹터마다 오를 확률이 가장 높은 종목 1개 · ${now.length ? start(now[0][0]) : md(day)} 기준 · 누르면 하루씩 보여요</span></div>
       ${good.length ? cards(good) : `<div class="sub" style="margin:4px 0 6px">지금은 기준(평균 56% 이상)을 넘은 종목이 없어요.</div>`}
       <div class="sub" style="margin:0 0 4px">추천은 과거에 54~57% 올랐어요 (아무 종목이나 고르면 49%).</div>
-      ${weak.length ? `<details class="sc-more"${good.length ? "" : " open"}><summary>약한 후보 ${weak.length}개 (52~56%, 과거 적중 51~53%로 동전과 비슷)</summary>${cards(weak)}</details>` : ""}
+      ${weak.length ? `<details class="sc-more"${good.length ? "" : " open"}><summary>약한 후보 ${weak.length}개 (과거에 49~52% 올라 동전 던지기와 같아요, 참고만)</summary>${cards(weak)}</details>` : ""}
       ${past.length ? `<details class="sc-more"><summary>전에 추천한 것 ${past.length}개 (채점 기다리는 중)</summary>${cards(past)}</details>` : ""}`; };
   const daily = wait.filter(p => p.src === "관심" && p.ref == null), byConf = l => l.sort((a, b) => Math.abs(b.prob - 50) - Math.abs(a.prob - 50) || a.name.localeCompare(b.name));
   const usWait = byConf(usa.filter(p => p.hit == null)), usDone = usa.filter(p => p.hit != null);
