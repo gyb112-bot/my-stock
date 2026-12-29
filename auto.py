@@ -111,6 +111,29 @@ def predict(X, h=3):
     return 1 / (1 + np.exp(-s)), H["threshold"]
 
 
+def recommend(P, X, sector, skip=()):
+    """섹터마다 오를 확률(1~5일 평균)이 가장 높은 종목 1개. 56% 이상은 추천(star), 52~56%는 약한 후보. 최대 10개.
+
+    2026-12-29 검증 (170종목, '그때까지의 자료만으로'): 섹터 1등이면서 56% 이상이면 1~5일 뒤 오른 비율
+    2018~23년 54.2/53.7/54.3/55.5/55.2%, 2024~26년 54.2/55.9/57.2/56.3/56.5% (아무 종목은 48~49%). 날짜마다 따로 평균하면 5일 뒤 53%.
+    5일 새 20% 넘게 떨어졌거나 섹터보다 20%p 넘게 더 떨어진 종목은 뺀다: 회사 사정(자금난, 대주주 매도 등)인 경우가 많고
+    과거에도 되오름이 뚜렷하지 않았다 (2018~23년 약 50%). 빼도 전체 성적은 그대로거나 조금 낫다.
+    그냥 섹터 1등이면 50~52%, 52% 이상만 고르면 51~53%라 동전과 비슷하다. 56% 이상은 2024년 뒤 10일에 4일꼴로 나온다.
+    """
+    avg = pd.DataFrame({h: p.astype(float) for h, (p, _) in P.items()}).mean(axis=1).sort_values(ascending=False)
+    out, used = [], set()
+    for c in avg.index:
+        if avg[c] < .52 or len(out) >= 10:
+            break
+        r5, s5, d20 = (float(X.loc[c, k]) for k in ("r5", "s5", "d20"))
+        if c in skip or sector[c] in used or r5 <= -20 or r5 - s5 <= -20:
+            continue
+        used.add(sector[c])
+        why = f"최근 5일 {r5:+.1f}% (같은 섹터 {s5:+.1f}%), 20일 평균보다 {d20:+.1f}%"
+        out.append((c, bool(avg[c] >= .56), why))
+    return out
+
+
 def run(save=False, date=None):
     now = dt.datetime.now(KST)
     today = pd.Timestamp(date or now.date())
@@ -148,6 +171,11 @@ def run(save=False, date=None):
                 out.append({"made_at": now.isoformat(timespec="minutes"), "round": 0, "group": "고정", "sector": sector[c], "ticker": c, "name": names[c],
                             "h": h, "direction": "오름" if p[c] > .5 else "내림", "prob_up": round(float(p[c]) * 100, 1),
                             "ref_date": day, "ref_price": price[c], "nth_close": h + 1, "target_date": None, "price": None, "ret": None, "hit": None})
+    for c, star, why in recommend(P, X, sector, FIXED):
+        for h, (p, th) in P.items():
+            out.append({"made_at": now.isoformat(timespec="minutes"), "round": 0, "group": "추천", "sector": sector[c], "ticker": c, "name": names[c],
+                        "h": h, "star": star, "why": why, "direction": "오름" if p[c] > .5 else "내림", "prob_up": round(float(p[c]) * 100, 1),
+                        "ref_date": day, "ref_price": price[c], "nth_close": h + 1, "target_date": None, "price": None, "ret": None, "hit": None})
     for q in out:
         print(f"  [{q['sector']}] {q['name']} {q['h']}일 뒤 {q['direction']} (오름 {q['prob_up']}%){' ⭐' if q.get('star') else ''} 기준 {q['ref_price']:,.0f}")
     if save:
