@@ -535,7 +535,7 @@ function predictions() {
   const a = (state.score?.rows || []).filter(r => r.direction).map(r => ({ src: "관심", ticker: r.ticker, name: r.name, dir: r.direction,
     from: r.ref_date, ret: r.ret3, hit: r.status === "끝" ? r.dir_hit : null }));
   const b = (state.game?.picks || []).map(p => ({ src: p.group === "확신" ? "확신" : p.group === "미국섹터" ? "미국" : p.group ? "관심" : "놀이", ticker: p.ticker, name: p.name, dir: p.direction, prob: p.prob_up, from: p.ref_date,
-    to: p.target_date || p.due, ref: p.ref_price, basis: p.basis, why: p.why, sec: p.sector, now: p.now, rv: p.review, h: p.h || (p.group === "미국섹터" ? null : 3), star: p.star, ret: p.ret, hit: p.hit }));
+    to: p.target_date || p.due, ref: p.ref_price, basis: p.basis, why: p.why, sec: p.sector, now: p.now, rv: p.review, h: p.h || (p.group === "미국섹터" ? null : 3), star: p.star, at: p.made_at, pred: p.pred, lo: p.lo, hi: p.hi, end: p.price, inr: p.in_range, ret: p.ret, hit: p.hit }));
   return [...a, ...b];
 }
 // 기다리는 예측의 지금 가격 (기준일 뒤에 새로 받은 가격이 있을 때만)
@@ -571,109 +571,6 @@ function drawScore() {
     `동전 던지기(50%)${r > 50 ? "보다 잘 맞히고 있어요" : r < 50 ? "보다 못 맞히고 있어요" : "와 같아요"}.${done.length < 30 ? ` 다만 ${done.length}건뿐이라 실력을 말하기엔 아직 적어요.` : ""}`;
   const small = (label, l) => `<div>${label}<b>${rate(l) == null ? "—" : rate(l) + "%"}</b>${hits(l)}/${l.length}건</div>`;
   const brier = state.game?.summary?.brier;
-  const when = `${f.date ? esc(md(f.date)) + " 거래 기준" : ""}`;
-  const px = s.stats?.price;
-  const money = sh => {   // 주 수 × 현재가 = 대략 금액
-    if (sh == null || !px) return "—";
-    const v = sh * px, a = Math.abs(v), sign = v > 0 ? "+" : v < 0 ? "−" : "";
-    return sign + (a >= 1e8 ? bigWon(a) : `${Math.round(a / 1e4).toLocaleString("ko-KR")}만`) + "원";
-  };
-  const WHO = ["외국인", "기관", "개인"];
-  const verb = v => v > 0 ? "샀어요" : v < 0 ? "팔았어요" : "거의 안 했어요";
-  let h = `<div class="box ${f.watch ? "box-watch" : ""}"><h3>수급 · 누가 사고 팔았나 <span class="sub" style="margin:0;font-weight:400">${when}</span></h3>`;
-  // 한 줄 요약 (최근 5일 합계)
-  const parts = WHO.filter(w => f[w]).map(w => {
-    const x = f[w], st = Math.abs(x.streak) >= 3 ? ` (${Math.abs(x.streak)}일 연속)` : "";
-    return `<b>${w}</b>은 <b class="${cls(x.sum5)}">${money(Math.abs(x.sum5 || 0)).replace("+", "")}</b> ${verb(x.sum5)}${st}`;
-  });
-  h += `<div class="fsum">최근 5일 동안 ${parts.join(", ")}.</div>`;
-  // 칸 그림: 한 칸 = 하루. 빨강 = 산 날, 파랑 = 판 날, 진할수록 많이
-  if (f.days?.length) {
-    const d = f.days.slice().reverse();     // 왼쪽이 오래된 날
-    const cell = (v, mx) => {
-      const a = v ? Math.max(.18, Math.min(1, Math.abs(v) / mx)) : 0;
-      const bg = !v ? "#e5e8eb" : v > 0 ? `rgba(240,68,82,${a})` : `rgba(49,130,246,${a})`;
-      return `<i style="background:${bg}"></i>`;
-    };
-    h += `<div class="fgrid"><span></span><div class="fdays"><span>${esc(md(d[0].date))}</span><span>→ ${esc(md(d[d.length - 1].date))} (최근)</span></div><span class="r">5일 합계</span>`;
-    for (const w of WHO) {
-      if (!f[w]) continue;
-      const mx = Math.max(1, ...d.map(r => Math.abs(r[w] || 0)));
-      h += `<span class="fwho">${w}</span><div class="fcells">${d.map(r => cell(r[w], mx)).join("")}</div><span class="r ${cls(f[w].sum5)}"><b>${money(f[w].sum5)}</b></span>`;
-    }
-    h += `</div><div class="flegend"><span><i style="background:rgba(240,68,82,.85)"></i>산 날</span><span><i style="background:rgba(49,130,246,.85)"></i>판 날</span><span>색이 진할수록 많이 · 한 칸 = 하루</span></div>`;
-    h += `<details class="fnum"><summary>날짜별 숫자 보기</summary><table><tr><th>날짜</th>${WHO.map(w => `<th>${w}</th>`).join("")}</tr>` +
-      f.days.map(r => `<tr><td>${esc(md(r.date))}</td>${WHO.map(w => `<td class="${cls(r[w])}">${money(r[w])}</td>`).join("")}</tr>`).join("") +
-      `</table><div class="sub" style="margin:6px 0 0">금액은 산·판 주식 수 × 현재가로 계산한 대략 값이에요.</div></details>`;
-  }
-  // 평소와 다른 점 (뜻 풀이 포함)
-  h += `<div class="sec-title" style="margin-top:14px">평소와 다른 점</div>`;
-  h += f.signals.length ? f.signals.map(x => `<div class="sigrow"><span class="sig ${x.dir}"><span class="${x.dir}">${esc(x.text)}</span></span>${meaning(x) ? `<div class="mean">${esc(meaning(x))}</div>` : ""}</div>`).join("")
-    : `<div class="sub" style="margin:0 0 8px">평소와 크게 다른 점은 없어요</div>`;
-  if (f.보유율 || f.공매도) {
-    h += `<div class="kv" style="margin-top:6px">`;
-    if (f.보유율) h += `<div>외국인 보유율<b>${f.보유율.now.toFixed(2)}%</b><span class="${cls(f.보유율.chg20)}">20일 동안 ${f.보유율.chg20 > 0 ? "+" : ""}${f.보유율.chg20.toFixed(2)}%p</span></div>`;
-    if (f.공매도) h += `<div>공매도 비중<b>${f.공매도.today == null ? "—" : f.공매도.today.toFixed(1) + "%"}</b>평소 ${f.공매도.avg == null ? "—" : f.공매도.avg.toFixed(1) + "%"}</div>`;
-    h += `</div>`;
-  }
-  if (f.notes?.length) h += `<div class="sub" style="margin:8px 0 0">${f.notes.map(esc).join(" · ")}</div>`;
-  return h + `</div>`;
-}
-
-// ── 읽는 법·성적·안내 ─────────────────────────────────
-function drawGuide() {
-  $("guide-ma").innerHTML = guideHTML(MA_GUIDE);
-  $("guide-flow").innerHTML = guideHTML(GUIDE);
-  $("guide-box").innerHTML = guideHTML(BOX_GUIDE);
-}
-// 매일 평가(score.json)와 맞추기 놀이(game.json)를 한 모양으로 합친다
-function predictions() {
-  const a = (state.score?.rows || []).filter(r => r.direction).map(r => ({ src: "관심", ticker: r.ticker, name: r.name, dir: r.direction,
-    from: r.ref_date, ret: r.ret3, hit: r.status === "끝" ? r.dir_hit : null }));
-  const b = (state.game?.picks || []).map(p => ({ src: p.group === "확신" ? "확신" : p.group === "미국섹터" ? "미국" : p.group ? "관심" : "놀이", ticker: p.ticker, name: p.name, dir: p.direction, prob: p.prob_up, from: p.ref_date,
-    to: p.target_date || p.due, ref: p.ref_price, basis: p.basis, why: p.why, sec: p.sector, now: p.now, rv: p.review, h: p.h || (p.group === "미국섹터" ? null : 3), star: p.star, ret: p.ret, hit: p.hit }));
-  return [...a, ...b];
-}
-// 기다리는 예측의 지금 가격 (기준일 뒤에 새로 받은 가격이 있을 때만)
-function nowPrice(p) {
-  const s = (state.latest?.stocks || []).find(x => x.ticker === p.ticker)?.stats;
-  let v = p.now?.price ?? s?.price, d = p.now?.date ?? s?.date;
-  if (v == null) for (const slot of Object.values(state.briefs[(state.index?.briefs || []).slice(-1)[0]]?.slots || {}))
-    for (const x of slot.indices || []) if (x.name === p.name) { v = x.value; d = x.date; }
-  if (v == null || !d || !(p.basis ? d >= p.from : d > p.from)) return null;
-  return { v, ret: (v / p.ref - 1) * 100 };
-}
-// 틀린 이유 검토: 원인별 개수, 크게 빗나간 예측, 유형별 성적과 경고
-function reviewHTML() {
-  const v = state.game?.review; if (!v?.n) return "";
-  const C = [["시장", "시장 전체가 반대로"], ["섹터", "섹터가 통째로 반대로"], ["종목", "그 종목만 따로"], ["작은 흔들림", "1% 안쪽 (이유 없음)"]];
-  const big = state.game.picks.filter(p => p.review?.big).sort((a, b) => Math.abs(b.review.ret) - Math.abs(a.review.ret));
-  const seen = new Set(), bigs = big.filter(p => !seen.has(p.ticker) && seen.add(p.ticker)).slice(0, 5);
-  const st = k => k.alert ? `<b class="no">⚠ 방법 다시 보기</b>` : k.n < 20 || k.days < 5 ? `자료 쌓는 중 (${k.n}/20건)` : `<b class="ok">말한 확률만큼 맞는 중</b>`;
-  return `<div class="sc-h">🔍 왜 틀렸나 <span class="sub">매일 아침·저녁 자동 검토 · 예측 ${v.n}개 중 반대로 간 것 ${v.wrong}개</span></div>
-    <div class="rv-c">${C.map(([k, t]) => `<div>${t}<b>${v.causes[k] || 0}개</b></div>`).join("")}</div>
-    ${bigs.length ? `<div class="rv-b"><b>크게 빗나간 예측 (7% 넘게)</b>${bigs.map(p => { const r = p.review; return `<p><b>${esc(p.name)}</b> ${md(p.ref_date)}에 ${p.direction} 예측 → ${pct(r.ret, 1)} = 시장 ${pct(r["시장"], 1)}, ${esc(r.sector_name || "섹터")} ${pct(r["섹터"], 1)}, 이 종목만 ${pct(r["종목"], 1)}${r.news?.length ? `<br><span>${esc(r.news[0])}</span>` : ""}</p>`; }).join("")}</div>` : ""}
-    <div class="rv-k">${v.kinds.map(k => `<div><span>${esc(k.kind)}${k.kind === "급등 뒤 내림" ? `<small>틀리면 크게 틀리기 쉬운 유형</small>` : ""}</span><span>${k.n ? `${k.hit}/${k.n} 맞음` : "채점 전"}${k.waiting ? ` · 대기 ${k.waiting}` : ""}</span><span>${st(k)}</span></div>`).join("")}</div>`;
-}
-function drawScore() {
-  const every = predictions(), all = every.filter(p => p.src !== "미국"), usa = every.filter(p => p.src === "미국");
-  if (!all.length) { $("score").innerHTML = `<div class="sub" style="margin:10px 0 0">아직 채점할 예측이 없어요. 예측하고 3거래일이 지나면 자동으로 채점돼요.</div>`; return; }
-  const done = all.filter(p => p.hit != null).sort((a, b) => b.from.localeCompare(a.from) || a.name.localeCompare(b.name));
-  const wait = all.filter(p => p.hit == null);
-  const hits = l => l.filter(p => p.hit).length, rate = l => l.length ? Math.round(hits(l) / l.length * 100) : null;
-  const r = rate(done), arrow = d => `<b class="${d === "오름" ? "up" : "dn"}">${d === "오름" ? "↑ 오름" : "↓ 내림"}</b>`;
-  const val = (v, t) => /^\d+$/.test(t) ? num(v) + "원" : v.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-  const verdict = r == null ? "아직 채점이 끝난 예측이 없어요." :
-    `동전 던지기(50%)${r > 50 ? "보다 잘 맞히고 있어요" : r < 50 ? "보다 못 맞히고 있어요" : "와 같아요"}.${done.length < 30 ? ` 다만 ${done.length}건뿐이라 실력을 말하기엔 아직 적어요.` : ""}`;
-  const small = (label, l) => `<div>${label}<b>${rate(l) == null ? "—" : rate(l) + "%"}</b>${hits(l)}/${l.length}건</div>`;
-  const brier = state.game?.summary?.brier;
-  const card = p => { const n = nowPrice(p), good = n && (p.dir === "오름" ? n.ret > 0 : n.ret < 0);
-    return `<div class="pk"><div class="pk-t"><span class="pk-n">${esc(p.name)}</span>${arrow(p.dir)}</div>
-      <div class="pk-p"><i style="width:${p.prob}%"></i></div><div class="pk-m">오를 확률 <b>${p.prob}%</b></div>
-      <div class="pk-m">예측일 <b>${md(p.from)}</b> → 채점일 <b>${md(p.to)}</b> 종가</div>
-      <div class="pk-m">기준 ${val(p.ref, p.ticker)}${p.basis ? (p.basis.includes("장중") ? ` (${md(p.from)} 장중 가격)` : " (장 시작 전 가격)") : ` (${md(p.from)} 종가)`}</div>
-      <div class="pk-m">${n ? `지금 ${val(n.v, p.ticker)} <b class="${cls(n.ret)}">${pct(n.ret, 1)}</b> · <span class="pk-g ${good ? "ok" : "no"}">${n.ret === 0 ? "그대로" : good ? "맞는 중" : "틀리는 중"}</span>` : "아직 새 가격이 없어요"}</div>
-      ${p.why ? `<div class="pk-w">${esc(p.why)}</div>` : ""}</div>`; };
   const when = p => `<span class="d"><i>예측</i> ${md(p.from)}${p.to ? `<br><i>채점</i> <b>${md(p.to)}</b>` : ""}</span>`;
   // 예측과 반대로 간 이유 (review.py가 매일 아침·저녁에 나눠 적은 것)
   const why = p => { const v = p.rv; if (!v?.wrong || v.cause === "작은 흔들림") return "";
@@ -694,17 +591,21 @@ function drawScore() {
     const tables = [...tb.values()].sort((a, b) => b[0][0].from.localeCompare(a[0][0].from) || b.length - a.length);
     return { tables, old: R.filter(v => v.length < 4).flat().filter(p => p.hit == null).sort((a, b) => b.from.localeCompare(a.from) || a.name.localeCompare(b.name) || a.h - b.h), has };
   };
-  const cell = p => { const n = p.hit != null ? { ret: p.ret } : nowPrice(p), ok = p.hit != null ? p.hit : !n || n.ret === 0 ? null : (n.ret > 0) === (p.dir === "오름"), c = Math.round(p.dir === "오름" ? p.prob : 100 - p.prob);
-    return `<td class="${p.dir === "오름" ? "up" : "dn"}${c >= 57 ? " hi" : ""}${p.hit != null ? " fin" : ""}"><b>${p.dir === "오름" ? "↑" : "↓"}${c}%</b><em class="${ok ? "ok" : "no"}">${ok == null ? "대기" : p.hit != null ? `${ok ? "맞음" : "틀림"}<br>${pct(p.ret, 1)}` : ok ? "맞는 중" : "틀리는 중"}</em></td>`; };
-  const table = (t, cut) => { const f = t[0], conf = v => Math.max(...v.map(p => Math.abs(p.prob - 50)));
-    const L = t.slice().sort((a, b) => conf(b) - conf(a)), line = v => { const p = v[0], n = nowPrice(v.find(x => x.hit == null) || p), w = v.map(why).find(Boolean);
-      return `<tr><th><b>${esc(p.name)}</b><small>${val(p.ref, p.ticker)}</small>${n ? `<small>지금 <i class="${cls(n.ret)}">${pct(n.ret, 1)}</i></small>` : ""}</th>${v.map(cell).join("")}</tr>${w ? `<tr class="w"><td colspan="${v.length + 1}">${w}</td></tr>` : ""}`; };
-    const head = `<thead><tr><th>예측 <b>${md(f[0].from)}</b><small>${f[0].basis ? (f[0].basis.includes("장중") ? "장중 가격" : "장 시작 전") : "종가"} 기준</small></th>${f.map(p => `<td>${p.h}일 뒤<b>${md(p.to)}</b></td>`).join("")}</tr></thead>`;
-    const T = l => `<table class="ft">${head}<tbody>${l.map(line).join("")}</tbody></table>`;
+  // 종목 한 장: 얼마일 때 예측했고, 1~5일 뒤 얼마로 보는지
+  const gap = (v, ref) => { const x = (v / ref - 1) * 100; return `<i class="${Math.abs(x) < .05 ? "" : cls(x)}">${pct(x, 1)}</i>`; };
+  const start = p => p.basis ? `${md(p.from)} ${p.basis.includes("장중") ? new Date(p.at).toLocaleTimeString("ko-KR", { hour: "numeric", minute: "2-digit", timeZone: "Asia/Seoul" }) : "장 시작 전"}` : `${md(p.from)} 종가`;
+  const fcard = (v, open) => { const p = v[0], e = v[v.length - 1], n = nowPrice(v.find(x => x.hit == null) || p), w = v.map(why).find(Boolean), P = x => val(x, p.ticker);
+    const line = q => { const now = q.hit != null ? { ret: q.ret } : nowPrice(q), ok = q.hit != null ? q.hit : !now || now.ret === 0 ? null : (now.ret > 0) === (q.dir === "오름"), c = Math.round(q.dir === "오름" ? q.prob : 100 - q.prob);
+      return `<tr${q.hit != null ? ` class="fin"` : ""}><th>${q.h}일 뒤<b>${md(q.to)}</b></th><td class="pr">${q.pred ? `<b>${P(q.pred)}</b> ${gap(q.pred, q.ref)}<small>${P(q.lo).replace("원", "")} ~ ${P(q.hi)}</small>` : "—"}</td>
+        <td class="${q.dir === "오름" ? "up" : "dn"}${c >= 57 ? " hi" : ""}"><b>${q.dir === "오름" ? "↑" : "↓"}${c}%</b></td><td class="rs">${q.hit != null ? `<b>${P(q.end)}</b><em class="${ok ? "ok" : "no"}">${ok ? "맞음" : "틀림"}</em>` : `<em class="${ok ? "ok" : ""}">${ok == null ? "대기" : ok ? "맞는 중" : "틀리는 중"}</em>`}</td></tr>`; };
+    return `<details class="fc"${open ? " open" : ""}><summary><b class="nm">${esc(p.name)}</b>${p.sec ? `<small>${esc(p.sec)}</small>` : ""}<span class="go">${P(p.ref)} → ${md(e.to)} <b>${e.pred ? P(e.pred) : "—"}</b> ${e.pred ? gap(e.pred, p.ref) : ""}</span></summary>
+      <div class="st"><span>예측한 때 <b>${start(p)}</b></span><span>그때 가격 <b>${P(p.ref)}</b></span><span>지금 <b>${n ? `${P(n.v)} <i class="${cls(n.ret)}">${pct(n.ret, 1)}</i>` : "—"}</b></span></div>
+      <table><thead><tr><th>채점일</th><td class="pr">예상 가격 <small>10번 중 7번은 이 사이</small></td><td>방향 확률</td><td class="rs">결과</td></tr></thead><tbody>${v.map(line).join("")}</tbody></table>${w ? `<div class="wy">${w}</div>` : ""}</details>`; };
+  const table = (t, cut, open) => { const conf = v => Math.max(...v.map(p => Math.abs(p.prob - 50))), L = t.slice().sort((a, b) => conf(b) - conf(a)), T = l => `<div class="fcs">${l.map(v => fcard(v, open)).join("")}</div>`;
     return T(L.slice(0, cut)) + (L.length > cut ? `<details class="sc-more"><summary>나머지 ${L.length - cut}개 더 보기</summary>${T(L.slice(cut))}</details>` : ""); };
   const section = (src, title, sub, cut) => { const b = board(src); if (!b.tables.length && !b.old.length) return "";
     const again = b.old.filter(p => b.has.has(p.ticker + p.from)), prev = b.old.filter(p => !b.has.has(p.ticker + p.from)), list = [...prev, ...again];
-    return `<div class="sc-h">${title} <span class="sub">${sub}</span></div>${b.tables.map(t => table(t, cut)).join("")}
+    return `<div class="sc-h">${title} <span class="sub">${sub}</span></div>${b.tables.map(t => table(t, cut, src !== "관심")).join("")}
       ${list.length ? `<details class="sc-more"${b.tables.length ? "" : " open"}><summary>전에 적은 예측 ${list.length}개 (3일 뒤 위주)</summary><div class="sc-many">${list.map(mrow).join("")}</div></details>` : ""}`; };
   const daily = wait.filter(p => p.src === "관심" && p.ref == null), byConf = l => l.sort((a, b) => Math.abs(b.prob - 50) - Math.abs(a.prob - 50) || a.name.localeCompare(b.name));
   const usWait = byConf(usa.filter(p => p.hit == null)), usDone = usa.filter(p => p.hit != null);
@@ -716,10 +617,10 @@ function drawScore() {
       <div class="sc-bar"><i style="width:${r || 0}%"></i><u></u><em>동전 던지기 50%</em></div><p>${verdict}</p></div>
     <div class="score-big sc-3">${small("⭐ 확신 예측", done.filter(p => p.src === "확신"))}${small("맞추기 놀이", done.filter(p => p.src === "놀이"))}${small("관심종목", done.filter(p => p.src === "관심"))}
       <div>확률 오차<b>${brier == null ? "—" : brier.toFixed(3)}</b>0.25보다 낮아야 실력</div></div>
-    <div class="sc-key"><b>보는 법</b> 한 줄이 한 종목이에요. 맨 위 날짜가 <b>채점일</b>, 칸의 <b class="up">↑</b>오름 <b class="dn">↓</b>내림 옆 숫자가 그렇게 될 확률이에요. 색이 칠해진 칸은 확률 57% 이상. 채점일 종가가 나오면 “맞음/틀림”으로 확정돼요.</div>
+    <div class="sc-key"><b>보는 법</b> “예측한 때”의 가격에서 출발해 1~5일 뒤 얼마가 될지예요. 굵은 가격이 예상, 아래 작은 글씨는 10번 중 7번 들어올 범위예요. 맞음/틀림은 채점일 종가가 그때 가격보다 올랐는지 내렸는지로 정해요.${state.game?.summary?.range?.n ? `<br>지금까지 범위 안에 들어온 것: ${state.game.summary.range.in}/${state.game.summary.range.n}` : ""}</div>
     ${section("놀이", "지금 걸어둔 예측", "직접 물어본 종목 + 그날 가장 크게 기운 종목", 8)}
     ${section("확신", "⭐ 확신 예측", "매일 저녁 170종목을 계산해 확률이 크게 기운 것만, 섹터마다 1개 · 과거 적중 56~60%", 10)}
-    ${section("관심", "관심종목 예측", "이 사이트에서 원래 보던 종목 · 확률이 크게 기운 순", 5)}
+    ${section("관심", "관심종목 예측", "이 사이트에서 원래 보던 종목 · 누르면 하루씩 보여요", 5)}
     ${reviewHTML()}
     ${usa.length ? `<details class="sc-more"><summary>🇺🇸 미국 섹터 한 달 예측 ${usWait.length}개${usDone.length ? ` · ${hits(usDone)}/${usDone.length} 맞음` : ""}</summary><div class="sub" style="margin:0 0 4px">20거래일 뒤 오를 확률 · 과거에 오른 비율이라 위 성적에는 넣지 않아요</div><div class="sc-many">${usWait.map(mrow).join("")}</div></details>` : ""}
     ${daily.length ? `<div class="sc-wait">채점 기다리는 매일 평가 ${daily.length}건: ${daily.map(p => `${esc(p.name)} ${p.dir === "오름" ? "↑" : "↓"}`).join(" · ")}</div>` : ""}
