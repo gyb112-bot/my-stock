@@ -308,3 +308,8 @@ html{scroll-behavior:smooth} section.card{scroll-margin-top:100px}
 .sc-row .d{font-size:11.5px;line-height:1.35;white-space:nowrap} .sc-row .d i{font-style:normal;color:var(--muted)} .sc-row .d b{color:var(--text)}
 #score .sc-row{grid-template-columns:64px minmax(0,1fr) auto 52px 58px} @media(max-width:600px){#score .sc-row{grid-template-columns:58px minmax(0,1fr) auto 44px 50px;gap:4px}}
 .sc-many .sc-row .n{white-space:normal;overflow:visible;word-break:keep-all}
+#score .sc-row .y{grid-column:2/-1;font-size:12px;color:var(--sub);line-height:1.4;margin-top:1px} #score .sc-row .y b{color:#d9480f}
+.rv-c{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;font-size:12px;color:var(--sub)} .rv-c div{background:var(--soft);border-radius:10px;padding:9px 11px} .rv-c b{display:block;font-size:17px;color:var(--text)}
+.rv-b{margin:8px 0 0;font-size:13px;color:var(--sub);line-height:1.5} .rv-b p{margin:6px 0 0} .rv-b b{color:var(--text)} .rv-b span{color:var(--muted);font-size:12px}
+.rv-k{margin:8px 0 0;font-size:13px} .rv-k div{display:grid;grid-template-columns:1.3fr 1fr 1.2fr;gap:8px;padding:7px 0;border-top:1px solid var(--line)} .rv-k small{display:block;font-size:11px;color:var(--muted)} .rv-k .no{color:#d9480f} .rv-k .ok{color:#16a34a}
+@media(max-width:600px){.rv-c{grid-template-columns:1fr 1fr} .rv-k{font-size:12px}}

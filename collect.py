@@ -39,6 +39,7 @@ import requests
 import auto
 import closes
 import game
+import review
 from sectors import ABOUT, SECTORS, US_DOMAINS
 from watchlist import WATCHLIST
 
@@ -663,6 +664,11 @@ def main(argv):
         game.score()
     except Exception as e:
         print("맞추기 놀이 채점 실패:", type(e).__name__, e)
+    if s in ("us", "close"):
+        try:
+            review.run(news)
+        except Exception as e:
+            print("예측 검토 실패:", type(e).__name__, e)
     write_index()
     return 0
 
