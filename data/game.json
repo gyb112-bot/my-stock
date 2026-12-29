@@ -147,14 +147,10 @@
    "ref_date": "2026-12-23",
    "ref_price": 929000,
    "target_date": "2026-12-29",
-   "price": null,
-   "ret": null,
-   "hit": null,
+   "price": 921000.0,
+   "ret": -0.86,
+   "hit": false,
    "why": "간밤 미국 반도체 반등(+1.7%). 최근 시장보다 약하고 일본 MLCC 경쟁사도 하락",
-   "now": {
-    "date": "2026-12-29",
-    "price": 921000.0
-   },
    "review": {
     "date": "2026-12-29",
     "ret": -0.6,
@@ -180,14 +176,10 @@
    "ref_date": "2026-12-23",
    "ref_price": 180800,
    "target_date": "2026-12-29",
-   "price": null,
-   "ret": null,
-   "hit": null,
+   "price": 181100.0,
+   "ret": 0.17,
+   "hit": false,
    "why": "채점일 12/29가 배당락일 (예상 배당 2.5~3.5%)",
-   "now": {
-    "date": "2026-12-29",
-    "price": 181100.0
-   },
    "review": {
     "date": "2026-12-29",
     "ret": 0.0,
@@ -230,15 +222,11 @@
    "ref_date": "2026-12-24",
    "ref_price": 949000,
    "target_date": "2026-12-29",
-   "price": null,
-   "ret": null,
-   "hit": null,
+   "price": 921000.0,
+   "ret": -2.95,
+   "hit": true,
    "basis": "예측 당시 가격 (장 시작 전)",
    "why": "간밤 미국장 호재가 이미 가격에 반영됨. 비슷하게 높게 출발한 날 뒤 3일째 종가가 더 높았던 비율 약 46%",
-   "now": {
-    "date": "2026-12-29",
-    "price": 921000.0
-   },
    "review": {
     "date": "2026-12-29",
     "ret": -2.7,
@@ -264,13 +252,9 @@
    "group": "관심종목",
    "direction": "내림",
    "target_date": "2026-12-29",
-   "price": null,
-   "ret": null,
-   "hit": null,
-   "now": {
-    "date": "2026-12-29",
-    "price": 1157000.0
-   },
+   "price": 1157000.0,
+   "ret": -3.1,
+   "hit": true,
    "review": {
     "date": "2026-12-29",
     "ret": -2.1,
@@ -296,13 +280,9 @@
    "group": "관심종목",
    "direction": "내림",
    "target_date": "2026-12-29",
-   "price": null,
-   "ret": null,
-   "hit": null,
-   "now": {
-    "date": "2026-12-29",
-    "price": 291500.0
-   },
+   "price": 291500.0,
+   "ret": 0.87,
+   "hit": false,
    "review": {
     "date": "2026-12-29",
     "ret": 1.0,
@@ -330,13 +310,9 @@
    "group": "관심종목",
    "direction": "내림",
    "target_date": "2026-12-29",
-   "price": null,
-   "ret": null,
-   "hit": null,
-   "now": {
-    "date": "2026-12-29",
-    "price": 31250.0
-   },
+   "price": 31250.0,
+   "ret": 10.04,
+   "hit": false,
    "review": {
     "date": "2026-12-29",
     "ret": -1.8,
@@ -362,13 +338,9 @@
    "group": "관심종목",
    "direction": "내림",
    "target_date": "2026-12-29",
-   "price": null,
-   "ret": null,
-   "hit": null,
-   "now": {
-    "date": "2026-12-29",
-    "price": 105000.0
-   },
+   "price": 105000.0,
+   "ret": 1.55,
+   "hit": false,
    "review": {
     "date": "2026-12-29",
     "ret": 1.4,
@@ -396,13 +368,9 @@
    "group": "관심종목",
    "direction": "오름",
    "target_date": "2026-12-29",
-   "price": null,
-   "ret": null,
-   "hit": null,
-   "now": {
-    "date": "2026-12-29",
-    "price": 13830.0
-   },
+   "price": 13830.0,
+   "ret": -0.43,
+   "hit": false,
    "review": {
     "date": "2026-12-29",
     "ret": -2.7,
@@ -430,13 +398,9 @@
    "group": "관심종목",
    "direction": "내림",
    "target_date": "2026-12-29",
-   "price": null,
-   "ret": null,
-   "hit": null,
-   "now": {
-    "date": "2026-12-29",
-    "price": 379500.0
-   },
+   "price": 379500.0,
+   "ret": 8.9,
+   "hit": false,
    "review": {
     "date": "2026-12-29",
     "ret": 15.6,
@@ -468,13 +432,9 @@
    "group": "관심종목",
    "direction": "내림",
    "target_date": "2026-12-29",
-   "price": null,
-   "ret": null,
-   "hit": null,
-   "now": {
-    "date": "2026-12-29",
-    "price": 12170.0
-   },
+   "price": 12170.0,
+   "ret": -3.26,
+   "hit": true,
    "review": {
     "date": "2026-12-29",
     "ret": 6.5,
@@ -502,13 +462,9 @@
    "group": "관심종목",
    "direction": "내림",
    "target_date": "2026-12-29",
-   "price": null,
-   "ret": null,
-   "hit": null,
-   "now": {
-    "date": "2026-12-29",
-    "price": 25000.0
-   },
+   "price": 25000.0,
+   "ret": -1.19,
+   "hit": true,
    "review": {
     "date": "2026-12-29",
     "ret": -4.3,
@@ -534,13 +490,9 @@
    "group": "관심종목",
    "direction": "내림",
    "target_date": "2026-12-29",
-   "price": null,
-   "ret": null,
-   "hit": null,
-   "now": {
-    "date": "2026-12-29",
-    "price": 539000.0
-   },
+   "price": 539000.0,
+   "ret": 1.51,
+   "hit": false,
    "review": {
     "date": "2026-12-29",
     "ret": 1.1,
@@ -568,13 +520,9 @@
    "group": "관심종목",
    "direction": "내림",
    "target_date": "2026-12-29",
-   "price": null,
-   "ret": null,
-   "hit": null,
-   "now": {
-    "date": "2026-12-29",
-    "price": 318000.0
-   },
+   "price": 318000.0,
+   "ret": -0.93,
+   "hit": true,
    "review": {
     "date": "2026-12-29",
     "ret": -1.6,
@@ -600,13 +548,9 @@
    "group": "관심종목",
    "direction": "내림",
    "target_date": "2026-12-29",
-   "price": null,
-   "ret": null,
-   "hit": null,
-   "now": {
-    "date": "2026-12-29",
-    "price": 777000.0
-   },
+   "price": 777000.0,
+   "ret": 4.58,
+   "hit": false,
    "review": {
     "date": "2026-12-29",
     "ret": 0.9,
@@ -634,13 +578,9 @@
    "group": "관심종목",
    "direction": "내림",
    "target_date": "2026-12-29",
-   "price": null,
-   "ret": null,
-   "hit": null,
-   "now": {
-    "date": "2026-12-29",
-    "price": 354500.0
-   },
+   "price": 354500.0,
+   "ret": 1.87,
+   "hit": false,
    "review": {
     "date": "2026-12-29",
     "ret": -0.1,
@@ -666,13 +606,9 @@
    "group": "관심종목",
    "direction": "오름",
    "target_date": "2026-12-29",
-   "price": null,
-   "ret": null,
-   "hit": null,
-   "now": {
-    "date": "2026-12-29",
-    "price": 470500.0
-   },
+   "price": 470500.0,
+   "ret": 8.41,
+   "hit": true,
    "review": {
     "date": "2026-12-29",
     "ret": 3.9,
@@ -698,13 +634,9 @@
    "group": "관심종목",
    "direction": "내림",
    "target_date": "2026-12-29",
-   "price": null,
-   "ret": null,
-   "hit": null,
-   "now": {
-    "date": "2026-12-29",
-    "price": 2303000.0
-   },
+   "price": 2303000.0,
+   "ret": 3.97,
+   "hit": false,
    "review": {
     "date": "2026-12-29",
     "ret": 2.0,
@@ -732,13 +664,9 @@
    "group": "관심종목",
    "direction": "내림",
    "target_date": "2026-12-29",
-   "price": null,
-   "ret": null,
-   "hit": null,
-   "now": {
-    "date": "2026-12-29",
-    "price": 578000.0
-   },
+   "price": 578000.0,
+   "ret": 3.58,
+   "hit": false,
    "review": {
     "date": "2026-12-29",
     "ret": 1.4,
@@ -766,13 +694,9 @@
    "group": "관심종목",
    "direction": "내림",
    "target_date": "2026-12-29",
-   "price": null,
-   "ret": null,
-   "hit": null,
-   "now": {
-    "date": "2026-12-29",
-    "price": 157700.0
-   },
+   "price": 157700.0,
+   "ret": -0.88,
+   "hit": true,
    "review": {
     "date": "2026-12-29",
     "ret": -0.8,
@@ -991,15 +915,11 @@
    "ref_date": "2026-12-24",
    "ref_price": 68700.0,
    "nth_close": 3,
-   "target_date": null,
+   "target_date": "2026-12-29",
    "basis": "예측 당시 가격 (장중)",
-   "price": null,
-   "ret": null,
-   "hit": null,
-   "now": {
-    "date": "2026-12-29",
-    "price": 77500.0
-   },
+   "price": 77500.0,
+   "ret": 12.81,
+   "hit": false,
    "due": "2026-12-29",
    "review": {
     "date": "2026-12-29",
@@ -1031,15 +951,11 @@
    "ref_date": "2026-12-24",
    "ref_price": 489000.0,
    "nth_close": 3,
-   "target_date": null,
+   "target_date": "2026-12-29",
    "basis": "예측 당시 가격 (장중)",
-   "price": null,
-   "ret": null,
-   "hit": null,
-   "now": {
-    "date": "2026-12-29",
-    "price": 482000.0
-   },
+   "price": 482000.0,
+   "ret": -1.43,
+   "hit": true,
    "due": "2026-12-29",
    "review": {
     "date": "2026-12-29",
@@ -1065,15 +981,11 @@
    "ref_date": "2026-12-24",
    "ref_price": 12240.0,
    "nth_close": 3,
-   "target_date": null,
+   "target_date": "2026-12-29",
    "basis": "예측 당시 가격 (장중)",
-   "price": null,
-   "ret": null,
-   "hit": null,
-   "now": {
-    "date": "2026-12-29",
-    "price": 12170.0
-   },
+   "price": 12170.0,
+   "ret": -0.57,
+   "hit": true,
    "due": "2026-12-29",
    "review": {
     "date": "2026-12-29",
@@ -1105,15 +1017,11 @@
    "ref_date": "2026-12-24",
    "ref_price": 29000.0,
    "nth_close": 3,
-   "target_date": null,
+   "target_date": "2026-12-29",
    "basis": "예측 당시 가격 (장중)",
-   "price": null,
-   "ret": null,
-   "hit": null,
-   "now": {
-    "date": "2026-12-29",
-    "price": 25950.0
-   },
+   "price": 25950.0,
+   "ret": -10.52,
+   "hit": true,
    "due": "2026-12-29",
    "review": {
     "date": "2026-12-29",
@@ -1139,15 +1047,11 @@
    "ref_date": "2026-12-24",
    "ref_price": 70500.0,
    "nth_close": 3,
-   "target_date": null,
+   "target_date": "2026-12-29",
    "basis": "예측 당시 가격 (장중)",
-   "price": null,
-   "ret": null,
-   "hit": null,
-   "now": {
-    "date": "2026-12-29",
-    "price": 78000.0
-   },
+   "price": 78000.0,
+   "ret": 10.64,
+   "hit": false,
    "due": "2026-12-29",
    "review": {
     "date": "2026-12-29",
@@ -7884,9 +7788,9 @@
   }
  ],
  "summary": {
-  "n": 5,
-  "hit": 2,
-  "brier": 0.285,
+  "n": 29,
+  "hit": 12,
+  "brier": 0.261,
   "range": {
    "n": 0,
    "in": 0
