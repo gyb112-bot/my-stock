@@ -14,6 +14,19 @@ import closes
 
 FILE = Path(__file__).parent / "data" / "game.json"
 
+# 채점 예정일을 화면에 보여 줄 때만 쓴다 (실제 채점은 정말 장이 열린 날로 센다). 2027년 3월까지 적어 둠
+HOLIDAYS = {"KR": {"2026-12-25", "2026-12-31", "2027-01-01", "2027-02-08", "2027-02-09", "2027-03-01"},
+            "US": {"2026-12-25", "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26"}}
+
+
+def due(p):
+    """기준일을 포함해 nth_close번째 거래일."""
+    off, d, n = HOLIDAYS["KR" if p["ticker"].isdigit() else "US"], pd.Timestamp(p["ref_date"]), 1
+    while n < p["nth_close"]:
+        d += pd.Timedelta(days=1)
+        n += d.weekday() < 5 and d.strftime("%Y-%m-%d") not in off
+    return d.strftime("%Y-%m-%d")
+
 
 def score():
     if not FILE.exists():
@@ -36,6 +49,7 @@ def score():
         p["now"] = {"date": df.index[-1].strftime("%Y-%m-%d"), "price": round(float(df.Close.iloc[-1]), 2)}   # 화면의 '지금' 가격
         b = pd.Timestamp(p["ref_date"])
         if not p.get("target_date"):          # 확신 예측: 기준일을 포함해 n번째 정규장 종가
+            p["due"] = due(p)
             after = df.index[df.index >= b]
             if len(after) < p["nth_close"] or after[0] != b or not closes.finished(after[p["nth_close"] - 1], tz):
                 continue
