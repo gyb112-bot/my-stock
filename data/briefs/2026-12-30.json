@@ -128,7 +128,7 @@
   "mid": {
    "slot": "mid",
    "label": "장중 한국장",
-   "collected_at": "2026-12-30T15:32+09:00",
+   "collected_at": "2026-12-30T16:05+09:00",
    "notes": [],
    "indices": [
     {
@@ -141,20 +141,26 @@
     },
     {
      "name": "코스닥",
-     "value": 779.2,
-     "chg": 2.28,
+     "value": 779.11,
+     "chg": 2.27,
      "date": "2026-12-30",
      "src": "네이버",
      "status": "CLOSE"
     },
     {
      "name": "달러 환율",
-     "value": 1332.89,
-     "chg": -0.32,
+     "value": 1331.59,
+     "chg": -0.42,
      "date": "2026-12-30"
     }
    ],
    "headlines": [
+    {
+     "title": "[거래소 외국인] 삼성전자 팔고 LG씨엔에스·포스코퓨처엠 담았다…대형주 수급 엇갈려",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94aE5MVzZQR0tYanJwRERQZEMxYVRrTWFlcUdhOGZWdlgwQzk0ZmtfS3NHUnJCMEFqVkVweG92U1l0YjdVQVV4dDF0TE9vdzdSM3JpRE5MMU1Ddnk3OW0xSDFFVXcwMTFxTnFsRHlfS2V0UzA?oc=5",
+     "time": "2026-12-30T15:54+09:00"
+    },
     {
      "title": "에코프로머티 3만9850원 18% 급등…외국인·기관 매수와 중국 공급조절 기대",
      "source": "톱스타뉴스",
@@ -210,12 +216,6 @@
      "time": "2026-12-30T11:30+09:00"
     },
     {
-     "title": "[장중수급포착] NHN, 외국인/기관 동시 순매수… 주가 +10.13%",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NUUFEcU5NMzhDMjh6QUVOQUc2a0FqOW1lN2pHZmttdWg1LTBPOEk5N1dkTkYyOGZ2YzQ3OVFZNWJWYlpUaHJtTzN4czBTWk9oNTVfaGVPZldjS2ZI?oc=5",
-     "time": "2026-12-30T11:30+09:00"
-    },
-    {
      "title": "오락가락 한국증시...코스피는 약세 vs 코스닥은 강세 [fn오전시황]",
      "source": "파이낸셜뉴스",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuN21EblMzTVFmR2pNUW9nX2Zpd0FCeTRwbFZUQnJoZWlhZHJuanpSNUY2R0JyYUFhWnlaeDNDckFKWnd3djB6V1J5X29TanNBRktHdllyOVdFQQ?oc=5",
@@ -231,8 +231,8 @@
    "strong_sectors": [
     {
      "name": "비철금속",
-     "chg": 17.84,
-     "amt": 1895,
+     "chg": 17.94,
+     "amt": 1952,
      "top": [
       "한컴위드",
       "에이치브이엠",
@@ -240,19 +240,9 @@
      ]
     },
     {
-     "name": "소프트웨어",
-     "chg": 9.95,
-     "amt": 23171,
-     "top": [
-      "지니언스",
-      "안랩",
-      "엔키화이트햇"
-     ]
-    },
-    {
      "name": "생명과학도구및서비스",
-     "chg": 9.83,
-     "amt": 1920,
+     "chg": 9.81,
+     "amt": 1922,
      "top": [
       "올릭스",
       "지씨지놈",
@@ -261,8 +251,8 @@
     },
     {
      "name": "자동차부품",
-     "chg": 9.07,
-     "amt": 3913,
+     "chg": 9.62,
+     "amt": 3929,
      "top": [
       "페스카로",
       "현대모비스",
@@ -270,9 +260,19 @@
      ]
     },
     {
+     "name": "소프트웨어",
+     "chg": 9.59,
+     "amt": 23267,
+     "top": [
+      "지니언스",
+      "안랩",
+      "엔키화이트햇"
+     ]
+    },
+    {
      "name": "창업투자",
-     "chg": 7.44,
-     "amt": 2393,
+     "chg": 7.09,
+     "amt": 2397,
      "top": [
       "미래에셋벤처투자",
       "아주IB투자",
@@ -283,8 +283,8 @@
    "weak_sectors": [
     {
      "name": "건설",
-     "chg": -3.17,
-     "amt": 2168,
+     "chg": -3.1,
+     "amt": 2174,
      "top": [
       "삼성E&A",
       "현대건설",
@@ -293,8 +293,8 @@
     },
     {
      "name": "반도체와반도체장비",
-     "chg": -2.51,
-     "amt": 44031,
+     "chg": -2.65,
+     "amt": 44135,
      "top": [
       "삼성전자",
       "SK하이닉스",
@@ -303,8 +303,8 @@
     },
     {
      "name": "복합기업",
-     "chg": -1.95,
-     "amt": 1972,
+     "chg": -2.28,
+     "amt": 1973,
      "top": [
       "삼성물산",
       "두산",
@@ -316,71 +316,71 @@
     {
      "name": "지니언스",
      "code": "263860",
-     "chg": 17.94,
-     "amt": 4777,
+     "chg": 16.9,
+     "amt": 4797,
      "industry": "소프트웨어"
     },
     {
      "name": "안랩",
      "code": "053800",
      "chg": 0.92,
-     "amt": 4713,
+     "amt": 4720,
      "industry": "소프트웨어"
     },
     {
      "name": "엔키화이트햇",
      "code": "0091L0",
-     "chg": 5.39,
-     "amt": 4105,
+     "chg": 5.21,
+     "amt": 4154,
      "industry": "소프트웨어"
     },
     {
      "name": "인터엑스",
      "code": "480200",
-     "chg": 21.74,
-     "amt": 2891,
+     "chg": 21.87,
+     "amt": 2897,
      "industry": "소프트웨어"
     },
     {
      "name": "데스틴파워",
      "code": "273940",
-     "chg": 11.66,
-     "amt": 2798,
+     "chg": 10.84,
+     "amt": 2801,
      "industry": "전기장비"
     },
     {
      "name": "서진시스템",
      "code": "178320",
-     "chg": 7.97,
-     "amt": 2098,
+     "chg": 7.82,
+     "amt": 2104,
      "industry": "전기장비"
     },
     {
      "name": "LG씨엔에스",
      "code": "064400",
-     "chg": 3.7,
-     "amt": 2079,
+     "chg": 3.89,
+     "amt": 2094,
      "industry": "IT서비스"
     },
     {
      "name": "다비오",
      "code": "0012G0",
-     "chg": 8.8,
-     "amt": 1931,
+     "chg": 8.5,
+     "amt": 1934,
      "industry": "소프트웨어"
     },
     {
      "name": "삼성에스디에스",
      "code": "018260",
      "chg": 0.85,
-     "amt": 1892,
+     "amt": 1894,
      "industry": "IT서비스"
     },
     {
      "name": "삼성SDI",
      "code": "006400",
-     "chg": 0.64,
-     "amt": 1820,
+     "chg": 0.21,
+     "amt": 1822,
      "industry": "전기제품"
     }
    ],
@@ -388,57 +388,57 @@
     {
      "name": "인터엑스",
      "code": "480200",
-     "chg": 21.74,
-     "amt": 2891,
+     "chg": 21.87,
+     "amt": 2897,
      "industry": "소프트웨어"
     },
     {
      "name": "서진시스템",
      "code": "178320",
-     "chg": 7.97,
-     "amt": 2098,
+     "chg": 7.82,
+     "amt": 2104,
      "industry": "전기장비"
     },
     {
      "name": "삼성바이오로직스",
      "code": "207940",
-     "chg": 8.45,
-     "amt": 1772,
+     "chg": 7.91,
+     "amt": 1773,
      "industry": "제약"
     },
     {
      "name": "페스카로",
      "code": "0015S0",
-     "chg": 21.69,
-     "amt": 1510,
+     "chg": 23.24,
+     "amt": 1524,
      "industry": "자동차부품"
     },
     {
      "name": "한컴위드",
      "code": "054920",
      "chg": 24.01,
-     "amt": 1350,
+     "amt": 1407,
      "industry": "비철금속"
     },
     {
      "name": "에코프로머티",
      "code": "450080",
-     "chg": 18.42,
-     "amt": 1086,
+     "chg": 18.13,
+     "amt": 1092,
      "industry": "전기제품"
     },
     {
      "name": "에코프로",
      "code": "086520",
-     "chg": 7.34,
-     "amt": 1084,
+     "chg": 6.66,
+     "amt": 1085,
      "industry": "화학"
     },
     {
      "name": "삼성에피스홀딩스",
      "code": "0126Z0",
-     "chg": 7.93,
-     "amt": 1075,
+     "chg": 7.38,
+     "amt": 1076,
      "industry": "제약"
     }
    ],
