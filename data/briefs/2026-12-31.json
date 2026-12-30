@@ -1,0 +1,129 @@
+{
+ "date": "2026-12-31",
+ "slots": {
+  "us": {
+   "slot": "us",
+   "label": "07:00 미국장",
+   "collected_at": "2026-12-31T07:39+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "나스닥",
+     "value": 24729.82,
+     "chg": -0.83,
+     "date": "2026-12-30"
+    },
+    {
+     "name": "S&P 500",
+     "value": 7331.44,
+     "chg": -0.84,
+     "date": "2026-12-30"
+    },
+    {
+     "name": "다우존스",
+     "value": 49962.51,
+     "chg": -0.98,
+     "date": "2026-12-30"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1334.8,
+     "chg": -0.17,
+     "date": "2026-12-30"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "미국증시, 연준 추가 금리 인상 예고에 3일째 하락…서학개미 반도체 부담",
+     "source": "톱스타뉴스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KM1ZwdGh6bDJvSGxfU29KT0ZiS0lpYnRISDY5UDRTd09KR1pyQVV4RllwTlppSjRmZm5xUjV2Rm00Tktzc2xMaXNDM3pJU0Z6azRQdGU4b0EyTzhoVnM2T0stZkhVRS1hRnZQdjMzb1Awdw?oc=5",
+     "time": "2026-12-31T07:34+09:00"
+    },
+    {
+     "title": "[뉴욕증시 마감] 연준 추가 긴축 우려에 하락…다우 0.98%↓",
+     "source": "아주경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zNmJMaTRid2pZSVBva3k2MHBvMmR2YUg5YVRLLWdGdGtUQU1fczdIRnkzNmdqY2kwVk1EcFJzQ3hXb19NeWt6QXFSdjNyemZ5VTRGR3BsSjFodw?oc=5",
+     "time": "2026-12-31T07:30+09:00"
+    },
+    {
+     "title": "몽고DB 뉴욕 증시서 2%대 상승 마감하며 285달러선 기록",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mZVk0UTVWV1FxaDVIb3dOQVN5el9xWXBwT3AtZjNiZE5kWlpaTzRvbGU3VE1CQURnQTBETjBVSE9wdVh6VjZhNVZiVQ?oc=5",
+     "time": "2026-12-31T07:24+09:00"
+    },
+    {
+     "title": "미국 반도체 수출통제법 발효 앞두고…뉴욕증시 반도체주 일제히 하락",
+     "source": "전남일보|진일보",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNS3dnT01Ec2FIdldNT1FGc2w0QWRmRWRMVGJ4Wi1WUnNBbjRsc2FaWWg0aFoyVWVpc3dMVHhGellUT21vNW1CemJ6MUpCNHVSTTBrNHZGeUJMNmJwRkVSVHE5VGxySmFVcDNrLWJkZw?oc=5",
+     "time": "2026-12-31T07:08+09:00"
+    },
+    {
+     "title": "[2027 증시 전망] ② \"내년 AI성장 유효…수익성·금리·외인 수급이 관건\"",
+     "source": "연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBocjJiTWFkcUhjMDVmTXdrOTFKTS05LWlzWlhYNzZWQlhaTXZhN0JfNkJaS0djTGpNTjF6ZzZUSlZhS3JpMW1JMXU4WERGSVhRT1dYRHpGc2xsRU3SAWBBVV95cUxOX09MU2pWdE5CLWo4T3IxeVo0eTJBdlh0dVJ4TTNrYV9qUDNOZUw2d0NuLWRCdjRzbmhwQS02czR3Q1BjZ3FscWxQNTlrSFpBMnQxdDhQOXlMOXNTZU9TbjA?oc=5",
+     "time": "2026-12-31T07:02+09:00"
+    },
+    {
+     "title": "뉴욕증시, 연준 추가 인상 예고 속 사흘째 하락 마감",
+     "source": "Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLXRTQk8xS2dzWHp4eFdDNk9SQnlXTU85N1FqU2dHcDFGMzIzQVNIc2F2SG42bm1CNW5ua09LNUVLNHY5QVU3eElmVmZuQU1oUjVlaXpHNjFOdzA3VmN1Q3dVZTJWc3F2TkZ4Q3Y1SXVRSzdOWDRxWWdpSXp1cWtLWWJETWhFeFNBeTdxVFZyUmJQS0lWblNxQnkzTzVXZ9IBsgFBVV95cUxPeDM0UW9zUndqMDE3VF9xbkdIdFFWaFhCamFkV3VUS0pRa1NpMkdnTm1DSnh4YVk4M2M5U0lkSHdKUGlpMUhGS2g3enlXdzJERVBDTC1DbEp6dXdRQzh6R3RGMnk3UEN2bG93ZUlkWE9tOWd6VXJoSWxYUUJWQUZBYU1zU0tYM0pMLXJzNjdFR2tmcEV4dWl0WkpPN3pfUjRYa1dIVFgwUEY0b3JQSXBWdWln?oc=5",
+     "time": "2026-12-31T06:59+09:00"
+    },
+    {
+     "title": "나스닥 0.8% 하락… 美 추가 긴축 우려에 반도체주 약세",
+     "source": "IT조선",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tQkY3WlNTQmlXc2V0Yy1TaFpwYmJYMnRiZlBHTTZ5UXlLLXJmS21Td1plTHhpU0xvSmJqUUVBWTMzMm83QW94S1Y1TTktOEJVT1VRYUJIZXg0YjllMzlpMkJ0MEtwX1RlN1VsQnMzdlbSAXRBVV95cUxQdDE1UDNQR3hQS0RyT25rMzItSkhDXzZmcVlZY2dSYVVpU19NTEZCR3ExUjZjbXdIeExZUnl2bzQtYWVSUXA5RFZ2LUZkRlFaVmUxS3NFYTBGcXhtTVI2Yzdya1pWTHlheEtyZEJyb0JKSS1Icw?oc=5",
+     "time": "2026-12-31T06:53+09:00"
+    },
+    {
+     "title": "뉴욕증시 3일째 하락 마감",
+     "source": "네이버 프리미엄콘텐츠",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT0xDYzlTZEppcDFiNzhjckxxZVItdFJyTWpHc3BNT3RrZVVvZmhFWHRxc3pvYUJaM3M5ZDlFczVqQlRIZThlc2xyQWZnb0lEUTQzazBTUXRCQUpaSU5fWk02Y3I3UmQzRVhGeWRVakVMa05XSk9LcU9GQzU1eEQtdHFB?oc=5",
+     "time": "2026-12-31T06:44+09:00"
+    },
+    {
+     "title": "[뉴욕증시 마감] 연준 긴축 경고에 나스닥 0.83%↓…다우 5만선 하회",
+     "source": "블록미디어",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OOEFVc3RqRENuNVdCcS1CbkN2bzlvQ2tIRGdDQ212X0JIX3V1RHQ0cTc4enBYMDZvYjBFVFNsaWpTZ2xXR1NqSGZjVE9FVW9BV3AxR0ZJcjI?oc=5",
+     "time": "2026-12-31T06:40+09:00"
+    },
+    {
+     "title": "연준 매파 신호에 AI 투자 불안까지…미국 기술주 흔들렸다",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVOUVqM1lxVlRFV1Q3OElBXzNkUXRfamFYTWlueTdYMmVTT1pRTW1FSThzb25FdTZQa1g5d1lPQ2VhSmlBU19aVy1TVTRROE9QMDFYTjFvQ1NlTW1nM0stUWZDVzlhLVBXSU5zdEJDbF9OcDA?oc=5",
+     "time": "2026-12-31T06:40+09:00"
+    },
+    {
+     "title": "다우 5만선 붕괴…연준 '빅스텝' 경고에 사흘째 급락[뉴욕마감]",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0WHlLenI3eHpEdzNnQVRFSlFrS3IzR3BQWFpJeUxKOVdyU2MzR3dhS2puS2paWUtpX2pPTDBtblU4eVRaal9fV0J3VjNGY1M2NnU0STEySTFpbm1hMlpLTTVnVktjNFVu0gFuQVVfeXFMT3VJRXJteXVPLVd6Nkl0aUdKUFU0OWtDeWZxRlk2THNPem5kdUJZS21hQmVVZko1OG1ZS1huTWZkTjlaazM1Zmh2MnlqTlZuejh5ZXZleEtQUVZ5UnVjLVVMWi1uRHV2ekVSaXlfUGc?oc=5",
+     "time": "2026-12-31T06:36+09:00"
+    },
+    {
+     "title": "뉴욕증시 다우·S&P500·나스닥 동반 하락",
+     "source": "데일리바이트",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNjB5elhJckxlMlB0Q2IwNkc2d1d6d2tmejVtcEdJVXE5ckJ2WmYyMmxoc01VeXZyc1gtVGIxeUt0ZVJjT2ExM0twVXJuNWZ2ZW9YUjVMbk9xYzZwcmx4eTRqSEl6MWhnd2htZWU5LWNpWDFSRTdTZnIwZHBNa2VqMmh5dW9wb2YyUTZwRG9hbWtqT3NZY0xrQQ?oc=5",
+     "time": "2026-12-31T06:31+09:00"
+    },
+    {
+     "title": "AI 악재에 美 증시 사흘째 하락…S&P500 ‘데드크로스’ 경고등[월가 업&다운]",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91OGdqaUJISnlpZ1lBWWVrZklnQzhPV3AxNXl1WjB2aURLSzFEWFpIRkdDTnloWExrT2oxSkpZQ3BlRzg0aHhyTVMxSEV2S21rcldxVUtTZXN0dw?oc=5",
+     "time": "2026-12-31T06:26+09:00"
+    },
+    {
+     "title": "코나그라브랜즈 뉴욕 증시서 3% 넘게 하락 마감",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfSXlnOWtWaXVRYU9BemVRUjdMVkpCbmNrVlMyMTlDTEQ4THR5UVMwVkxuTWRPTmMtVzJjWVpVamlYZEMxUl8zc3pQWQ?oc=5",
+     "time": "2026-12-31T06:23+09:00"
+    },
+    {
+     "title": "[서울데이터랩] 미국 증시, 연말 차익실현에 일제 하락…반도체 약세에 나스닥 0.83%↓",
+     "source": "서울신문",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lSkR4cFpPRU04TDcwcmRLSkNfZWRGLVhDcnBDYnp4ZW1zbEVrcFRHWTZ6U2d1OTB3dEM3ajNXUW5NVzBCWWVtZ2tYSThNc3ljSUpDT0VUNXhUSnd0YU1SeU83T005SWNHYkQ5UUF6QQ?oc=5",
+     "time": "2026-12-31T06:16+09:00"
+    }
+   ]
+  }
+ }
+}
