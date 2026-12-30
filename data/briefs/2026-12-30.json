@@ -128,38 +128,38 @@
   "mid": {
    "slot": "mid",
    "label": "장중 한국장",
-   "collected_at": "2026-12-30T11:00+09:00",
+   "collected_at": "2026-12-30T11:31+09:00",
    "notes": [],
    "indices": [
     {
      "name": "코스피",
-     "value": 5161.57,
-     "chg": -1.47,
+     "value": 5161.07,
+     "chg": -1.48,
      "date": "2026-12-30",
      "src": "네이버",
      "status": "OPEN"
     },
     {
      "name": "코스닥",
-     "value": 769.08,
-     "chg": 0.96,
+     "value": 770.96,
+     "chg": 1.2,
      "date": "2026-12-30",
      "src": "네이버",
      "status": "OPEN"
     },
     {
      "name": "달러 환율",
-     "value": 1336.48,
-     "chg": -0.05,
+     "value": 1336.08,
+     "chg": -0.08,
      "date": "2026-12-30"
     }
    ],
    "headlines": [
     {
-     "title": "오락가락 한국증시...코스피는 약세 vs 코스닥은 강세 [fn오전시황]",
-     "source": "파이낸셜뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuN21EblMzTVFmR2pNUW9nX2Zpd0FCeTRwbFZUQnJoZWlhZHJuanpSNUY2R0JyYUFhWnlaeDNDckFKWnd3djB6V1J5X29TanNBRktHdllyOVdFQQ?oc=5",
-     "time": "2026-12-30T10:24+09:00"
+     "title": "[증시 PICK] 삼성전자·SK하이닉스 팔던 외국인, 삼성SDI는 1400억 샀다…12% 급등세 이어갈까",
+     "source": "데일리25",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pN1Q5c2J0WmlCOHZPOTRGNk1FendpdklRNk84enZrYTlRUnVpUjh6NUtZWFE3eWtnQS1HTW1sRTRtT291SnBRR2JjWXc2akRBMFAzQkhCcFN4Z0hxYlAtTlRST1VETTFfRlFMZG1R?oc=5",
+     "time": "2026-12-30T11:09+09:00"
     },
     {
      "title": "[장중수급포착] 지씨지놈, 외국인/기관 동시 순매수… 주가 +5.45%",
@@ -214,19 +214,13 @@
      "source": "뉴스핌",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VOTA4dW5jX3ZWZ2RwaXBzaVpUMzFtMy12WVdBdXBKUDhJM3l0ZF9xWEFaTXZLZXdMUmZtdmd6RWU2aTI0MWRtSk1HUy1PSDZ2bFhnSkRCQ0JhS19r?oc=5",
      "time": "2026-12-30T10:18+09:00"
-    },
-    {
-     "title": "[장중수급포착] 팬오션, 외국인/기관 동시 순매수… 주가 +3.19%",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHM3o1M0lTcUhsRlRfcGNkRWw5UlBGQzlEbHBteXlqUUtqM3NjeHlUMF9qaHVXZWlOMElCZmt4ODVrYUk0ZzFEYllRR1YwUlZ4Nk5ERGV3dEZwUVlC?oc=5",
-     "time": "2026-12-30T10:18+09:00"
     }
    ],
    "strong_sectors": [
     {
      "name": "창업투자",
-     "chg": 9.98,
-     "amt": 1769,
+     "chg": 10.41,
+     "amt": 1877,
      "top": [
       "미래에셋벤처투자",
       "아주IB투자",
@@ -234,9 +228,19 @@
      ]
     },
     {
+     "name": "자동차부품",
+     "chg": 9.57,
+     "amt": 1977,
+     "top": [
+      "페스카로",
+      "현대모비스",
+      "한국피아이엠"
+     ]
+    },
+    {
      "name": "소프트웨어",
-     "chg": 8.5,
-     "amt": 14418,
+     "chg": 8.47,
+     "amt": 15150,
      "top": [
       "지니언스",
       "엔키화이트햇",
@@ -245,8 +249,8 @@
     },
     {
      "name": "IT서비스",
-     "chg": 7.33,
-     "amt": 6184,
+     "chg": 7.09,
+     "amt": 6748,
      "top": [
       "LG씨엔에스",
       "삼성에스디에스",
@@ -255,30 +259,20 @@
     },
     {
      "name": "전기장비",
-     "chg": 7.03,
-     "amt": 4190,
+     "chg": 6.06,
+     "amt": 4521,
      "top": [
       "데스틴파워",
       "서진시스템",
-      "대원전선"
-     ]
-    },
-    {
-     "name": "자동차부품",
-     "chg": 6.97,
-     "amt": 1612,
-     "top": [
-      "페스카로",
-      "현대모비스",
-      "한국피아이엠"
+      "효성중공업"
      ]
     }
    ],
    "weak_sectors": [
     {
      "name": "반도체와반도체장비",
-     "chg": -3.24,
-     "amt": 15806,
+     "chg": -3.27,
+     "amt": 17896,
      "top": [
       "삼성전자",
       "SK하이닉스",
@@ -287,22 +281,22 @@
     },
     {
      "name": "전자장비와기기",
-     "chg": 0.3,
-     "amt": 3584,
+     "chg": 0.45,
+     "amt": 3872,
      "top": [
       "삼성전기",
-      "대주전자재료",
-      "강원에너지"
+      "강원에너지",
+      "대주전자재료"
      ]
     },
     {
-     "name": "우주항공과국방",
-     "chg": 0.97,
-     "amt": 1839,
+     "name": "에너지장비및서비스",
+     "chg": 0.81,
+     "amt": 1628,
      "top": [
-      "스피어",
-      "하나에어로",
-      "한화시스템"
+      "한화솔루션",
+      "HD현대에너지솔루션",
+      "SK이터닉스"
      ]
     }
    ],
@@ -310,71 +304,71 @@
     {
      "name": "지니언스",
      "code": "263860",
-     "chg": 12.26,
-     "amt": 2934,
+     "chg": 10.97,
+     "amt": 3022,
      "industry": "소프트웨어"
     },
     {
      "name": "엔키화이트햇",
      "code": "0091L0",
-     "chg": 3.11,
-     "amt": 2695,
+     "chg": 2.56,
+     "amt": 2766,
      "industry": "소프트웨어"
     },
     {
      "name": "안랩",
      "code": "053800",
-     "chg": 0.79,
-     "amt": 2473,
+     "chg": 1.05,
+     "amt": 2595,
      "industry": "소프트웨어"
     },
     {
      "name": "인터엑스",
      "code": "480200",
-     "chg": 20.33,
-     "amt": 2020,
+     "chg": 22.04,
+     "amt": 2140,
      "industry": "소프트웨어"
     },
     {
      "name": "데스틴파워",
      "code": "273940",
-     "chg": 13.59,
-     "amt": 1704,
+     "chg": 12.49,
+     "amt": 1791,
      "industry": "전기장비"
     },
     {
      "name": "다비오",
      "code": "0012G0",
-     "chg": 14.51,
-     "amt": 1444,
+     "chg": 15.66,
+     "amt": 1562,
      "industry": "소프트웨어"
     },
     {
      "name": "LG씨엔에스",
      "code": "064400",
-     "chg": 2.33,
-     "amt": 1309,
+     "chg": 3.02,
+     "amt": 1391,
      "industry": "IT서비스"
     },
     {
      "name": "미래에셋벤처투자",
      "code": "100790",
-     "chg": 12.88,
-     "amt": 1274,
+     "chg": 13.29,
+     "amt": 1360,
      "industry": "창업투자"
     },
     {
      "name": "서진시스템",
      "code": "178320",
-     "chg": 5.12,
-     "amt": 1202,
+     "chg": 3.56,
+     "amt": 1320,
      "industry": "전기장비"
     },
     {
      "name": "삼성에스디에스",
      "code": "018260",
-     "chg": 1.35,
-     "amt": 1071,
+     "chg": 1.18,
+     "amt": 1153,
      "industry": "IT서비스"
     }
    ],
@@ -382,23 +376,23 @@
     {
      "name": "인터엑스",
      "code": "480200",
-     "chg": 20.33,
-     "amt": 2020,
+     "chg": 22.04,
+     "amt": 2140,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "다비오",
+     "code": "0012G0",
+     "chg": 15.66,
+     "amt": 1562,
      "industry": "소프트웨어"
     },
     {
      "name": "미래에셋벤처투자",
      "code": "100790",
-     "chg": 12.88,
-     "amt": 1274,
+     "chg": 13.29,
+     "amt": 1360,
      "industry": "창업투자"
-    },
-    {
-     "name": "서진시스템",
-     "code": "178320",
-     "chg": 5.12,
-     "amt": 1202,
-     "industry": "전기장비"
     },
     {
      "name": "제논",
@@ -410,30 +404,30 @@
     {
      "name": "에코프로머티",
      "code": "450080",
-     "chg": 19.47,
-     "amt": 748,
-     "industry": "전기제품"
-    },
-    {
-     "name": "에코프로",
-     "code": "086520",
-     "chg": 6.25,
-     "amt": 636,
-     "industry": "화학"
-    },
-    {
-     "name": "에코프로비엠",
-     "code": "247540",
-     "chg": 8.62,
-     "amt": 526,
+     "chg": 18.42,
+     "amt": 813,
      "industry": "전기제품"
     },
     {
      "name": "페스카로",
      "code": "0015S0",
-     "chg": 17.43,
-     "amt": 516,
+     "chg": 20.53,
+     "amt": 792,
      "industry": "자동차부품"
+    },
+    {
+     "name": "에코프로",
+     "code": "086520",
+     "chg": 5.84,
+     "amt": 687,
+     "industry": "화학"
+    },
+    {
+     "name": "삼성바이오로직스",
+     "code": "207940",
+     "chg": 5.11,
+     "amt": 582,
+     "industry": "제약"
     }
    ],
    "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
