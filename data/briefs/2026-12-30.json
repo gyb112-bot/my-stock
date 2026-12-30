@@ -450,6 +450,344 @@
    ],
    "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
    "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
+  },
+  "close": {
+   "slot": "close",
+   "label": "18:00 한국장 마감",
+   "collected_at": "2026-12-30T18:38+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5177.8,
+     "chg": -1.16,
+     "date": "2026-12-30",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "코스닥",
+     "value": 779.11,
+     "chg": 2.27,
+     "date": "2026-12-30",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1332.02,
+     "chg": -0.38,
+     "date": "2026-12-30"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "[인도 특징주] 올해 인도 증시 '승자'는 제약 부문…제약 지수 40% ↑",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMcjQ5alNlSVBkS3kyT0FxOWUwalU5QmdYdV9FdnROem9Qai1jOGhnU1JZbmllWVRYeHNIWGVuRFV1QkZZeGhMeWlXaDdoU1dfNVZHRVpmcDBIR2R5?oc=5",
+     "time": "2026-12-30T18:36+09:00"
+    },
+    {
+     "title": "코스피 5177.8로 올해 마감",
+     "source": "파이낸셜뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YUTdDUTlZSS1oNnRCZHNfS1JmOWE3ZWhqMjcwZ0o5NTYxVEZmYUo3dktnanUtbV9neGVzdjdvVDNtbFBtbUd1THdoSlQ1U04xb0U0M1ZKRHdXQQ?oc=5",
+     "time": "2026-12-30T18:15+09:00"
+    },
+    {
+     "title": "코스피, 외인・기관 매도세에 5170선 하락 마감...코오롱 10%대 급등도",
+     "source": "www.ksdaily.co.kr",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84dkVGMEJUblN1MjhEbGVoV3BseU9McjlzcjJoU0pVZk9mQmdaeTRwSVUwM2I0d3doSjhkV1V5d2xJRm9PZ0xZSDQtSzllV3dzMEZWRkc3V1hKSjJ1ZXAwSERwT3ZqUy1abzdZ?oc=5",
+     "time": "2026-12-30T18:12+09:00"
+    },
+    {
+     "title": "[마감시황] 코스피 1.16% 내린 5177.80 마감···외인·기관 1조1657억 순매도",
+     "source": "위클리오늘",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FMlNleWN6U2I1c01Va2xPbHotWU1PNTZDRmFIc0RlT1BBYmJhMGRRMm5zZXdheDk4TzhtQ05kem5xZ0NvYmNVNlgybVBoWXdUM0VrSGxrWXBjMlVpVU9jRnlzMUZPTzNndEZoZW13?oc=5",
+     "time": "2026-12-30T18:08+09:00"
+    },
+    {
+     "title": "[특징주] 삼성SDS 6%대 상승분 반납…두나무 투자 우려",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxLUdlRHdaRG9WWk5NLS1IUERzd0FKTW82Q3M2WVJ1Y2ZjcUxRREFtMXdEX0xUWW9BSEpkZHlYQTd0a2E2NEVlNWVZZkFnQlZHZTU2NE1OMWlINGpiX043SGtxOHVsNzNY?oc=5",
+     "time": "2026-12-30T18:05+09:00"
+    },
+    {
+     "title": "[마감시황] 12/30 폐장일 코스피 -1.16%, 코스닥 +2.27%",
+     "source": "네이버 프리미엄콘텐츠",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdXltLS12ZGtIR3FKa1FScGRJUHdGMllHa3UwOVBILTREZ01oVGFrNFRyeDhuY3hEZVJKYUxNTmRCalVYTFN5V0VLT0pNV3hUNWlLaXVLY0dSdXhtTFM4UTVpeWZ5eGJGcHAxdUZJWlZsTEJ3R1d5V1ExbWF6U1RhQ0FXTVRhbGg5MXBienJaMGg?oc=5",
+     "time": "2026-12-30T17:57+09:00"
+    },
+    {
+     "title": "코스피 5177.80으로 한 해 마감, 연간 22.9% 상승",
+     "source": "데일리25",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LU25YZFB0b1dEVi1zaUdTdWFqcnY5b0Q5WWhqQlYxdlRsRmVtLWRPSV9zb3VMei1UV3FiRzZwdTV4Z2xBcEcyNTB5dGNNSGlUcUV6bVpNSkU2azVFOTk3RkFLRzlMUE1aRzNzalFB?oc=5",
+     "time": "2026-12-30T17:52+09:00"
+    },
+    {
+     "title": "코스피 22.9% 상승해 5177 마감…코스닥은 15.8% 하락",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUTBFOFlBcm5zcDFHaHF2SjVRSVUxb0JUaUd2bFZObjUzUHZKa1dEcGRKUWV4LWRFcFl5Q3lsRkxKZktEbl9NUjBiX1dOMWxIaWtTUWtLV1c5RnpHb2ZyaENsRWlYWjl0TzNLbXYxd3UtdjB1ZmFROFdOYjFOQWpKQw?oc=5",
+     "time": "2026-12-30T17:46+09:00"
+    },
+    {
+     "title": "'9천' 찍었던 코스피, 5,177로 올해 마감…연간 상승률 22.9%",
+     "source": "SBS 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JcmhGNXppV2ItQ05DZlg2UzJSTEpnRlgxSksyTGdHVU5xdFcyaUhQcFRhWXNfMmQwY0NiSUlmd0VfQUc2alBjRGkzNnhsdXVkcnpJVzNacVh6YVNDTG5hTXZBWWF6TGx4VlE?oc=5",
+     "time": "2026-12-30T17:17+09:00"
+    },
+    {
+     "title": "[마감시황] 코스피, 올해 마지막 거래일 1.16% 하락 5177.80···연간으로는 22.9% 상승",
+     "source": "폴리뉴스 Polinews",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsZWVlTzAxRUtYdDJIOFhmcVRmUVhBT3R0ZWFEUnZESmlEQWc2bllSWWJobUh4dDg2WlVFaHdMRGppdlpQMGlmUVZzR1pOd2N2ejBiSGFOMVBHVmo0WHR2ck1jdTRSWHI4ZjNOR3ln?oc=5",
+     "time": "2026-12-30T17:16+09:00"
+    },
+    {
+     "title": "‘9000’ 찍었던 코스피, 5177로 마감…외국인 232조원 팔았다",
+     "source": "경북매일",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45OWNxbmZKa1NrUHBVYllnaW1qVlRKZWhzUU52alNjeDFwLVh1RFlTVVVnYVRnS2pZWXRMenh6LVZ1M3ZnTEhaTGZKd1NYc3pIdTRya0FPUjVLZw?oc=5",
+     "time": "2026-12-30T17:08+09:00"
+    },
+    {
+     "title": "구천피 직진 코스피, 5177 마감…고점대비 시총 3100조 증발",
+     "source": "동아일보",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFcUM1emhjYU1iOGNOTVlzTlFLamd1Ulg5ZlI3QzFzSUttSlJjWkdGQUZJem41UmJuSXVHOVZURWZ4WlhWd1BEVGM0aDBvWC0tdkVGVG1oVDVmRmV3amdKMUJ3blVOSDhkXzVzaW8wX1NuaDd3OGfSAWZBVV95cUxPS1FNLV80MHdjeWRjSFBmTldLOUpNQjFvS0RrVmdOenJ6TXNBNzBfX2poanFhUTdFeEd2b1hXck5WOV83eWZsQUFCYmV5QWtJckxaV0p1UHJyYl96c2J1OWl3eVFfdEE?oc=5",
+     "time": "2026-12-30T17:08+09:00"
+    },
+    {
+     "title": "[특징주] 바이넥스 상한가…JP모건 행사 앞둔 바이오 강세",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqcVR2Tnc4blpoNUh3Z2hzcUpJV3NHRW9Ndm9vRFNZVFJyU2tyNXR3VWgyVHN1MlA5Si0ybHNCY21uVkcwb0MycU0tTDRnZTlCQVlaNkE1U0NrUDV0clJ6V3hxbmZiWF9q?oc=5",
+     "time": "2026-12-30T17:04+09:00"
+    },
+    {
+     "title": "[마감시황] 폐장일 코스피 5177.80…연간 22% 상승",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80TjVRMzZNOFAtVHVGNUV0NnIxSUlpOXRBSE11clp4NTlIRklYaWtURDJwMENYSE5HRHVYY1MtbEoxRGQyWTFpU1pqV2xPN2VfbnEtejVhUFdjT3h2cURZdTE2a296cldf?oc=5",
+     "time": "2026-12-30T17:00+09:00"
+    },
+    {
+     "title": "[특징주] JP모건 헬스케어 앞두고 바이오주 들썩…바이넥스·뉴온 상한가",
+     "source": "https://www.moneystorm.kr/",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByT3o0SkpEejRMZ3VQeWhWdkpScXFhdTdwV29uY3BRRmg0dkxTTTlLWEpIeUxKLVFNMlotdzlJQTI3LWx6VXBCTmhaU1VPYUI1Xzl6Sm9BMUZXeE5EMkRTWTJIMFNES1NMZkJv?oc=5",
+     "time": "2026-12-30T16:50+09:00"
+    }
+   ],
+   "strong_sectors": [
+    {
+     "name": "비철금속",
+     "chg": 22.11,
+     "amt": 2376,
+     "top": [
+      "한컴위드",
+      "에이치브이엠",
+      "고려아연"
+     ]
+    },
+    {
+     "name": "소프트웨어",
+     "chg": 12.08,
+     "amt": 24612,
+     "top": [
+      "지니언스",
+      "안랩",
+      "엔키화이트햇"
+     ]
+    },
+    {
+     "name": "생명과학도구및서비스",
+     "chg": 9.92,
+     "amt": 1937,
+     "top": [
+      "올릭스",
+      "지씨지놈",
+      "큐리옥스바이오시스템즈"
+     ]
+    },
+    {
+     "name": "자동차부품",
+     "chg": 9.04,
+     "amt": 4114,
+     "top": [
+      "페스카로",
+      "현대모비스",
+      "삼현"
+     ]
+    },
+    {
+     "name": "창업투자",
+     "chg": 7.02,
+     "amt": 2471,
+     "top": [
+      "미래에셋벤처투자",
+      "아주IB투자",
+      "DSC인베스트먼트"
+     ]
+    }
+   ],
+   "weak_sectors": [
+    {
+     "name": "건설",
+     "chg": -2.94,
+     "amt": 2218,
+     "top": [
+      "삼성E&A",
+      "현대건설",
+      "금호건설"
+     ]
+    },
+    {
+     "name": "반도체와반도체장비",
+     "chg": -2.47,
+     "amt": 44776,
+     "top": [
+      "삼성전자",
+      "SK하이닉스",
+      "SK스퀘어"
+     ]
+    },
+    {
+     "name": "복합기업",
+     "chg": -2.15,
+     "amt": 1982,
+     "top": [
+      "삼성물산",
+      "두산",
+      "LG"
+     ]
+    }
+   ],
+   "leaders": [
+    {
+     "name": "지니언스",
+     "code": "263860",
+     "chg": 25.68,
+     "amt": 5523,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "안랩",
+     "code": "053800",
+     "chg": 0.92,
+     "amt": 4720,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "엔키화이트햇",
+     "code": "0091L0",
+     "chg": 6.58,
+     "amt": 4478,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "인터엑스",
+     "code": "480200",
+     "chg": 21.4,
+     "amt": 2961,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "데스틴파워",
+     "code": "273940",
+     "chg": 10.28,
+     "amt": 2856,
+     "industry": "전기장비"
+    },
+    {
+     "name": "LG씨엔에스",
+     "code": "064400",
+     "chg": 4.18,
+     "amt": 2163,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "서진시스템",
+     "code": "178320",
+     "chg": 8.11,
+     "amt": 2161,
+     "industry": "전기장비"
+    },
+    {
+     "name": "다비오",
+     "code": "0012G0",
+     "chg": 8.44,
+     "amt": 1957,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "삼성에스디에스",
+     "code": "018260",
+     "chg": 0.85,
+     "amt": 1913,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "삼성SDI",
+     "code": "006400",
+     "chg": 0.32,
+     "amt": 1848,
+     "industry": "전기제품"
+    }
+   ],
+   "hot": [
+    {
+     "name": "지니언스",
+     "code": "263860",
+     "chg": 25.68,
+     "amt": 5523,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "인터엑스",
+     "code": "480200",
+     "chg": 21.4,
+     "amt": 2961,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "서진시스템",
+     "code": "178320",
+     "chg": 8.11,
+     "amt": 2161,
+     "industry": "전기장비"
+    },
+    {
+     "name": "한컴위드",
+     "code": "054920",
+     "chg": 28.11,
+     "amt": 1823,
+     "industry": "비철금속"
+    },
+    {
+     "name": "삼성바이오로직스",
+     "code": "207940",
+     "chg": 8.38,
+     "amt": 1804,
+     "industry": "제약"
+    },
+    {
+     "name": "페스카로",
+     "code": "0015S0",
+     "chg": 21.69,
+     "amt": 1598,
+     "industry": "자동차부품"
+    },
+    {
+     "name": "에코프로머티",
+     "code": "450080",
+     "chg": 17.83,
+     "amt": 1115,
+     "industry": "전기제품"
+    },
+    {
+     "name": "에코프로",
+     "code": "086520",
+     "chg": 6.93,
+     "amt": 1098,
+     "industry": "화학"
+    }
+   ],
+   "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
+   "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
   }
  }
 }
