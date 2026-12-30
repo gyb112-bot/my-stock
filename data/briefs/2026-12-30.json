@@ -124,6 +124,308 @@
      "time": "2026-12-30T06:15+09:00"
     }
    ]
+  },
+  "mid": {
+   "slot": "mid",
+   "label": "장중 한국장",
+   "collected_at": "2026-12-30T09:59+09:00",
+   "notes": [],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5177.2,
+     "chg": -1.17,
+     "date": "2026-12-30",
+     "src": "네이버",
+     "status": "OPEN"
+    },
+    {
+     "name": "코스닥",
+     "value": 768.31,
+     "chg": 0.85,
+     "date": "2026-12-30",
+     "src": "네이버",
+     "status": "OPEN"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1333.28,
+     "chg": -0.29,
+     "date": "2026-12-30"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "[미국 특징주] \"오후 시간대 고객 잡자\" 스타벅스, 간편식·스낵류 메뉴 확대",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBibzUzZGp2TnQ3c1FvSElKUWtCZGpMY0NDRjdMNzdnblh2bE5RVGFKMmVqU0JGSDNCTVhzVlNGQVMzUDNoazI1QlJDYko5dWVDNFUxcFZtX3FPdTc3?oc=5",
+     "time": "2026-12-30T09:22+09:00"
+    },
+    {
+     "title": "삼전·하닉 7000억 판 외국인, 2차전지·바이오 담았다…증시 주도주 바뀌나",
+     "source": "서울경제",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NM3k3aHQxVUhoUXU5QjV0bTBTZ3cwWEMzRXN6SXpGWWo0eVkxZFZrVFdGYTVfTFVJcC1lTThyVkt1Rjk0NDM2eVhaS2pRUWU1aHfSAVNBVV95cUxPaEZ5R1pUWEkzdW9sX3hubFRGclN2MXhMbGgxdVJPM3B4UElFMHpJRHJ5T1RPS3B2Mnd3aXAxOXF6eXJlUUhsUjdLcG1IenlWN3hEcw?oc=5",
+     "time": "2026-12-30T07:00+09:00"
+    },
+    {
+     "title": "외국인 매수 재차 증가, 외국인 순매수 흐름 Rp5,250억으로 확대",
+     "source": "IDNFinancials",
+     "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQSUlUc2pWblFsZmc2TWlRQkpQd0o1RXNGYWc2Z3U4OVJHbllmalhUTER4OXFFWGdJQkZGWFB3Q0V3UjA0clRCVUdyVlZkMkY3d2F3RWtMYm5wOC05aFYxcl9fZHkwb0ZCbWRucjNtcG1abkdrcWNpWmRpSnRKVGVxX1Z4QmpoVmJmVjd1MWNqTVFwNllpNUFVRzg1MWNpTm9MYVBwLVpidHRUWTJIV0txOFdxR2VjU2dfV1Robl82NFp1dDJTVndpLWdrR21Hbjh4d0F3b1AyMjhXcm1LeTRkYTFGSU41ZnpxRVQ5cE5UTVVzQUpYS2hOVVQ2TXFYbjl2VjViazNKVE9hLWZlRkhPTWkwUFZqTFMtWVZfLS1kZGNZbmF5SWZTWEJuanAzU1Vpbl9EQS1yZ0RBR1VOZHFmd1JhejAxeDRwVlRTZ1UxdnIxR0I3Rm5rWlFFR2NrN3ZPejVScnRJX3kzY3M4UmVLOEJFWQ?oc=5",
+     "time": "2026-12-29T21:40+09:00"
+    },
+    {
+     "title": "29일, 거래소 외국인 순매수상위에 전기,전자 업종 9종목",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NOGtzTTgxUFFfaW5FWlhTbDZMMkNlOXNOMG1NdGlPUGtaMFJVZ1gyalNXQzBZUTRQQnctWEFoNC1TNjJzTW9xQkVYOTBlMFhDQWhnaVlnakM4Zw?oc=5",
+     "time": "2026-12-29T18:35+09:00"
+    },
+    {
+     "title": "코스피 5200선 회복에도…외국인, 삼성전자·SK하이닉스 7000억 팔았다",
+     "source": "녹색경제신문",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FbFZwdmJhM3UxWmExQ0ZLYmJfcnh6WGdCcllOOUtoVmRzVmx0ckxKLWJ2ZWJoWk92MXJFSnNWNlZ2NUN1ZjZNWlhicHgxVTdCSkhMS1lyU3M0eWREYU9DLWtKcU5tVy1T?oc=5",
+     "time": "2026-12-29T18:20+09:00"
+    },
+    {
+     "title": "하루 만에 삼성전자 & SK하이닉스 8,156억 다시 던진 외국인! 빠져나간 자금이 집중 유입된 3개 업종은? (12.29)",
+     "source": "네이버 프리미엄콘텐츠",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObHJ5MUFlaWVwMnFzeUlyaW9GNjFkS01lb1RjeVgtbk5nLVljQlRyS3dsRXRzT2lMZW8xcUI4T3FMZFpBMjVmRm1RWTR6ZTJkZ3JxRnNELVRaMGJ6Y2syNERscGlVTVpLN09qT0xSNklGZ3ktUmhDcVl6Slc4UmJzNXN4YmpRZlFNOXc?oc=5",
+     "time": "2026-12-29T17:55+09:00"
+    },
+    {
+     "title": "[마감시황] 배당락에도 코스피 1.93% 반등…개인 순매수",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHb3JpM3RoVzZ5eXZSUzBKamc5eS1GcDIwLTRUM095YWF6azExak5XSXQzbmFGZ01NT2otSE5DOEltVnpQMzM1bXY4V1g3N1ZSdHhDRkQ3NW5YZVhJb3Z4dVJVcFpoT0lR?oc=5",
+     "time": "2026-12-29T17:00+09:00"
+    },
+    {
+     "title": "[증시분석] 코스피 5,238 반등, 코스닥 3.27% 급등…외국인은 왜 현물을 팔고 선물을 샀나",
+     "source": "강릉뉴스",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40aEk5bGZuT2EyYnRHM25rZGU0UndzU213VzNTT1ZiS0NZOWE1Vzl5ZHZ5cllycEJMMlMyd1BFNkJlNWV2WEk5THVPM1V4RHI0Vld4T3ZPanZKWnVHeDUwU3FXdG1CVVhNZFlPbW9vWQ?oc=5",
+     "time": "2026-12-29T16:41+09:00"
+    },
+    {
+     "title": "마감｜코스피 5200선 탈환…개인은 대형주, 외국인은 코스닥 샀다",
+     "source": "OBC 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44c1JhTzJLMG42b19WRkRtQlktVDdZZERZdWtVRnpXU0lqNWp6ZVRWb3h1aUhYbXBWTDIzTV9pUmNGQlFqcnZqdnJuWi0wZFpDaDJhMTRQdjdCNmczTjF6WGNjNkVNd2hL?oc=5",
+     "time": "2026-12-29T16:21+09:00"
+    }
+   ],
+   "strong_sectors": [
+    {
+     "name": "소프트웨어",
+     "chg": 9.55,
+     "amt": 11886,
+     "top": [
+      "지니언스",
+      "엔키화이트햇",
+      "안랩"
+     ]
+    },
+    {
+     "name": "IT서비스",
+     "chg": 8.94,
+     "amt": 4862,
+     "top": [
+      "LG씨엔에스",
+      "제논",
+      "삼성에스디에스"
+     ]
+    },
+    {
+     "name": "전기장비",
+     "chg": 8.18,
+     "amt": 2965,
+     "top": [
+      "데스틴파워",
+      "서진시스템",
+      "효성중공업"
+     ]
+    },
+    {
+     "name": "전기제품",
+     "chg": 5.76,
+     "amt": 2126,
+     "top": [
+      "삼성SDI",
+      "에코프로머티",
+      "LG에너지솔루션"
+     ]
+    },
+    {
+     "name": "전자장비와기기",
+     "chg": 0.5,
+     "amt": 2304,
+     "top": [
+      "삼성전기",
+      "대주전자재료",
+      "비에이치"
+     ]
+    }
+   ],
+   "weak_sectors": [
+    {
+     "name": "반도체와반도체장비",
+     "chg": -2.67,
+     "amt": 10287,
+     "top": [
+      "삼성전자",
+      "SK하이닉스",
+      "SK스퀘어"
+     ]
+    },
+    {
+     "name": "전자장비와기기",
+     "chg": 0.5,
+     "amt": 2304,
+     "top": [
+      "삼성전기",
+      "대주전자재료",
+      "비에이치"
+     ]
+    },
+    {
+     "name": "전기제품",
+     "chg": 5.76,
+     "amt": 2126,
+     "top": [
+      "삼성SDI",
+      "에코프로머티",
+      "LG에너지솔루션"
+     ]
+    }
+   ],
+   "leaders": [
+    {
+     "name": "지니언스",
+     "code": "263860",
+     "chg": 14.19,
+     "amt": 2416,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "엔키화이트햇",
+     "code": "0091L0",
+     "chg": 3.65,
+     "amt": 2295,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "안랩",
+     "code": "053800",
+     "chg": 3.23,
+     "amt": 2136,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "인터엑스",
+     "code": "480200",
+     "chg": 23.34,
+     "amt": 1763,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "데스틴파워",
+     "code": "273940",
+     "chg": 15.61,
+     "amt": 1406,
+     "industry": "전기장비"
+    },
+    {
+     "name": "LG씨엔에스",
+     "code": "064400",
+     "chg": 2.82,
+     "amt": 1058,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "제논",
+     "code": "0158J0",
+     "chg": 29.79,
+     "amt": 1045,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "다비오",
+     "code": "0012G0",
+     "chg": 14.69,
+     "amt": 965,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "엑스게이트",
+     "code": "356680",
+     "chg": 1.47,
+     "amt": 904,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "삼성에스디에스",
+     "code": "018260",
+     "chg": 3.38,
+     "amt": 834,
+     "industry": "IT서비스"
+    }
+   ],
+   "hot": [
+    {
+     "name": "인터엑스",
+     "code": "480200",
+     "chg": 23.34,
+     "amt": 1763,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "데스틴파워",
+     "code": "273940",
+     "chg": 15.61,
+     "amt": 1406,
+     "industry": "전기장비"
+    },
+    {
+     "name": "제논",
+     "code": "0158J0",
+     "chg": 29.79,
+     "amt": 1045,
+     "industry": "IT서비스"
+    },
+    {
+     "name": "다비오",
+     "code": "0012G0",
+     "chg": 14.69,
+     "amt": 965,
+     "industry": "소프트웨어"
+    },
+    {
+     "name": "미래에셋벤처투자",
+     "code": "100790",
+     "chg": 8.79,
+     "amt": 483,
+     "industry": "창업투자"
+    },
+    {
+     "name": "에코프로머티",
+     "code": "450080",
+     "chg": 17.24,
+     "amt": 478,
+     "industry": "전기제품"
+    },
+    {
+     "name": "에코프로",
+     "code": "086520",
+     "chg": 6.25,
+     "amt": 429,
+     "industry": "화학"
+    },
+    {
+     "name": "에코프로비엠",
+     "code": "247540",
+     "chg": 7.18,
+     "amt": 339,
+     "industry": "전기제품"
+    }
+   ],
+   "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
+   "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
   }
  }
 }
