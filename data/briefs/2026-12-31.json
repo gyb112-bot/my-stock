@@ -128,7 +128,7 @@
   "mid": {
    "slot": "mid",
    "label": "장중 한국장",
-   "collected_at": "2026-12-31T14:34+09:00",
+   "collected_at": "2026-12-31T14:55+09:00",
    "notes": [],
    "indices": [
     {
@@ -149,12 +149,18 @@
     },
     {
      "name": "달러 환율",
-     "value": 1327.82,
-     "chg": -0.21,
+     "value": 1326.72,
+     "chg": -0.29,
      "date": "2026-12-31"
     }
    ],
    "headlines": [
+    {
+     "title": "개인 '삼전닉스' 사고 ‘셀트리온’ 팔고…외국인과 정반대 행보",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVGhjanhUbUtaZWtnb1JyUkwyajVoNEpWcjhCY011ZC1SbjhuQTRYS0VPWFk5YTJBNURSaVJtRFRGVjluUnpuclpxa1ZCNV9tQlNJYS16VXRJYlVUZGloSGo3Vkk2M1F5bV9NSGFFeUl5Snh1YjJDT0s0UmpoSVF0Yw?oc=5",
+     "time": "2026-12-31T14:42+09:00"
+    },
     {
      "title": "8개월 연속 코스피 순매도한 외국인, LIG D&A·HMM은 꾸준히 담았다",
      "source": "시사저널e",
