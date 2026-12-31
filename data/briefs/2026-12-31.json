@@ -128,7 +128,7 @@
   "mid": {
    "slot": "mid",
    "label": "장중 한국장",
-   "collected_at": "2026-12-31T12:53+09:00",
+   "collected_at": "2026-12-31T13:36+09:00",
    "notes": [],
    "indices": [
     {
@@ -149,12 +149,18 @@
     },
     {
      "name": "달러 환율",
-     "value": 1329.13,
-     "chg": -0.11,
+     "value": 1329.62,
+     "chg": -0.07,
      "date": "2026-12-31"
     }
    ],
    "headlines": [
+    {
+     "title": "“올해 232조 넘게 팔았다”…국장 떠난 외국인, 그래도 ‘이것’은 샀네",
+     "source": "매일경제 마켓",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44Mklscnc3RERHSUZXY1BHVnJtdTBPWndyUGZWNjM4MWExT29KS0E3MWpKQ3B6a3FlbGpJN0RKMU05cnJ1alZhT2J1SWdxT1JyOGc?oc=5",
+     "time": "2026-12-31T13:13+09:00"
+    },
     {
      "title": "외인 232조 ‘폭풍 매도’할 때 기타법인 순매수 8배 급증",
      "source": "헤럴드경제",
@@ -190,12 +196,6 @@
      "source": "IDNFinancials",
      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQYVUtUUhUdWc2MDRXWDlfMWpfZUhrZG1qdHRjLTFhUHdwUlB0cUU2Um1SeHBhYjZUMUpTOWJvY1lZQlVZaG9QZk5YMU9xYzlIQ2dfakNBYmdiRUU4dngyT3FEaW94VllteFVVWHhTT0N4b082MzJlY2NHWE9CekJEZjVBMkVJdTVSTklBOEtuTlZoUmZRWnRvOE5UbFFlU3ZVc2dtbzMwTDVWeGtWLWNrWlZ4dVBadU16dGJzSlc0T1NneUhuc0hQRDI2YkFNZkk1aDJpZEpSaldidm96WUdxelVfYTFNazhXbFMtQnZuUk56WVFvZlE3alItUEY3RjYxSTMxUGx2MGFDUUlLQURuOEZDSHR6TlJxbmhqSElPc2dpY0dubExUVWlBWlVkZWxxbVp6Q2g1aw?oc=5",
      "time": "2026-12-30T23:30+09:00"
-    },
-    {
-     "title": "코스닥 2.27% 오르며 폐장…에코프로비엠 9.96% 급등, 삼성SDI는 1조원대 미국 배터리사 인수 결정",
-     "source": "https://www.newscenterkorea.com/",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE84blFIVFQxUTlocEwzTjcxaDFEbkQwY2xET0xpaUZiYS1BWVoybm1BbFozVVZLTUxHck8wVmJsUGdXdlJPUzBxdzlkTW4yOTBWT3dfVnlielN6VGtrNU95N2FjSk1hazVERTB4VUdMRDBzQQ?oc=5",
-     "time": "2026-12-30T18:55+09:00"
     }
    ],
    "strong_sectors": [
