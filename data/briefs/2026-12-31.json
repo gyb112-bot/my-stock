@@ -128,7 +128,7 @@
   "mid": {
    "slot": "mid",
    "label": "장중 한국장",
-   "collected_at": "2026-12-31T10:59+09:00",
+   "collected_at": "2026-12-31T11:30+09:00",
    "notes": [],
    "indices": [
     {
@@ -149,12 +149,18 @@
     },
     {
      "name": "달러 환율",
-     "value": 1332.81,
-     "chg": 0.17,
+     "value": 1331.17,
+     "chg": 0.05,
      "date": "2026-12-31"
     }
    ],
    "headlines": [
+    {
+     "title": "외인 232조 ‘폭풍 매도’할 때 기타법인 순매수 8배 급증",
+     "source": "헤럴드경제",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MZlgzbVp6SElIR2QtcFpwUXYyV09aVGlNblhoaWExM1p3T3RQVEExR180Z3BZRGxIU1lOZnNRbEUtYmtMU0hMOVd2NTFpYzBrVks2YkY3RQ?oc=5",
+     "time": "2026-12-31T11:23+09:00"
+    },
     {
      "title": "올해 마지막 거래일 국고채 금리 대체로 하락, 외인 선물 순매수 주도",
      "source": "내외뉴스통신",

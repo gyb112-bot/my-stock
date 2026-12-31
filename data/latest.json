@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-31T10:59+09:00",
+ "collected_at": "2026-12-31T11:30+09:00",
  "stocks": [
   {
    "name": "앤트로픽",
@@ -64,6 +64,12 @@
    },
    "news": [
     {
+     "title": "산타랠리 실종…스페이스X 'AI 무단 사용' 의혹·금리 우려에 다우 5만선 붕괴",
+     "source": "콕스뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ieVRscGJ5Uy1uT09ZRm5EZ3RIallnZHM0a1NOOUZHX1RiZE1US3g5aERyWGtVQm1BVThBTmlIaEhhZ25PUjE1Skh5MXZWcUtEZ0FteTZaZkRzQWtkX0xSNy1IaV81aUV2SlE?oc=5",
+     "time": "2026-12-31T09:09+09:00"
+    },
+    {
      "title": "앤트로픽 시가총액 2조달러 돌파… AI가 바꾸는 IT 서비스 시장",
      "source": "핀포인트뉴스",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IbElORncxOFZzZHFPSS0wcHB0S1ZMdGl4T3F1YWpYcjJZcF9uakNTY3J3OWFoNDBqMGpvWGlmWDg4Ymt1a2NycFBrX1JROTJVb3A0aVEyU3BmU2xUX3VlYkNzWXNLOVBscUpXR2JDTXlobms?oc=5",
@@ -104,12 +110,6 @@
      "source": "블루밍비트",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5ZjloLUJSTU1tRDl3WVRQbE1hb2hqaGVPNUZUcXA5aGtyUHVBeVlSRDN3bkgyZDM5Sm9VYmMtVUp6UlFkVGYzMXVLblNTM1dM?oc=5",
      "time": "2026-12-30T13:25+09:00"
-    },
-    {
-     "title": "딥시크, 천달러 예산 제한 테스트서 앤트로픽·오픈AI 제쳐",
-     "source": "연합인포맥스",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sc095TWpyR3dZZGpEeUkwT1ZreGFYbzNlZkt6aFdCWTFVNmVfb3lyRWstdmtsOWxlVEhtdGRqVEo5cExWZGoybENhSGh4Y0d3QmUzVmFfcmcxSEVQWUZfOF9MTW9HVFJ1OXJOd01pYlQ?oc=5",
-     "time": "2026-12-30T08:27+09:00"
     }
    ],
    "logo": "data/logos/ANT.png"
@@ -205,6 +205,12 @@
    },
    "news": [
     {
+     "title": "“머스크의 AI '그록', 1년 넘게 '클로드'에 배웠다”… 스페이스X 주가 '출렁'",
+     "source": "전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9YcnN4bU12XzN1S0ExQmlJT3dLcmlRelZtS1pvNDZYRGhHODlTLURxcG1BdkFOV2dxVVl4MFhBYUhCZk1aNkpWVWVOVGRMUQ?oc=5",
+     "time": "2026-12-31T11:10+09:00"
+    },
+    {
      "title": "테슬라 성장스토리 안 먹히나…4년 만에 주가 연간 하락",
      "source": "이데일리",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTkZuSklBU1RvaGViSVdPcTVMUVJpekNWeHBsNXctZXBuYWxCQ1dWR1JwOTVXNjRXVkVaR0R4aWlzSVpVcHdLX1VTdk1lNkdOWUZndzlFcHJvdWhraEZUVk9TbHdXa0pGMG9vZkR1Tkg5b1lyQXB0WVNVYWUxVVpBeg?oc=5",
@@ -245,12 +251,6 @@
      "source": "전남일보|진일보",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53cEVXY2tfbU9Ya284cVdtR3c3MlIwNFVFX3duRnJyNm00QjBNcnRVa1hDMXl6MklrV1FqS1lDQ0tEQlhfZFk1NXQ4OXJoVUpyaloyU3h2dU9wbVFqN3JDV1FVRXNydm5xMjRlM3Q2RQ?oc=5",
      "time": "2026-12-31T08:39+09:00"
-    },
-    {
-     "title": "테슬라 주가 올해 14% 하락 전망…스페이스X 결합 논의 종료",
-     "source": "재경일보",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1nN1JMVGJxU1lQZHlzU21pVU9IazVWV19ULTNaeWwyTmdwa3dMNHAxenY5THdqbndqQ2Fpd0lkN0ZuTnVSYy01Tmphaw?oc=5",
-     "time": "2026-12-31T08:30+09:00"
     }
    ],
    "logo": "data/logos/SPCX.png"
@@ -343,6 +343,12 @@
      "time": "2026-12-31T09:57+09:00"
     },
     {
+     "title": "엔비디아 지원이 오히려 독?…공사 지연 AI 클라우드 업계 자금난 우려",
+     "source": "콕스뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94c2ZhNlBGOEFOTkRBQ2VmTjN6M2NVcFZrRVE0VUUxdkpZamFXV2NNQkNYSjlrUHBUY1ZoSlJYd1Yzbl9TMUNPVXZUcVMxbTBfR1R2NEpiOTNvdmFyeGNxY1pMT2I0cGlyZ1E?oc=5",
+     "time": "2026-12-31T09:42+09:00"
+    },
+    {
      "title": "삼성전자, 엔비디아 못지않은 영업이익에도 주가 급락···2000년 이후 최악의 분기",
      "source": "Benzinga",
      "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQRUZzbmZ0Umw3OC1rc3M2NGRlNmJ5eGZYaG1ZdG1oTTdkLXJGVXllQ0Uyd3RyMkxqUV9rb3ZjT0tfbUFQZFpqRnk2Zm94SzBydXBYYUtMMHNVTmJQV3BIVElFUnB5NklCb0NXMHNSLXpvR0REbmctYWtYa3VPelQxRTU2UnhJOEl1LVF5X3Y2MUlxZXEyRjNSdDRWWnltWmktem40dm1ua1oyWGxUZjMtWjNCTHp3UXh5bXpSeTdrSlY1RTBCdUlFa1NtYnE5UEptblZPNzJpZ3ZtbGtYT0h3YUlzTTJrQWdCNzdiRHZhQTRISUNsV2tpaV9WLWEzNkdYZkdpTi1wRzBJd0dIRW9CYlBmV3R4RURlalZMRFdmZElLV2dIUFVreUhPNHlZTmJ1QmxuOXFqbEpJYXF2akZUNjZjdjJZenpFV29aTmZnTGVxM1Q2cGRXNQ?oc=5",
@@ -377,12 +383,6 @@
      "source": "파이낸셜뉴스",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KUnA5azNOeHRseWgxZ29EOTFTcmQ3VDhxRGpiS2tyaW9yUEJ4M21jZm0za2hxM3RVeVZOcURTZUtpY21oUU5UanlHZzRKMGduSGFab2t5ajBkQQ?oc=5",
      "time": "2026-12-30T21:10+09:00"
-    },
-    {
-     "title": "엔비디아 주가, 연간 20% 넘게 하락한 건 과거 단 4차례···이후 어떻게 움직였나?",
-     "source": "Benzinga",
-     "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPYUd0TUd6aGFIYmV2RmY5dmswQXh6QjZqSlhoLXNYSjJieWViQ0tHZWMtZklJLXFSNFB3bW1hSmxYRXl1SkxKM0hQZk9rdVdoWWYtUWZuRjJqTG5YLWx5RjNhQnEwMml5dFVaT0dsd1F4WEtrWDhqaEE1RXJzNkJTSlREYXFIWXYzUnZPVWpJYWZ2MTA1RG54SlUzR3NkTUFuWFhVcmJnWTd4QTkwMGwzdndUTmVkOVRua0lXMzBQVjU2ZXhtRmRkV19QZEtDZk5FR3JDaEI1ZU00amhtQ3hBVWN4MVgwZGQ4bmcxZmFtZWplaldjVWU2WmtEYnNULUZEQ0NBT2hJT2x6NlVQU05PZnVweWlsTFZDMGNuSlIxSzBIeS1VT0V1OTIwQUs3T1dGZFVEbzJmTHZBNUNRbmd4N1NXLTN2c0VG?oc=5",
-     "time": "2026-12-30T11:50+09:00"
     }
    ],
    "logo": "data/logos/NVDA.png"
@@ -615,9 +615,45 @@
    "stats": null,
    "news": [
     {
+     "title": "신한證 “삼성전자, 메모리 주문 축소에도 견조한 실적...목표주가↓”",
+     "source": "www.ksdaily.co.kr",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CODRUYUZEWm9GQmJ0aUFDNGZFanlDRkgyXzBPdVppT1lpbzZ1a3Y5bXRWZncyWG1UWkFvYlBqYmtjNE9hV3ItWWdqLUZBOU1PZGZMVUdWT2tkR3l2bVZxRnpjMmVZN0FPb204?oc=5",
+     "time": "2026-12-31T11:21+09:00"
+    },
+    {
+     "title": "美 장비 허가 오늘 만료…삼성·SK하이닉스 中공장, D램·낸드 셈법 갈려",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HYlVva0x6d2hlNTNMS0ZBQ0dObHAyVjY4RU15aFlrU2QyQ2NBZHdranJRSW42Y3BjUmktVXQ4dGZYb3BLSmhfU1k4OE5Kdjlxc29MemxWb0hLTTlN?oc=5",
+     "time": "2026-12-31T11:08+09:00"
+    },
+    {
+     "title": "삼성전자, 첫 슬라이더블폰 '갤럭시Z플렉스' 출격",
+     "source": "전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE54OWZMR1FPTVBPb2ZKY0JQYkN1eXR2aXdscmNBVEVzSGZ1VVV1MmhDbVVsM3FRUGtYc1oxb09YOHhnZm9tOXZ4QkZMTWk0dw?oc=5",
+     "time": "2026-12-31T11:00+09:00"
+    },
+    {
+     "title": "역대급 호황 뒤에 남은 숙제…삼성전자·SK하이닉스, 2027년 넘어야 할 6대 과제",
+     "source": "중앙이코노미뉴스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wUUJCSEF1NGFNTVQ0WmdKRHBqTldUc1RvTktmOGF0aWFBZWxBSHVncHFWakc5MlJMRWhpVC1WT24wVXB0ZUVjUjhRalk4aTVvSWpJQ2pRQXBKcHRFODFES3lvenhiVW9IaWI3aGQ0TEFTUQ?oc=5",
+     "time": "2026-12-31T11:00+09:00"
+    },
+    {
+     "title": "[현장에서] 이재용 회장의 신경영 선언을 기다린다",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14NEc2ZTNObTJ5VDltVm1DQmlYSmJta3ZyeHVIa2M2U01GekFKdHJkQ09ubXRiX3VxY1BhUm5QdGhlZnZ0WUpqRkFqVXVoSVMtb0xWVklKdERRMjd1?oc=5",
+     "time": "2026-12-31T10:59+09:00"
+    },
+    {
+     "title": "메모리 값 천정 부지에 고객사도 '버티기' … 삼성·SK 가격 주도권 시험대",
+     "source": "뉴데일리 경제",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tYmxWakY5WTZwak12Y1RaVW9wRldqeHdrTXZrWDZ0RFVEM1ZwNjlYSnBPVXpqNnIzTzJlcU5vWk9kQ0s4S1dpRm16bi1yWHlDWHBVQk5aWHpxQWVOMTczU3QyX1JYanR2QzNFd1JhREZzY1hYQXVtSTRra9IBgAFBVV95cUxPWkkzM29pVE4tQzlOaTZWZnlzWHdLRDFwRURsbU9mV1pfdDl1S0pTSExiWm5iQXcwejBQYTNSZHpTMDhmS3dBMWFfNC1LMGd3dXc1c21JM1FYQk9XSDNOeUk0SjFMalhyTTdHN2JnN3g4RFROOU9yVDJoZ0t4ejBSaA?oc=5",
+     "time": "2026-12-31T10:54+09:00"
+    },
+    {
      "title": "노타, 삼성전자 계약금액 30억 원 공개… 매출액 대비 35.64%",
      "source": "파이낸스투데이",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXSGtKUTZuNnhVT0p1V3dVR29TOUxBSEpkNDZ3SFFYUEVsQk1JUmZXb2FfYnB2VXY0NDhIVXFyeFdNS1BicDhRR09IVnB4a013QzlDYURoTnNheXFSdmswTDhUblZMY1AxODZj?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90Q0QwclJRTVRCUUxacUt5dXFXNVh5SzAtdjJkUGNYbzFST2dFRzlROVdUOHZyZWJDNm4wdTdsWWxZLVk3T3hkNlJ1ZHlaYkhMOGdoRjBvM29jZ0pVakxMQW5leGFaZlBwVVh6eg?oc=5",
      "time": "2026-12-31T10:38+09:00"
     },
     {
@@ -625,42 +661,6 @@
      "source": "Naver Blog",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZUo2dmZXQUxCRUMzU01NSi0xSk14UHhBNFZDeWtJa0ZnUkR2TmRUR09jZWg1LThSQU5aMUtNTjFvSDVKTXVKMXU2VFBodTJEYml2aTNieVlYT1cyOHBYTzA0Nnd5clZudlUxb3ZTbkhMdnJBamszbHVYT2c5aXkxQ3NNaDdsTUxsajJjaG05VQ?oc=5",
      "time": "2026-12-31T10:05+09:00"
-    },
-    {
-     "title": "삼성전자·SK하이닉스, 내년 영업익 1000조 전망…목표주가는 하향",
-     "source": "산경투데이",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fOWdVeVczV251R2g4aTY5TFVYRURtVklUSmNMeExGVmxZRVg5M2ZkTUhQN2NFN0xwY2g5RUVrQjBLNDJzcFUxUXhKSmJac1g1UFhDQ2h1UWtzQ1pZUWR6WkdVUGE2YXozTko3VTdlVHnSAXRBVV95cUxQRG5sNVlac2FTUXhoN2ZBZXF2N3BDM0RxTHNxdU12MVRwY2JXTnlkSjNNTVE0TlpKeVZkOWRxUVJ0VVZlRHR3S0ZvNDFsMEF0UDBmRUpuanZrQkRGV2p3MkRqTHNXMW8xLWZrUnZqYnRiZEp1ZA?oc=5",
-     "time": "2026-12-31T09:50+09:00"
-    },
-    {
-     "title": "삼성전자, 자석식 포터블 SSD 'P7 원더러' 중국 출시…영상 크리에이터 시장 정조준",
-     "source": "더구루",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xb0hiTV9aQkZnMGEwekNCVjljMnB3aDR4c3NTMVJ5LWp5VDlTdjJKUjRXMnFBWlQ5Zzl5WlNJUk8zOWduUzRQdHpWVkgtU0xuaFJrQXJ0WnI1WExlaklkWk1Gdw?oc=5",
-     "time": "2026-12-31T09:39+09:00"
-    },
-    {
-     "title": "연봉 7억 바라보는 삼성전자 직원…“요즘 의사들 왜케 돈 못 버냐”",
-     "source": "위키트리",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RRURhbHF6dFRCLXI5aG1UbFN3MW5MRk0waDNhZkhoWnh5a211MVR0OUFrUHFQcmFrTDFpUGJHczNMc3p2WXl5Y0VHTzBoTDZYMlRWTXZB?oc=5",
-     "time": "2026-12-31T09:38+09:00"
-    },
-    {
-     "title": "[N2 롱폼] 삼성전자의 새 경쟁자 오픈AI, 인간이 AI를 외면하는 이유를 찾는다",
-     "source": "뉴스투데이",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YZkV6Q05QbHJZRll2dGpvUklwdzFSTG55a0JwNGpwRUEzWjFvXzN0Z05TbHloVEh1bTgzM29hdDBYNWFQOXN3VTB0czh1WDdSTmNWdzlIZHlCTEtZTVE?oc=5",
-     "time": "2026-12-31T09:35+09:00"
-    },
-    {
-     "title": "삼성전자, 엔비디아 못지않은 영업이익에도 주가 급락···2000년 이후 최악의 분기",
-     "source": "Benzinga",
-     "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQRUZzbmZ0Umw3OC1rc3M2NGRlNmJ5eGZYaG1ZdG1oTTdkLXJGVXllQ0Uyd3RyMkxqUV9rb3ZjT0tfbUFQZFpqRnk2Zm94SzBydXBYYUtMMHNVTmJQV3BIVElFUnB5NklCb0NXMHNSLXpvR0REbmctYWtYa3VPelQxRTU2UnhJOEl1LVF5X3Y2MUlxZXEyRjNSdDRWWnltWmktem40dm1ua1oyWGxUZjMtWjNCTHp3UXh5bXpSeTdrSlY1RTBCdUlFa1NtYnE5UEptblZPNzJpZ3ZtbGtYT0h3YUlzTTJrQWdCNzdiRHZhQTRISUNsV2tpaV9WLWEzNkdYZkdpTi1wRzBJd0dIRW9CYlBmV3R4RURlalZMRFdmZElLV2dIUFVreUhPNHlZTmJ1QmxuOXFqbEpJYXF2akZUNjZjdjJZenpFV29aTmZnTGVxM1Q2cGRXNQ?oc=5",
-     "time": "2026-12-31T09:35+09:00"
-    },
-    {
-     "title": "애플 메모리 부담 급증, 왜 마이크론·삼성에 경고 신호인가",
-     "source": "KB Think",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LTWVleWpoX1lPU3N3NEVJRVdZWkp4ZEpraUMyM2pKZTJZNFJGMjFpaWFZeklYaUpvN0VaMXNuWlhDaFZ5MC1MLWU0LWptT2ZYRlZUbjQyWjlDc0RNUENyeThFSzNoTGgwdjBQdV84bWN0QQ?oc=5",
-     "time": "2026-12-31T09:23+09:00"
     }
    ],
    "logo": "data/logos/005930.png"
@@ -677,52 +677,52 @@
    "stats": null,
    "news": [
     {
-     "title": "SK하이닉스, 지역 청소년 AI 교육 앞장…5개 거점서 8785명 참여",
-     "source": "부산일보",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByRnNYZFFoUmwyMEhyd1k1VXVJOG8zUXMwRVZvSUVyMDV1VDBOay01LVdYNXh2WE5TY1J1Nm15U2dTa2RhRDFVWVllZV9LZmlDQkQtV0M3WktIQUdISWNXdHpwSEFSUXlDQVpSSjk1cnhHcUZ0?oc=5",
-     "time": "2026-12-31T10:35+09:00"
+     "title": "SK하이닉스, 지역 AI 교육 격차 해소⋯8785명 참여",
+     "source": "아이뉴스24",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pbmQzRi1ESUdhZmo4REszY0dYM3d0M0IwT1E4a0c4MjhzeFVmcVN5VFl2MWdnLUhjS0tSQXdId1BKc2xjMHpTd3h4SVY?oc=5",
+     "time": "2026-12-31T11:20+09:00"
     },
     {
-     "title": "SK하이닉스, 2028년 서린빌딩 입주…반도체 중심축 부각",
-     "source": "아주경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xRFJMdTZxaUR0Vk5MM2Iya2lJVFRfQl9GUU8ydmJqV18wN09iMWdkYS1QSkRPdWtsTV9keEJ1ZktwQVZEZEEwdnZYRk5HUTVCejl4RUlIcDlGQQ?oc=5",
-     "time": "2026-12-31T10:19+09:00"
+     "title": "SK하이닉스, 여주시 취약계층 위해 온누리상품권 5천만원 기탁",
+     "source": "여주신문",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00Q0ctVjZzYkVmZXFDeE9aMTROS3dYcHVqME9tUkZUZDJDaEU3MW51UGhyOHlTdDg4YkQ5c3ZQMTRkVzVLVXBwYjZxb2JrR1VmYU1qbFp0ZTlqcWZlLU9KcHlncUI4LWZrUTlObkxR?oc=5",
+     "time": "2026-12-31T11:15+09:00"
     },
     {
-     "title": "SK하이닉스, DUV 장비 9.3조 추가 투자…올해 노광장비에만 21조",
-     "source": "아주경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83UDM2SWVqVzBkbVh0SEZzYnRuLW9scFNBRExRaXNfNU9ZYTNHaXZkZE5KckF3RXNjT0tNWnpiRm1Oc29BZ19qQmNwRmlqQkhNSFdtTm5XTDlrdw?oc=5",
-     "time": "2026-12-31T10:14+09:00"
+     "title": "SK하이닉스, 2028년 서린사옥 입성… 그룹 핵심으로 부상",
+     "source": "비즈트리뷴",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mbTNFd2VqMWpnMVBVbHBtVE1hUUI2U3RUdUJhNi1MaVp0NDRWbDRDWnJNb1FZMWpXUXp2VlB1dHhvczRxQTVHWTJGZFFUWWNRaER0bkVHTFlnSG1oTldOd2RHY1NpVzF4clhmbTc1V2w?oc=5",
+     "time": "2026-12-31T11:10+09:00"
     },
     {
-     "title": "SK하이닉스 ‘행복AI스터디랩’, 지역 교육 격차 해소 성과 인정받아",
-     "source": "Korea IT Times",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wM0E2ZUpTd0p1eGJ2OWNrTC1GVDhzZ0ZwY3FqRHJ6Unh2ZlN4aWsxSkVJXy1oUXBGZmF2SlRkN29VVHdYRWxMVzlLelY2eFl3ZE5lTnZGNVhZNHIxdXRoaUFhWjlNdDdzVnhkckFrbTQ?oc=5",
-     "time": "2026-12-31T10:13+09:00"
+     "title": "美 장비 허가 오늘 만료…삼성·SK하이닉스 中공장, D램·낸드 셈법 갈려",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HYlVva0x6d2hlNTNMS0ZBQ0dObHAyVjY4RU15aFlrU2QyQ2NBZHdranJRSW42Y3BjUmktVXQ4dGZYb3BLSmhfU1k4OE5Kdjlxc29MemxWb0hLTTlN?oc=5",
+     "time": "2026-12-31T11:08+09:00"
     },
     {
-     "title": "[연말결산 / 10대 그룹②] 최태원의 SK, 하이닉스 최대 실적에도 계열사 매각 나섰다",
-     "source": "자본시장뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJSkt0MnZMWHFMYWcyUEpjeG45eDR3M2pmaHlHczk2VURQdVNiU0xwVjVfVjBwVVBQcEh1RjFaR1c3dmNOa3FXTkVUN3VMYjVMYm5KTEJBU3FCamtqenczRl93V2ZwdGNp?oc=5",
-     "time": "2026-12-31T10:10+09:00"
+     "title": "美 블랙리스트 벗어난 CXMT…삼성·SK하이닉스에 새 경쟁 변수",
+     "source": "테크월드",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0UmhXcUlZb0d4TU1GTmhBc1JGaTExejJyM3MtQW83TnJvbm5mUGhQeVJ6bmYwZXdnVndSSWZFLUdGUjAwX2NpM01IV0x4b3Fybkh5MS1lWDVmMFR6TWVERXRUYWp1d0Fa?oc=5",
+     "time": "2026-12-31T11:00+09:00"
     },
     {
-     "title": "[디지털포스트 모닝픽] SK하이닉스, 9조원대 DUV 들여온다... \"수요 선제 대응\"",
+     "title": "[Editor Pick] 지역 AI 인재 키우는 교육 요람, SK하이닉스 ‘행복AI스터디랩’",
+     "source": "워크투데이",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxWkF0MEdiQjRwQ2FFQmxGZGpJUkxiaTdXVXBlUUFrVDc0NjdEMWlUN2RYOVhqb2VBaVM4ZHJLTUtqM0dZMXE1WGhwRE54V0lSTkNpS1liNjhjRW1qa2lrWTJEZ3FZcjY2UndPeQ?oc=5",
+     "time": "2026-12-31T10:58+09:00"
+    },
+    {
+     "title": "SK하이닉스 여주 AI스터디랩, 올해 116회 수업…1100명 참여",
+     "source": "파이낸셜뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00b0Q5d2hWaXYtVUwyQ3Q3SnNDRE5abVBzb1hGV09ldFpCX2VzV29CNnRxOExOMXRIYW84SGlIeGtxZURFb3VjdmtvZnF3V3VEa216aEVEdmRSUQ?oc=5",
+     "time": "2026-12-31T10:54+09:00"
+    },
+    {
+     "title": "SK하이닉스, 청소년 AI 교육에 '정성'… 5개 거점서 8785명 키웠다",
      "source": "디지털포스트",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yQ1E1MzVaQllHVE15bERnbUpEWi1LYXFtRUlUM0FObkFLVlFxcEpkYmVfa1J3Q3Z3TjFLYzVJODJrZGZfZ2JPQ3NuMFdmQnlmQmJfQVhwNEV4dk41ZmJwakltOUpBb25XeUo4?oc=5",
-     "time": "2026-12-31T10:09+09:00"
-    },
-    {
-     "title": "\"지역 교육 격차 해소\"...SK하이닉스, '행복AI스터디랩' 누적 8785명 참여",
-     "source": "월요신문",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LalJQaGE5RnU1d1gyWWQ5UkJ4WGxjS3BFd3hvSnNqSlZkZjZxeEtIcDlKX2tmV01ZTVV4U3RyRXFUOWt4RGN3OWxCZUdseXFIZ2VzbUd2OEtnNVcyVk9lZG85SnhPcGVlbHc?oc=5",
-     "time": "2026-12-31T10:04+09:00"
-    },
-    {
-     "title": "SK하이닉스, 지역 청소년 8785명 AI 교육 지원",
-     "source": "지디넷코리아",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yYW5CRHpxaC1UM0gtalA3bnk5enI0Q0kzbDFpejd1b0J3WUZFS0RkQ2NhT3RySEs4N3VVY25GNGU1SVdNVXNFLV9lVjV0b1pwT0pWUHJB?oc=5",
-     "time": "2026-12-31T09:58+09:00"
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzRVhNTjlSVWxnWTRyaG1qY2lsOFkyelQ3MURmdS0xZEwwY1AzeS12eDc0Xy1OSUNEQnVmaU8yMVVlUVBLTllEWG13V205S0Qyb2RSSENBRTFLYXhZX3F1TnB4Ty10NjdTenR3?oc=5",
+     "time": "2026-12-31T10:47+09:00"
     }
    ],
    "logo": "data/logos/000660.png"
@@ -801,6 +801,12 @@
    "stats": null,
    "news": [
     {
+     "title": "에이피알 메디큐브, 공식몰에 약국 입점 제품 전용 카테고리 개설",
+     "source": "스타데일리뉴스",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KMmllb1FGX2ZUcjFldTdWTzd0SXFkell3Rk5faTZsU2hwTElhQ0JTY0ZIaTdQTDBSa2hXUktSYUFFVmFqTS1hS2pfNWRZNklKV2x6R0hIT2VRR2lFOFpuVlFtcjJ2X2xlVkRlMDRLbkdmOGhL?oc=5",
+     "time": "2026-12-31T11:20+09:00"
+    },
+    {
      "title": "화장품만 팔지 않았다…김병훈이 바꾼 K뷰티 성공 공식",
      "source": "이코노미스트",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10WUoyVHA3d3Zld3pEaHlBNl9oV3ZzZ3pqQ3czUTZ2UmdxMm1PYmxGT24zSm8yMlJTNDRkeW9KWTJLdFVlMDgxWUl1Ujk0dDJtRUxLc3NuLU5IUmRSNUFqVkNn?oc=5",
@@ -841,12 +847,6 @@
      "source": "재경일보",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHQUJhTENUZ1BKdWttQ28tOTZ4ZnBIMkttSTZDUk93a1VRRC1LS29JczJHcXFFbFlNbHdQdjZBQXhMZ1A2ZW5LWVdEWQ?oc=5",
      "time": "2026-12-30T17:25+09:00"
-    },
-    {
-     "title": "김병훈 대표, 붐비는 시장에서 찾은 길",
-     "source": "피플투데이",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DanNoaEx5TVoxSDRLd0NTa2xsd3czdkRIQi10YUxESzJRYnNwQllfWEZGUjZfMVc3ZGJ3bUswWVdyY2xkXzJVektvME9jbUdEZ2JCS3NGUWVYZ1dvVG4zVXc5eTVPZzFvdXR2aXB4Yw?oc=5",
-     "time": "2026-12-30T16:50+09:00"
     }
    ],
    "logo": "data/logos/278470.png"
@@ -1019,6 +1019,12 @@
      "time": "2026-12-31T10:23+09:00"
     },
     {
+     "title": "538% 수익 vs 98.5% 손실…올해 가장 많이 오른 주식은 대한광통신·안랩",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxcE1qbUI3cUd6c2JMRzJ3eTN4b19faV84Wlp6SzlKNGVlTkpaam9DMDVwdFlJc0RHeFZZbEptUE9GX3ZqdFpqZl9pZnNuM3lLdVFBUU5fdi1yNXZ3?oc=5",
+     "time": "2026-12-31T10:00+09:00"
+    },
+    {
      "title": "90% 가까이 오른 사이버보안 ETF…안랩·지니언스도 주시",
      "source": "핀포인트뉴스",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vZl9SV2ZZOTVvWGl4cklJNUZFbW1URXV1OXdBZi01RmhfODR5LWJRUGpZRUVxUUt2c2FLTWhfUFdLMkVPNkdZbUVJdkVvT3N2RWNrdEgwZkVtSDZSblBBNTdQZjlhN2k5WWNIQ3J0aFN6eWM?oc=5",
@@ -1053,12 +1059,6 @@
      "source": "파이낸셜투데이",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ha2Jyb2R5OHJHbFRsbUlfWEdrVnVjTnI5dWY4SFZsUVp1UTdIdkEyVHhPZUpwWGlhM2JoQmgwU0lHaUkxcUducU02YnY3OVN4RnNoeVVFQm95bV9KLWM0OVB2bmIyVW1Kd2fSAW5BVV95cUxOaUVfRHhlSkRhR3VRTl8zSVVnRElxazBNbXp3TzVxdUNFRmZFQlhaZ1RhYnBNd3VRR0dBbFk4YTBkYVVyYVctR3dqanNKQ2tyNlN5M1JiTXZ4bjJKR0ZjYVpSQjgteHpDQkVpMzQ3dw?oc=5",
      "time": "2026-12-30T17:10+09:00"
-    },
-    {
-     "title": "[비즈&] 안랩, 로봇용 보안 제품 출시…비인가 변경 차단 外",
-     "source": "연합뉴스TV",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yU0ZFbzJzREpOT1g0LTB2WF85X3B6NUJXU1J2VDh2S3FwY3N2cjZTYWxMMVZNejR2LUVVc0JTOS1JOFFsWjEtQW5MY1JUVlcyUWpCcXBrNVZ5NkFpSk5xN2tIVzk1bUU?oc=5",
-     "time": "2026-12-30T17:02+09:00"
     }
    ],
    "logo": "data/logos/053800.png"
@@ -1261,9 +1261,33 @@
    "stats": null,
    "news": [
     {
+     "title": "[연말결산 / 10대 그룹③] 정의선의 현대차, 파업에 판매 목표 낮추고 AI에 10조 건다",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DOVF4dENmbFRmaWZBTDdKcFJ3RlczTXI5aHhxbzdfMGdxeFp2aF9kYmZiYlBPeHNrcWhISDctZFRsd19FVXNCWUluamhfWFBuUTJvQ1ZqaWdIbGRmdXpqU3RlT0JicUY3?oc=5",
+     "time": "2026-12-31T11:10+09:00"
+    },
+    {
+     "title": "'안방서 힘 못 쓴 현대차' 올해 국내 판매 18년 만에 최저 전망…10만대 가까이 감소",
+     "source": "nbn 시사경제",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KX3pQbFNwRm5yYWJMcXZJS1BEYWg3aFlXcldQZDNJTzV4cUFlN0I0ZUlBdkU4aDFMS3lCZkJoQWxsN2l2dGNTZVRIRHNTZ2V1X2FtSW5CU3NRVXBkM2xZLUtNeW5yYWFKekE?oc=5",
+     "time": "2026-12-31T10:59+09:00"
+    },
+    {
+     "title": "'로봇이 로봇 만든다'…현대차그룹 보스턴다이나믹스, 생산라인 자동화 추진",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTQzV3YkhRbmNCOVh6MExmQW9XUkRkbWpibHBSQmNTZzgzc2g0ZWtUWGlPWHJHYURvS2pvSUQ5TnF2VC1XQjRxaTN4eVRQYUxMYkN1U0FINVF5ZTFEckEwR9IBeEFVX3lxTE9kaGNRQ2VuUnAzdk00YUFhSGlQZl9uUzNtUUludVpPS2V3TWtjQzZmUkFtVmRFRmg2WXlaZW5pSGJwMllJdk53aFUtVGJPVXN5b2Z4dkotYzJBLXpfTnNFRlY4MjBrbDQyRnZCcjZVeDl6SFZRbnBxMA?oc=5",
+     "time": "2026-12-31T10:43+09:00"
+    },
+    {
      "title": "中 전기차 경쟁력은 '412만원 싼 재료비'...현대차, '30%' 절감 나서",
      "source": "뉴스핌",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZNEZJaHNySDBzdnNKYnJ0a2h0bWVUOUNhUTRJaGlRd0lWYVJkdG9UQ2FVZGppWHAtUTJEZzk3NFhDdmlPQk1vYUxYdW40SzhzMThDNl81VmdidS1U?oc=5",
+     "time": "2026-12-31T10:13+09:00"
+    },
+    {
+     "title": "현대차, 2030년까지 전기차 전동화 재료비 30% 절감 추진",
+     "source": "데일리바이트",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeDdpY2J3UWl3RGVuM2x2TDRYblRvZGpKODVkY0h1WU9pNHVUc3ZIdTFmQlZFbm9jblFvZ0ZrV1RWNXZrZGRBSDNIOG5kVXBEUmhSVFNDNmEwOXgxTmdsR0NRN0R1SklqTl9MWFMtNS10cl9fbjhfOU95aTlrN2NPamtjSUduVGRqN3pObER2WVVMU3BnR2c?oc=5",
      "time": "2026-12-31T10:13+09:00"
     },
     {
@@ -1283,30 +1307,6 @@
      "source": "더구루",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sekQxMjU1WnZ2YkJPNElEMXZfbDZNS21RWUdnRHB0YXpPa0psSk9PR2Y0RV9KVDFwdXFoUEhhcUxMcDdEWXFsS1ByeVVKNWdGV291MnlycDlrR1llWVJRVXJvaw?oc=5",
      "time": "2026-12-31T09:22+09:00"
-    },
-    {
-     "title": "SK온, 1조7500억 서산공장 투자 또 연기…현대차·기아 증산에도 중국 CATL 웃었다.",
-     "source": "www.hdnews.co.kr",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82ZWJWUTQ0R1lKblJ1R3pNVnRFVFFyR09Kak1YYXNjc3RlWi1RMXlBX1ptOEZZaWE1M0h3a1d5WmMwUHN0NUo0Z3FHQW4wbkpYWnVPVWs3UmhHVlFwbzJ1UG1fOTdIMnFsZU9j?oc=5",
-     "time": "2026-12-31T09:15+09:00"
-    },
-    {
-     "title": "현대차 독일법인장 “중국차 공세는 기회…아시아 브랜드로 시선 끌어”",
-     "source": "한겨레",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13cFhsS2NTVGZhUEpZZFpaSXNSa1cwWW51cHNtRHN5Rm9KSkd0R2dWTmdtaVktUEFwUFBIZ2J4UzhlTlowZnBZVlBOSHJBd0dRRFNoUDlHcHJZQUhZQV9HWDl3?oc=5",
-     "time": "2026-12-31T08:31+09:00"
-    },
-    {
-     "title": "현대차·도요타·혼다, 美 디트로이트 빅3 판매 첫 추월 전망",
-     "source": "재경일보",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0dWtQTi1taW1GczFWcGFuNk5QLTJ0b0NJSlh2OUFULWRNLVNQX2pFdTh5cXhVcjJ2LTdKV01NY29aSHlya2l3ZEExYw?oc=5",
-     "time": "2026-12-31T08:23+09:00"
-    },
-    {
-     "title": "SK온 서산공장 증설 또 연기…현대차·기아 전기차 생산 늘었는데 왜?",
-     "source": "뉴스1",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMOVJDZF81ZEVEMlp1ZlRFdExhYnZ5VDJva3c5ZHJxb0lXUVdJOC1YM1p1b1Mwck5sMTF2WGt6dXZYQVV3cXZ1YkpBSE5WOGkzelpnVDJRYnktLTJxek9sdlBtYXY?oc=5",
-     "time": "2026-12-31T07:00+09:00"
     }
    ],
    "logo": "data/logos/005380.png"
@@ -1322,6 +1322,36 @@
    "marcap": 38775677552000.0,
    "stats": null,
    "news": [
+    {
+     "title": "한화에어로, K9A2 자주포 전투용 적합 판정 획득…2028년 양산 추진",
+     "source": "글로벌이코노믹",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMjdOVDNCN0NYb1hna3F5SkFPTnFXY21tcThMWTBEQWM2TmJNSlI5bjg3OWZCM3hpQkYzLW1HZTZNeWVPUzJVQ1NZNGtZbWxaeWFFeEdackptT2o4UnZFQ0lHNlFLdjVHbXI1NmlpV01uTHp5aVdTWEd0WmdkeVl3NGtYdG4?oc=5",
+     "time": "2026-12-31T11:19+09:00"
+    },
+    {
+     "title": "한화에어로, 포탑 자동화 ‘K9A2’ 개발 완료···2028년 본격 양산",
+     "source": "이뉴스투데이",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fY2ZqSmRzZmtiMUVmaDYwWUNzV0FCRnMxbjFUVEpiNWJEV2tCdXNNak1mQ09yenAtbFlPd2lkam5SdWxuRjhNUzZaWHVXanp0OG1IMExPUTl1NmRreGVHTy1QNFQwU1REamNSRG9RMmHSAXRBVV95cUxPbjdsLVV3Y215RGNCWXltM2t3UnZmSUFPM1JlRktXZXNUQ2hCV0xUTks2QXpSZmh2UzViVlVhVmN0NGZycGZON0NCRXVsQllqeVluUjVSOWFURlFPUzZtdnJXQmZDOG1HV3lPc21obktQNXhudg?oc=5",
+     "time": "2026-12-31T11:18+09:00"
+    },
+    {
+     "title": "한화에어로스페이스 'K9A2' 베일 벗었다…軍 소요 7년 만",
+     "source": "파이낸셜포스트",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JNU9abGJOVzlwb2FjWi1kdkhtdnZxNW5ydnhuZW5nRFRabVNFNjZnRjBNZkVNTUVhUGdlSDBSdFlYdmlLbmdja0VHckhTRDJSQkpSUlAtNnJKbGJEa3NDemV4ZHJQdlItb201QWs3eTgwYTd5?oc=5",
+     "time": "2026-12-31T11:00+09:00"
+    },
+    {
+     "title": "한화에어로, 차세대 자주포 ‘K9A2’ 개발 완료…2028년 본격 양산",
+     "source": "부산일보",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BdVJHcEpxLTUzSjhkYTZDYTVBMkQxV1pTdGJFYS1hUE1XcUZTTE5rT2V5enlFemwyYnN5UmR1cDY1VGFZU1JCZ3JsUmFvNzZBX0swbUctZE41cDNqNlgyWUdhSjEyTTBqTlA1NjVMbGNRRmhO?oc=5",
+     "time": "2026-12-31T11:00+09:00"
+    },
+    {
+     "title": "한화에어로스페이스 'K9A2', 개발 완료···2028년 본격 양산",
+     "source": "한화그룹",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpcHE4TGZ6N19HZnU0bFhfckNGaGhpTTJxQXBIX2VQT0VydDV3TWh5a2ZwN0IzSEp0eTZJcmk3eVM5Wm5pMEJOWE9jQWVGakpFMU90WHJ3Ty02YW0tTWdvc2twajR4bG8yaXdXVUI2eHNYdlphSWQyRm03bG5ueGc?oc=5",
+     "time": "2026-12-31T10:51+09:00"
+    },
     {
      "title": "한화에어로, K9 자주포 개량형 'K9A2' 전투용 적합 판정…2027년 말 최초 전력화",
      "source": "위키리크스한국",
@@ -1339,36 +1369,6 @@
      "source": "재경일보",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE94NE15YUZBMmxnMVJNbDNtLW96TFY3OTlqMGd3MGhBWmR3SnN3WWV5LURNYmRpTGJfTEk2WnRDLXBDYUw5anVjQUNIdw?oc=5",
      "time": "2026-12-31T10:11+09:00"
-    },
-    {
-     "title": "한화에어로, 차세대 K9 자주포 개발 완료…2028년 본격 양산",
-     "source": "파이낸셜뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51VjZIUTZlVTAwdU1qWkh6OXBtNnJLcjhwRW9fRWpzYk94bjB1VVlMczY2QXBQc0dEc0YydE1uQzIwcHBjdHdRUGZqZ3ZPcWtWYkhnS29lcTRIQQ?oc=5",
-     "time": "2026-12-31T10:01+09:00"
-    },
-    {
-     "title": "한화에어로 자동화 자주포 'K9A2' 전투용 적합 판정",
-     "source": "뉴스1",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CcmxaeGEwaXlIb1lYMkx6UlJFRVVGLTdESlE3QThWMWtDdDZIS19PZC1TSXFUdklLUFc5OEtmSkJKNlFkT3RWZ1RJa2c4bi1maUM1YUw0bTZqdGdQNXJuY29yOFY?oc=5",
-     "time": "2026-12-31T09:57+09:00"
-    },
-    {
-     "title": "한화에어로, K9A2 자주포 개발 완료…2028년 본격 양산",
-     "source": "더팩트",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pT3NkWmRvWWJNNDM4Vnh1RGwxM2dEaHYwcjJLVGthblFKYWNOOFg0Wno3Q0gyYWJwN3VvbEZBR3Qxdm9QdXpubDVyMi1NUHZWd3Y1QWR5WWg0QdIBVEFVX3lxTE5jV3VDbHpueVMtdTJLb0Ntd3BrekFBMnFVNmhRbG11U0htZHRrYUZFZ0VYUkdGRGlHaHFPOWQzMHdtUFhIVnBTTDFWSG5qUUVwNF95Tw?oc=5",
-     "time": "2026-12-31T09:55+09:00"
-    },
-    {
-     "title": "한화에어로스페이스, K9A2 개발 완료…운용 인원 40% 줄였다",
-     "source": "데이터투자",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PNWFzTFRZeFFocDQzSmk4T2U3dDF0cHFDbXpScWZ4ZHBmeWVzLV9lSkdjSUxUMUU0RnhSY2sydVdHR3RXU3hYRzJ3Q0Z2M3oyMjAtU0wwTTBVYkNfdjdzYjVqaEVfcEtsTmFWLVpzZkFWZEk?oc=5",
-     "time": "2026-12-31T09:55+09:00"
-    },
-    {
-     "title": "한화에어로, 운용 인원 40% 줄인 ‘K9A2’ 개발 완료… 2028년 본격 양산",
-     "source": "Chosunbiz",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ2MwWlZwVk1WSElLdG5QUWx4M2NoMzctMGgtaDJkUzVJdWtndjBHb0hJWUdyVVlXNGxYdVRKQW9MX1hvUnJXSHJaVmNZZzA5TkhrV1R3Ylh1VXpmNUlqU1pDZ2E0aXZNejd1aXdlZzdqZkZUY1lrZ05TUlZMU0ZVVVp3bXHSAZgBQVVfeXFMUEdMMkluNmszX0ZJclNNcVJ2bm82c1NGQjdiNkxQTkYxYU54LVJseVI5aG1EZjkxQ0dUWW9NOHdjQ1E4VXE2Sk4yYnhXYXUwNG9OZGFQZWM5LTA3V2lDN3k2Rm5lakFjNHV6UzQtZndfSTJFMlVTXzBBaW5MX3hubExZZFRsdDNCM0ZZY0dEVjNNcWVaOVhKUkM?oc=5",
-     "time": "2026-12-31T09:47+09:00"
     }
    ],
    "logo": "data/logos/012450.png"
@@ -1384,6 +1384,12 @@
    "marcap": 85878000000000.0,
    "stats": null,
    "news": [
+    {
+     "title": "LG엔솔은 100달러, 삼성SDI는 1조 원… 같은 스텔란티스 지분 49%인데 왜?",
+     "source": "비즈한국",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNk15SnZ1SzZ0ek91RFBYNWhmdGplZVZoUVRkQ255bko0UERNdXhDbGlPUkJmOUNkQlR1akpTaFZZYlJwM1dfcTR2T0xNQnV5Uy1ScmFrS3YyNlF5QlhhYzVuZklydGtoLURKMl9RUTRnV2dFVkFwR2o2bmFoMEQ2dQ?oc=5",
+     "time": "2026-12-31T11:27+09:00"
+    },
     {
      "title": "K-배터리·美 '빅3' 합작 동맹 사실상 해체",
      "source": "미래경제",
@@ -1425,12 +1431,6 @@
      "source": "동아일보",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NSlBTY3VNbU9DdVVJNUdycmZDekZBREZJd2ZWLXM2c0hrQkpmUTZCSTRPN2sxeWgwalJaMHMzbmhVenNqSndHOGg4VTdVa1BFLUxmTGliWV9IelVvaDU4YVZNemNmTWtvN1oyRUdLeDZJY2YydnfSAWZBVV95cUxPVTFvd1JqVURwUHh6V0RhOUpvUmJ0NFd1Z3pweGlsQkQ2LVJHZjhtR2hJV0ZuSXp5a3UyQm1la2psOHdXNzRVUTRYRFMyeGlTZXRXbWdxV29SSmlpYU9KYm03d1BUS3c?oc=5",
      "time": "2026-12-31T04:30+09:00"
-    },
-    {
-     "title": "24조 원 향하는 유럽 ESS…中이 통합시장 1~3위, LG는 일괄 수주·삼성은 독일과 협업",
-     "source": "글로벌이코노믹",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVWpWS3FWd1dDVnlpVnhrX2VEZWM5cTg5d0tZX3lBekhJOWszNS05RkctMWhLblJLdmdWay02QXdCRFF0N0RJWTBlV2NmV1pkRXY3Zl9vVW1ZalV3YlItVlRkS05LemU2ZzRVR1VudmE4dlYxSGM3RWNOQzBybGU5UTBn?oc=5",
-     "time": "2026-12-31T04:15+09:00"
     }
    ],
    "logo": "data/logos/373220.png"
@@ -1446,6 +1446,24 @@
    "marcap": 36579834816500.0,
    "stats": null,
    "news": [
+    {
+     "title": "LG엔솔은 100달러, 삼성SDI는 1조 원… 같은 스텔란티스 지분 49%인데 왜?",
+     "source": "비즈한국",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNk15SnZ1SzZ0ek91RFBYNWhmdGplZVZoUVRkQ255bko0UERNdXhDbGlPUkJmOUNkQlR1akpTaFZZYlJwM1dfcTR2T0xNQnV5Uy1ScmFrS3YyNlF5QlhhYzVuZklydGtoLURKMl9RUTRnV2dFVkFwR2o2bmFoMEQ2dQ?oc=5",
+     "time": "2026-12-31T11:27+09:00"
+    },
+    {
+     "title": "삼성SDI, 美 배터리 공장 '독식'…ESS 승부수 띄웠다",
+     "source": "경제타임스",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sdUNJNkl5OU1QVmJWUVlwMTJJM1Q2N0xsb0FWMGZuamFybEV0TlZHSG1RZk9DeXQ1N1F4TG1IY0ZoMlFtQlpvV29YMkpGaDNwRk5V?oc=5",
+     "time": "2026-12-31T11:14+09:00"
+    },
+    {
+     "title": "[산업계 동향] SK하이닉스ㆍLG전자ㆍ삼성SDI (12.31)",
+     "source": "위클리오늘",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QaEZDZ1c5S2JQTHlKamxlRUJQdmZnY19FS1dkd2N1c1IyS3U0ZUpPUTNzM3dqd1VHT3d2eEtaSEljLThGdzNKZ0ozRUI1MXQ5Rmx0anoxdk5XSmZRWVJQTER3Q2IyUG9UbmJOMnln?oc=5",
+     "time": "2026-12-31T10:44+09:00"
+    },
     {
      "title": "삼성SDI, 美 스타플러스에너지 지분 49% 인수해 단독 운영",
      "source": "elec4",
@@ -1475,24 +1493,6 @@
      "source": "한국정경신문",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxNm9QWlc1NFBaU1pZVGxmdVM5ZkFPeWVMOWJxRG9GbW8xR0JFZEpvQ1Ytcm1JYVFNb09BUVZwU3dhODBTdkJoUHVHandvaWt2UkE?oc=5",
      "time": "2026-12-31T09:44+09:00"
-    },
-    {
-     "title": "삼성SDI, 스텔란티스 합작사 지분 전량 인수…北美 배터리 거점 단독 운영 체제로",
-     "source": "핀포인트뉴스",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DVDl6cG5hZlZOcFdwTGotSjFaUzF4ZUdyOFZ4N0k1WEdoMG5yVll4dlFCS09lTFNzejhoaDN1WGRQRmkyWVRlRThjcXVKbmYxaDB3LTFRMXBrTjl1WTZHZ0I2dENMeV85cUV3X3h2M2I1SUE?oc=5",
-     "time": "2026-12-31T09:16+09:00"
-    },
-    {
-     "title": "삼성SDI, 美 스타플러스 지분 100% 확보…북미 단독 생산거점 2곳으로",
-     "source": "라이센스뉴스",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aWlB1OW45WDJIS1pfNHJxc2FfOVQySWxzQW5OeWZ6NURSSzM2Z05laGx5MjlsSFZScDlHOHpseXFPZTh4ajQ2bWNheWVqelFsZnlwQWM0UUVyWVd0SFBVOFVUUW9CcGw5UWEw?oc=5",
-     "time": "2026-12-31T09:10+09:00"
-    },
-    {
-     "title": "삼성SDI, 스텔란티스 보유 SPE 지분 49% 전량 인수",
-     "source": "서울파이낸스",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lUngtX1BUbDZONXpxQlZ5YTlTejVOVHJmc3dzUU1oUk9nRlBfWGxpd3lGVnB5TVZodVl5Sm9tc1REcDlVTjFGTHR1b1ZFOHN0Rk1XYUdiNTRLbE8zOV9FT1hPU2Z5dUtSeEE?oc=5",
-     "time": "2026-12-31T08:37+09:00"
     }
    ],
    "logo": "data/logos/006400.png"
@@ -1633,16 +1633,16 @@
    "stats": null,
    "news": [
     {
+     "title": "대기업만 성과급 잔치?…한미반도체, 1인당 1.3억 주식 성과급 By FinancialPost",
+     "source": "Investing.com 한국어",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zNEJXbHZaNDBJRHhBeWFWeGE1RVZkOEVyX1N4U3BVOTFSaUdMcWtnZUpvX3VhRk1KQ192TzUxcUZHUGZtUTUwZzJqQXNrczZraDJHOUUxZzRZeTlpenB4OTZRVmxTbDNsODdXZmRQd1M?oc=5",
+     "time": "2026-12-31T11:01+09:00"
+    },
+    {
      "title": "[특징주] 한미반도체, 장중 16만 2000원 기록하며 1.16% 하락세",
      "source": "재경일보",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Yd0lqbVpwN2VDZ1FRZUV3RWZnNjJ2WWI4ckQ5VUM0STJReTdlSXljU1ZhSDZEbDFxS2xGTVJtdThzX3doMHdqVWg2QQ?oc=5",
      "time": "2026-12-31T10:29+09:00"
-    },
-    {
-     "title": "대기업만 성과급 잔치?…한미반도체, 1인당 1.3억 주식 성과급",
-     "source": "파이낸셜포스트",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10OEdUZ3hDeU9NNzNjWHVCUDROSVZpT2hLNXhFM0E1M2RFM1dyOU8tc1phS05uTExfbzRGcGFGeFJ5Q0ltQ0cyaHZlcVZuOXVRS2tJZGdrMUJPY3ZHclZBeThYejRnMzhGV0QzZHMxOEVGOUZv?oc=5",
-     "time": "2026-12-31T10:08+09:00"
     },
     {
      "title": "한미반도체, AI 반도체 성장 결실 나눈다…직원당 1.3억 자사주",
@@ -1939,16 +1939,10 @@
      "time": "2026-12-31T08:11+09:00"
     },
     {
-     "title": "대덕전자, 국내 ESG 평가 종합 A등급 획득",
-     "source": "oltns.co.kr",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX0pkT3o5RkxocWpPTlpkUVU0VUlIMGtlSTJaZUdzWmlnRGZZdmR0TGxxaWFpbm9laUdqSlI3Z2p1WDk3akFMbWhZT2tYcDFzMDhGby04bnREOGFlaWZUdC1LSlA2M2dCY1lMRlRBZHdFU1dyT1hoYmV2VFFCQklNSkMxQnVaTmFx?oc=5",
-     "time": "2026-12-30T23:44+09:00"
-    },
-    {
      "title": "씽크풀 : 10일, 기관 보유 비중 확대... 대덕전자, 삼아알미늄, 큐리언트 등",
      "source": "ThinkPool",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UTENRZ0JyNnhubU5JUzJDaTJqQWUxdzRiUTVFbjZqQzg5M3ZhOTNiVmtuNlBzZlVfMVNGTU16THhLcmNYNEpCcC15ZjJtYW95bnp5eFhjTlpzY2VoR2h4UXl0LWZ3aTZv?oc=5",
-     "time": "2026-12-30T21:18+09:00"
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsSDFHX0NmNDdzSXVHcjI4VWFxeGNNZ19JUzJXdVpBbjJjRW5lT3B1NXhnekdjOXp5RU9DVElfM1hCOHBzTkxzalR6d0ZpbmNNUFhGRkprZGMtTUlaOUp5OFhoTnAzS2U1?oc=5",
+     "time": "2026-12-30T19:59+09:00"
     },
     {
      "title": "대덕전자 7만7,400원…전일보다 3.97% 하락",
@@ -1979,6 +1973,12 @@
      "source": "핀포인트뉴스",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwV0FFWi1XR2dfNDljY1hrNERRZ2pLc1pYanhMcmk1dExWa0lDYUhEaEgtMUhfMl94dGxhdEFER1pVTllEaGtldEVZTVY5ajV2MWdfUy04NnNSVG9PR1BrRGJ1Sk1seXpLcFM3SGlEd2NBYkE?oc=5",
      "time": "2026-12-30T04:21+09:00"
+    },
+    {
+     "title": "대덕전자 8만200원…3분기 영업이익 878억7,100만 원",
+     "source": "잡포스트",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nZGlZazdvNzkwelNWVV92OTktbEtmZEdEZ3dkcnBxRW5ITmo0UXBmRm1wWGNackpMNjctU3NKRnZzVVhHQTZSODNIZjdLNlh5LTk5MjNaMkRKZnhpQ2NCZXJoRmM3VkdZYXVqYUFR0gFyQVVfeXFMTVZINlJWT3Nqc3JkZndwdU9vRHl4NGJhb2pJS3VQdlUzY2piREVmX0YtczBQN2E2Z2ZIN1J4VkhnRkpIbThpdHdjaUxzLS1yQTZndUdkcktXU3Y3QUtLamRnVFpSMFBBUVp3S2JSb2U4WlRR?oc=5",
+     "time": "2026-12-29T16:45+09:00"
     }
    ],
    "logo": "data/logos/353200.png"
@@ -1994,6 +1994,12 @@
    "marcap": 3934584886300.0,
    "stats": null,
    "news": [
+    {
+     "title": "충북 상장사 10곳 중 8곳 주가 하락…심텍홀딩스 상승률 1위",
+     "source": "중부매일",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ueHEycGhqQTQwUGh4dF9YZ2c2QWhqTzdvWUcxVnA3Q0tEenNyNTdPakNMbi1DOE15OVNTRGNiT1N6ZGtFbzU0VkwtU1gtSlNrNVpYelBNY3c4LVM3Sl9QUXk3WnF1YVI4eWfSAW5BVV95cUxNUjNRMnFuT3FyNktNeDBzWklRZFk5ZmtaTmYzWG1nRXRjei1LX09MS1NQcnVYTnFRS1U3Sk5UMkVDNmJPaWFTUFc1dEVaX2hRYXJTeXA3dTJPUGo2QTR2Q3c3US1ad1V4Qjg3M1hxZw?oc=5",
+     "time": "2026-12-31T10:16+09:00"
+    },
     {
      "title": "씽크풀 : 심텍(222800)눌릴때마다 물량 모아둘 기회로 보이며 이후 전망 및 대응전략.",
      "source": "ThinkPool",
@@ -2035,12 +2041,6 @@
      "source": "ThinkPool",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUZHQ1bmQtSVFxZ1VsQzd3MHR1bjc0TTN2SGY0bEotQmh3eTZSVkhQMmJSU1FnRXpTLTBld3NVM3dPb0dBSmFxbERsaWpOZmliOVpTeHFYWE1GMXNN?oc=5",
      "time": "2026-12-29T06:53+09:00"
-    },
-    {
-     "title": "심텍, 정정 공시서 채무보증 종료일 연장…2027년 12월 31일",
-     "source": "파이낸스투데이",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9acTFhTE14Q2RKMTNORm9ZUTdfaTYxanFaT005cmRSR1U1X1BoaHo2UGh3dDQ4Y0h4V05nRVdXZ2lKTmNDM2h6TEU5ekNETFpxLWhkcldUajlnUXY0dlYxMVdYNkJ3c0RxeWxvUA?oc=5",
-     "time": "2026-12-28T15:39+09:00"
     }
    ],
    "logo": "data/logos/222800.png"
@@ -2882,8 +2882,8 @@
     {
      "title": "데이터센터 한 곳서 1306억…지엔씨에너지 수주 탄력",
      "source": "한스경제",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZOEpkdmp2NnRTNEhBVlo1c0tIYkVncnBqWnBTRHRBVFVTSW16dE9VUWszZzZZVm5xV29vVEJva21GWWxRZmtKdVphVkJSeFdTNjNRcG90bWlWYi12NldQYm0yLVVUU09MMVo0?oc=5",
-     "time": "2026-12-30T10:35+09:00"
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44WnVRdVpVU2prb3ZNRUstWERPNm15NUNWSEI3czR2cWZyaWp5UTJPY01uMENLNVNicTJZa3d1T1Y1b1VibFYyamNuQ3BqX0NqRm5YaFFFZUhEeDZ3WHJuekhGRnlHeUpna0w2N1A5b9IBb0FVX3lxTE44WnVRdVpVU2prb3ZNRUstWERPNm15NUNWSEI3czR2cWZyaWp5UTJPY01uMENLNVNicTJZa3d1T1Y1b1VibFYyamNuQ3BqX0NqRm5YaFFFZUhEeDZ3WHJuekhGRnlHeUpna0w2N1A5bw?oc=5",
+     "time": "2026-12-30T10:44+09:00"
     },
     {
      "title": "지엔씨에너지 수주 1306억원, 매출 대비 49.8%",
@@ -3280,12 +3280,6 @@
      "source": "연합인포맥스",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iTGZnNUV2dWkzajhZN2s4ck40YmRPbUxLQTBoZ3Q0R1JPMHdGeXM2ekU4cjB0Z0lDQmw1WWtQWlZJR0tpQXc4b0hKR05mdTZ6SzgydU51SzljMl80bENRVzNtT2o3U0V6Sl9USnJiMl8?oc=5",
      "time": "2026-12-28T16:26+09:00"
-    },
-    {
-     "title": "Amazon Is “One of the Most Underappreciated Robotics Plays.” Goldman’s Cost Math Says Retail Margins Have Room to Run",
-     "source": "TIKR.com",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTXNwcGZNMlJKMnVGYUdsVXpzVElPbVBIcjhLSU9vbWhLVmQ5dnBHZ3N1UGpUMWRhVlFxQW93T2JjOUZGWld4bDI1TmNidDV2ZDJRak1qR0RtTDdLbXlzV1hMUklSaEZTYkhqNW03QUk1TzFSUUhKdFNCMGl4enRFREZHem9hcy1HSEtPYTAwVjZYQ3oyeC1rTmM2dkpNbzRzTnBBSV9vWVYxRWI4ZXdkU1dtWUlBZml6QlFQcktYcDB4eFNZNm13UzVrXzRrd1A4dnJWVGUyNkN1dw?oc=5",
-     "time": "2026-12-28T10:59+09:00"
     }
    ],
    "logo": "data/logos/AMZN.png"
@@ -3375,7 +3369,7 @@
      "title": "메타 주가, 3거래일 연속 하락···AI 책임자 발언 논란에 투자심리 흔들",
      "source": "Benzinga",
      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPdVBicnJoTFpJSUhkdTN2TS1XN3hfWVNZbnFGNEtOcXdJazlDQjh6Q3ozYml0c1ljSmctRHBJUWhTVkZyaVRISEhCbXVqc2JDeU1RR0NlOTkzNWQ3THp3MjVrUnltYndNalpIdHc0OE5DZkgzQ29DWG9DMDNRMEJ1OXJxUlJVc3BqWnFfRXhoZ2psRTUxYk5senp1TnMwaEg5WEFpWTU4bzMwQ2xVMUNpX1NzQy1TUGRweTdNQ2hzSkwyZlpOSTg2TXVLNEJjeWd0b0w1NjNVc1JWUmhSUEtZRzhnSDlDXzRlcnNzZUNLMUVsb2ZMUnVVYjljT1YwT2FXZjNUYmhaVTV0Y0tmeTJpeU1VTG5RV1JhNl9LUWU3NlNTUEs1bHo1UU80TXJPMm51Ty1CX1ZiQXFWQkpPVFIwSGpxZzBWZw?oc=5",
-     "time": "2026-12-31T10:36+09:00"
+     "time": "2026-12-31T10:35+09:00"
     },
     {
      "title": "메타 COO 하비에르 올리반, 회사 주식 106만 달러어치 매도",
@@ -3808,7 +3802,7 @@
     {
      "title": "“개인정보보호 강화에 보안 수요 확대…지니언스·라온시큐어 주목”",
      "source": "이투데이",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNanNVUVRjaW8xdTAwS2tvTkF2RU90cFVySVFUR3lXYmpqNXBmd3F2QmpYTjhvUkJTRFVIc0JvZ09BbEVONnJuYmotLWh5S3hTeUhiUkZod0dXbklWczBoSl9wTkwyMmJDb012d3otZThzdw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QMHBZMXppRTZ0ZTQ2aTFjdXdKOUlnbHlIc2VpY0FBV08tVmJodnVUME5OTnA2dlJmTWpucGwxNG1XWHZfaG1scWxneXVvZHZwVGxHVzU0amtBOU5zT0NHaWxHYmJDVDBpZDBnTXNOWHdNMm1f?oc=5",
      "time": "2026-12-31T09:01+09:00"
     },
     {
@@ -3830,12 +3824,6 @@
      "time": "2026-12-30T21:53+09:00"
     },
     {
-     "title": "씽크풀 : 09일, 외국인 코스닥에서 지니언스(+1.36%), 레인보우로보틱스(+1.93%) 등 순매수",
-     "source": "ThinkPool",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0d0lIUkVNTVZHRy1XSUM1cFdXbUxSN2FpbjZxbWRxSThKRzh0Rm9jaWJqZm1UQ3Q3UnIwYTNfUkM2aTdidmhDNENkRFV3X0d5bEIzdjNQTG1zR19CSTFvLW1zM3FRSWtH?oc=5",
-     "time": "2026-12-30T18:50+09:00"
-    },
-    {
      "title": "제이.피. 모건 시큐리티즈 피엘씨, 지니언스 지분 5.76% 신규 보유",
      "source": "데이터투자",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHUnYtSDVqanR6TzdZWlBTOW5LSnItM1lBT0tZeFR1LUI1MTBBMTJnR09rWVFlYkMyVHptSGlhV3ZZTVpSWVBKdlY2N1pqQ1Fid3ZQcHhrYjRIQmxrQWo1U3kxVk85czZReWl3SG51V3p0Q00?oc=5",
@@ -3846,6 +3834,12 @@
      "source": "초이스경제",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nYmg2YWJ1SVV1RF9YcmM5cFFvMXNmV2ROUy14a3NiazFXcm1iYVVaU1JuMGFnd3pOQ3RxejVhM2NfUi1tTENfRXRHQkZ1akVfZWFDaUNVZkhwcXdiMXBIcXN3c281STllZzhDUTFfaS3SAXNBVV95cUxPZ1N3aFkwOVMtYmJqVmFjV051ZHZqMW9GZkVBTi1yYzNaMGdPTkVlNjRiUXVoNWczOVhzQko4RmtjVFpmX0VkTXVsTXNGaWFjdFNpMVgyZmhHaGtWUW54R0FVVWQ3X2s0YWp5OUVjc1M1ckJJ?oc=5",
      "time": "2026-12-30T16:25+09:00"
+    },
+    {
+     "title": "[마감분석] 지니언스, 전 거래일 대비 17.94% 상승 마감",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xbjBkazNuVlQ4MzgyNC1CLUxNQzBuM3VnYjlvcmQ5Wm1UWTA3NUVJVnc2d3JHTm9CTWtUb1Zua2lhalcyNzZmMDRRdw?oc=5",
+     "time": "2026-12-30T15:49+09:00"
     }
    ],
    "logo": "data/logos/263860.png"
@@ -3924,6 +3918,12 @@
    "stats": null,
    "news": [
     {
+     "title": "'10조 잭팟'이 1.6조 성적표로…에코프로비엠 SK 양극재 계약 84%↓",
+     "source": "아이뉴스24",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9seVVSNGdDQThyNkswQVk0RWctM2VwbG42aUZDaHJmbnR4Ni1YazFWZkliVmdrZ0c4cVZEVGM4TnhrZVg1LUVCYXBFbw?oc=5",
+     "time": "2026-12-31T11:13+09:00"
+    },
+    {
      "title": "SK하이닉스, 2028년 서린빌딩 입주…반도체 중심축 부각",
      "source": "아주경제",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xRFJMdTZxaUR0Vk5MM2Iya2lJVFRfQl9GUU8ydmJqV18wN09iMWdkYS1QSkRPdWtsTV9keEJ1ZktwQVZEZEEwdnZYRk5HUTVCejl4RUlIcDlGQQ?oc=5",
@@ -3958,12 +3958,6 @@
      "source": "뉴시스",
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yWkJjRFZsekZ2ZVU2Q0s3b0lPWU1GSTFLRi16eEFfMFRSV3J5SXpxM3FDbEtRbVJ6Ny1RbTUzSXhMbWN2LXE2TWFwREdlX0toU3Fwd0pDYmhHZXlpUVk0UNIBeEFVX3lxTE9QbjZiWGppYUt1ZHBwVFNQMGVEZEU2c3A4bHluOGpzTnA4R3Rfal9pX19zWWwzLU1xUGphR2liWjdKWXFKdEwxV24zZy05M2hxaUQzNGc4VEs4NVJQZU94VHFyWUd4cVZmbjdrTkY0ek1BNXBuQ1RiRQ?oc=5",
      "time": "2026-12-31T09:05+09:00"
-    },
-    {
-     "title": "[전 거래일(30일) 주요공시] SK하이닉스, ASML 노광장비 9.3조 원 규모 구매 결정 외",
-     "source": "데이터투자",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tR2h3ZWtMckt4TmtoYnVPVERJZ3NqcHZaVHU2VGdOcnRqVmxpZldSbWhIQ3hnd04tM1p4aU9Dbkp4aEZlTjBJeGIybzY0RExFOG5xTEZINnE1QmdYa0pxTl81UDgwQVBrM25TbXFLbGdydEU?oc=5",
-     "time": "2026-12-31T08:59+09:00"
     },
     {
      "title": "SK하이닉스 '달라진 위상'…2028년 그룹 심장 서린빌딩 입주",
@@ -4048,6 +4042,12 @@
    "stats": null,
    "news": [
     {
+     "title": "'10조 잭팟'이 1.6조 성적표로…에코프로비엠 SK 양극재 계약 84%↓",
+     "source": "아이뉴스24",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9seVVSNGdDQThyNkswQVk0RWctM2VwbG42aUZDaHJmbnR4Ni1YazFWZkliVmdrZ0c4cVZEVGM4TnhrZVg1LUVCYXBFbw?oc=5",
+     "time": "2026-12-31T11:13+09:00"
+    },
+    {
      "title": "[주간 코스닥 기관] 에코프로 형제부터 대주전자재료까지…2차전지 소재주에 '쏠린 눈'",
      "source": "핀포인트뉴스",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91MzNvR3hCYzBvTGltaUZhY2cydkZvQnVaUmF2WHF3bnBpa1Q4ZjJET2JSLUVwdWtDQ2FVcTI5czM5WlJBUS01MjNjLUlxWmd0dEpRUmpvRHFqTlJPMVlMaEh4NjNyRVluWDBPb1JFQ2RUdVk?oc=5",
@@ -4088,12 +4088,6 @@
      "source": "리드경제",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uYnp4c3hEQV9lTElYOGxxaHpoMWdOSGhHN0FmbHZPVk9nRlpnNHlXLWdHYVppSXBjT3lhZUZzLUphRVBqLXhXaktHMDVLS2dkTTR3U2xvUHkzMTlKM25JX2NBT2lKOEdwd1BWNEpGb1U?oc=5",
      "time": "2026-12-30T17:47+09:00"
-    },
-    {
-     "title": "에코프로 “어떤 환경에서도 이익 내야”… 수직계열화·사업 다변화로 승부",
-     "source": "Chosunbiz",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQW1MSEJYcWZlRGtZbFF2MUVDaHYyRGZoVEM4T3l3N1hPeExvY2RzUXR2TTNaR2FZUkNqTjk0UktuNy1WNWhJa1BKQWdYVGNzZExPSk16UmVJN0E4QnNuTU9lbHhIekZ5dlNWeGJfdmctQV94aFB4TXNhNGhhR05CMTlSeVTSAZgBQVVfeXFMTi1SYjE5bk0yM3cyNFFWWEhGTDI3R2lDRlpodzZrQ2MxY2JFTG5relp5SndPN1J3U0RidXZRN3dtYXhPSjJZbS16ME5nZGQ5QzJCbGZlTHM4WVk3UGtVS2VfVGtodlFTNDJMYkw0dHlSOFI4THEzck82QUtJR0lkWnFQS0JhZ1JMTF9yWUxuTjU4eXlwUlktdWE?oc=5",
-     "time": "2026-12-30T16:59+09:00"
     }
    ],
    "logo": null
@@ -4208,16 +4202,16 @@
      "time": "2026-12-30T16:43+09:00"
     },
     {
-     "title": "[오늘의 신상품] 일리윤, 해리포터 콜라보 에디션 3종 출시 外 LG생활건강·차지·오비맥주·하림·파리바게뜨",
-     "source": "글로벌경제신문",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FQUZmdExmSzFBT3g3N2l1V0ZNSENseFNYOFRYSjR5bHE3cnp2NmYtVWU4TS05VXkzTEl0emI5UTlNa0x6d3hZSV9ORVJkdkNTYWJDaHVnUlVPakxjR1Z3dG9NLWgwYmtvc0VsR9IBcEFVX3lxTE1rbU15MGdqajBScEtRc01LaURqbHVJaEIwZlQzZmY4ZmN6aU5QSUw2eGhZR00xZjA5azFZSHJYMEQ2UExZT3NXVmZ5Sk84YjlCNVZBMG04c0NzWU9hbDFqWlNobFR3cmxFVVVrc0lzRF8?oc=5",
-     "time": "2026-12-30T16:35+09:00"
-    },
-    {
      "title": "[유통가 오늘] 롯데마트ㆍW컨셉ㆍ홈앤쇼핑ㆍLG생활건강",
      "source": "CNB뉴스",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LZ3lTRVRFMWc2X1ZzY19jdHN2ZjNGWktQUHVzZkgzRnZaVl9ZRW15elYzZTRZVXpmX0ZrRk4ybW1RU1l1VEoyS1dYR25xT24zOVZCTW1IZllEcGM2STlPODA2NW96bFB6R3c4?oc=5",
      "time": "2026-12-30T16:18+09:00"
+    },
+    {
+     "title": "‘끝 안 보이는 추락’ 희망퇴직 750억·순손실 1249억…LG생활건강, ‘로레알 출신’ 첫 외부 CEO 이선주의 시험대",
+     "source": "뉴스퀘스트",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1EVHRSOTdYbnJSNWlMVTR5VnFVcER3SkNkREpQa2RXYUFva3IzSzNsaHFaZ05jU3NhQXU0bEpHeElhZTJtdGJ6YVNkZmphMzg3UVNpRHpMUV9sT3I1MFJfbGN0UFphQXJjb3N6N0pEZw?oc=5",
+     "time": "2026-12-30T15:49+09:00"
     }
    ],
    "logo": "data/logos/051900.png"
@@ -4358,52 +4352,52 @@
    "stats": null,
    "news": [
     {
-     "title": "LG전자, AI가 차량 기능 통합 제어…CES서 ‘온스파이어’ 공개",
-     "source": "뉴스인사이드",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5RUp2QnhOQmFVUTVoN0hKLW5sNU9nYjFMRUh1MF9hUzYwWUZfSzk3YUdlLUVPWnB4UTA5NnRILUpENDQyUHM1OS1uYXBJSlNyc1RmQzJlUmZIM29fX2RXOUdUTGFLX2RjUHBTcGhB?oc=5",
-     "time": "2026-12-31T10:37+09:00"
+     "title": "LG전자 “가사 노동이 없는 미래의 삶이란”",
+     "source": "헤럴드경제",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1MLTlHZGlSZW1tSmRsVm4xcm0xM3hrMUdQXzA1c0RmNTR2UjFabXVlbGRJRGxEZ3ZRV04yU0MyR0VQWUEyS0QwQWpPSmlnemNSXzVGMmc2NA?oc=5",
+     "time": "2026-12-31T11:22+09:00"
     },
     {
-     "title": "[CES 2027] LG전자, CES서 AI 통합 전장 솔루션 '온스파이어' 공개",
-     "source": "파이낸셜신문",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEdElrNmFUSENBNXZMTEJfd2RTTkJ2MUYxZW10cXFFN3lMd3hLY3FaRnFGYWRCWVZyQWkwSmZZeHJxUVZCVFFnV2I3VW95SWZmVDk0eTZHZ24yRFhOVkRwMi1FWVQwTVJhSGZB?oc=5",
-     "time": "2026-12-31T10:30+09:00"
+     "title": "[미리보는 CES 2027] LG전자, 자동차 설계부터 AI 심는 ‘LG 온스파이어’ 공개",
+     "source": "코리아포스트 한글판",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nQ09zUjhuUVR4SDBRcHlZczBkblFldFdxOEEzeHE4S0FabGI3aVc4M0l4ckVzRVNkYjhicHZhVVplOGtqcHB2UWNBVUlqZjBkZzdHQ0hKcFJuZkdZdzM2NGtCYUpmcGlnTXA5a0xB?oc=5",
+     "time": "2026-12-31T11:21+09:00"
     },
     {
-     "title": "LG전자, CES서 AI 통합 전장 솔루션 '온스파이어' 공개…AIDV 시대 겨냥",
-     "source": "아이티비즈",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wU1kwSDFNeHpDXy1uUElPbWtzUnY3Q2M0a2p1bnJqbWlWSG5XSkZ2aE1wMU50U2k0V0VuandwQjlWZTM3akgzVDlDX3lPQUZVTTFtRHZnb09ZRVNHNGRuNDVnTXBuZDQ?oc=5",
-     "time": "2026-12-31T10:30+09:00"
+     "title": "LG전자, CES서 AI 전장 솔루션 '온스파이어' 공개",
+     "source": "아이뉴스24",
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA5TUY1S2JuSUdrTkotMzJ3Zk5pNU1PdDgyVjFQQXZrQ0pFcS1TZ1JjQXh3VTQtSlFSVnI2NTlRdFFVMGktUGlv?oc=5",
+     "time": "2026-12-31T11:20+09:00"
     },
     {
-     "title": "LG전자 폴란드 TV 공장 감원에 노조·지역사회 반발",
-     "source": "IT조선",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSNHdrMm9KZGh0bG52alhVWDhEb295QVBDSGNLZ1RERUpFV2lWbjZJLWdESk9pTFJLaXNxMUZNZ1RPSlE0N1FiQUh0dl9rOVRqN0FlM0dOUzBlUmtDdS1WSVdCY0pFVTdheURMNWg5QVXSAXRBVV95cUxNcGhhekFrNGZLajQ4NDJwbEtuSmdSVnJfRUluVDhSOUItcE1vblZzYkJxVFFyV3YyOGdRdGpVdmtpcGdZVGtFSWZzN3M4cUs1RW4tVTlPWkJLdlpfV1drYlJkOXZsZEZ3QVhBRWRHLVRqcUo0RQ?oc=5",
-     "time": "2026-12-31T10:22+09:00"
+     "title": "LG전자, AI 전장 설루션 ‘LG 온스파이어’ CES서 공개",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hYm9TRFZRWjdLbW9nMmluSXJuLWZaQXFXNFVrSFJpLUhFWTk5d1hhWWRWbURtT3RheUFxaDVHOTM3WEZrcTNvM0VxYw?oc=5",
+     "time": "2026-12-31T11:08+09:00"
     },
     {
-     "title": "LG전자, AI 전장 솔루션 '온스파이어' 공개…말 한마디로 이동부터 주차까지",
-     "source": "라이센스뉴스",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5teUF4cFFval9GRERYMXVaVmlsSDRkU2dxTFFpekdlSGE3RDdWYW83NUoybDI0UFlEdlNfVncwTGpidTd1eVlLVXk1M3c4TkFqWExlUmdDZm1DVFhwY2ZteVpKNFJlQ3B6T0tB?oc=5",
-     "time": "2026-12-31T10:16+09:00"
+     "title": "LG전자, CES 2027서 AI 전장 플랫폼 'LG 온스파이어' 공개···AIDV 시장 정조준",
+     "source": "스마트비즈",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iZlYwSkczckt4UVQwc0Fuc1hRNXZvZjZEVHd0d2oyYm9wdmpXbTdKWWNVanJYMDJiZGVEdGlVb3lDV01EZ3FaNlIwWHYwZlVOQUp1LXVTME1zUk91Y0Ztb0EtUUkydTdiTGl0Mw?oc=5",
+     "time": "2026-12-31T11:05+09:00"
     },
     {
-     "title": "운전 중 약속 잡으면 알아서 길안내…LG전자, AI 차량 솔루션 ‘온스파이어’ 공개",
-     "source": "서울경제",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lWEJQcGZpUXMwQnZqdjRHUmxuYVJzZkNTdlZlWVpzQ0lvZ1JhNTVSSWRCcVZIZFFWV0Q3RGpxN25xU1dURlhJbGQzR1JvSXRqUkHSAVNBVV95cUxNbm1UQlMxZm54WXhncmJLUWZzaWkzZ0IxdURNcWxNRmlaRlJ4V0Z4T3hoeG9Vc2RpMDdmU1JlNHAxNHJZcTVUT0pKZXZOWHl1elp4NA?oc=5",
-     "time": "2026-12-31T10:15+09:00"
+     "title": "LG전자, AI 중심 자동차 시장 공략…통합 전장 솔루션 ‘온스파이어’ 공개",
+     "source": "이지경제",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkX05oSnVuNDBWaVE4VF9IZ2JnME1yX1JwWnB3SlljY3JHSGJJaUVkVGlDb1lpSzBPTU1keHdDRzktTHZnMEtreGZvZUZqbG5MYzNHR1dSVHBNZDUtZG1MVDFrWldnRDQwT1BVN1d3?oc=5",
+     "time": "2026-12-31T11:01+09:00"
     },
     {
-     "title": "LG전자, 자동차 설계부터 AI 심는다…CES서 '온스파이어' 첫선",
-     "source": "www.ebn.co.kr",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HdXF1eE53UldtTmVLZWs3ZmhaR0pUWloxdEs0QnNfbjkxeEtwekVISm44S2VYSzk0MjV4S1M1bHIwS0gtU2JicG5JWFBWY1N1aUNXVkRoWjFVS2dzZHp1VWRRVzRkV2Ut?oc=5",
-     "time": "2026-12-31T10:15+09:00"
+     "title": "LG전자, 통합 전장 솔루션 ‘온스파이어’ 내달 CES서 공개",
+     "source": "IT비즈뉴스",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ib3J0TEozVmQ3eGtQT1o4dmhQNkJnX2xwcG9fZUNZSFpuQllQZ0Eta1JKRUF5THhuVEpSdVNNd1pMaF9IRFhBV0F0RHc5WVJDVjZwbUJaRVpQRk9ZdUstNjRPbjdZQVBMSDZkUA?oc=5",
+     "time": "2026-12-31T11:00+09:00"
     },
     {
-     "title": "LG전자, AI 차량솔루션 브랜드 ‘LG 온스파이어’ 공개…CES 2027서 선보인다",
-     "source": "투데이e코노믹",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pc3JOQWh0cUEzallvdjY4WnVtVVYyZGNmcDd3V1pXMk9pX2NYQXhJTS1hOWJPd1Awc3V2b3V1NF81bHkxZFhpc05tZjlKQnpDT2cxT3d2U1dCZWQ4V3I3RmR6Ul9IWm8?oc=5",
-     "time": "2026-12-31T10:10+09:00"
+     "title": "LG전자, 고객 맞춤형 AI 통합 전장 솔루션 ‘LG 온스파이어’ CES 2027서 공개",
+     "source": "소비자가 만드는 신문",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lbk9qUDVZaUV2U19BT1pSb0Q5UDU2a2lMNktXMVFtWklPNjVLQTU1Wkk4SDhCclJOQy1VR0wtcEF1UDBWbWhxMTYtWUdQYlNYRzlaY2NvOVJBWTBpdy05ZmVuTm5uak82aUtVajlHWmotMVk?oc=5",
+     "time": "2026-12-31T10:59+09:00"
     }
    ],
    "logo": "data/logos/066570.png"
@@ -4544,6 +4538,18 @@
    "stats": null,
    "news": [
     {
+     "title": "현대오토에버, 대표이사 류석문에서 김정원으로 변경… 류석문 사임에 따른 인사",
+     "source": "파이낸스투데이",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SZjZnTTI4cnVRNkN6RkR6NF8tdDZEdFFHTWNzanBMbF91eU1PaVJ3WkxwemFkdzdvU1dhRXhaNHZXR2ZPQnRfOTQxTm5oenNpUmE1RHhWeUFvU3owSVBFSXlzeUJtZkVyNXVfMg?oc=5",
+     "time": "2026-12-31T10:52+09:00"
+    },
+    {
+     "title": "현대오토에버 ‘ISO 45001’ 인증 취득으로 ‘안전보건경영’ 강화",
+     "source": "다나와 자동차",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxYmhGT0xQR2xOM0VlMlE5NXk3anh6c1FZbWZZQUt2dXpieVp5XzBJX3F0b1p4Mk1jcDVobFNxYjZ1enIyc1BLU3VVRVFEYks5NG9LYXlELU9HOE0xckE?oc=5",
+     "time": "2026-12-30T18:47+09:00"
+    },
+    {
      "title": "현대오토에버 주가 3,000원 하락 후 장마감",
      "source": "아시아뉴스통신",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LYVA0OWJWS2YxT2JRc3JnM3piaG5wc3NZdmZpbmZEWVhiZ0dVajRFNDRIaHVseC0xWnpzcGNaa0FfRUxBQkk5M2tXV0dvUDJYNWxfbTdld0FUb0dxLUVlUlM4MlhGR2lQT19mMkpvd2ZyVk5U?oc=5",
@@ -4578,18 +4584,6 @@
      "source": "파이낸스투데이",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rMEJEVjhEOG1VdnVLVXQ2ZUI0Ym1ISFBQeUF0cDJtR1ZTOERvVy1UQkJuMFNxaVZEQ2ZrbE0yRjhhUy1UQWRzSHhOVFZLTnhDV1RzRWpUT3VqWDFmWGtHZEpyXzJ5d0gxUHhLOA?oc=5",
      "time": "2026-12-30T11:15+09:00"
-    },
-    {
-     "title": "[데스크시각] 정의선의 인사, 그 너머의 지분",
-     "source": "블로터",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0VTU0SElhbUxzdGVBVy1LcFl1dXdReGUzYm9pelBBS0QtTFBsenc3bUZjU0ZHdzg1UmZjMW5ZWWtwUEIwenB2S2NoUElCM2U1RmZHUEczTkdwZnRJaUVnUVZsUENIakdC0gFsQVVfeXFMTnJpNmQwNzRwU2MwdnBlbzdQeXZ6NVp5RG5Lc2VnTlFaVUh4bW1ZeVVBNFBLLWwwTWhxSU1wbTgteWVWdVE0WVB6dE0xZU4welRXM3lZTWFNSzNTaUpwTjh5dU53Q2FLdU10bHpR?oc=5",
-     "time": "2026-12-30T06:30+09:00"
-    },
-    {
-     "title": "해킹 공포에 뒤집힌 IT 시총…삼성·LG·현대 IT서비스 3사, 네카오 추월",
-     "source": "전자신문",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBWeFB1Tm5NSEwxd19RMUlJUTEyUkp0b2RQUGhNa1kwa1pkSjc3OFpMNXlZeXpHckE5N0luQ014TmFLcEIyZFR1dExUbV8tZw?oc=5",
-     "time": "2026-12-29T17:00+09:00"
     }
    ],
    "logo": "data/logos/307950.png"
@@ -4606,10 +4600,34 @@
    "stats": null,
    "news": [
     {
+     "title": "고객에게 필요한 차량 운영 서비스를 기획하다, 기아 PBV솔루션 직무 | TEAM HMG | 영상미디어 | 현대자동차그룹",
+     "source": "Hyundai Motor Group",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMElDeEI4em9NSXJKc0hFRGRMUm9rbXVMd2YzenJxMzJCZ2haX0N5NXduYnRkN2k0ai1vcXg3NmdSNVNPNHZlQTRJQWhOdmlrZVd3dTJmNnRUWXphNXUxRGN5ZzFDQnJ5U3diSlFtWGUyZlVBT1ZXM3ZpX0NqUGc1TEF3RU82Tk1SVlBNZTRPLVpOQ1hCUkE?oc=5",
+     "time": "2026-12-31T10:54+09:00"
+    },
+    {
+     "title": "리그 오브 레전드 챔피언스 코리아, 디플러스 기아 슬롯 매각",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mZy1nVjZhSFFzREZfemc0LXlpYXFkOVZKSnlaenFBc1dzYTh6M3EwYjAzemVEdlJBOVFTaGVzVXZlUFBsemNZRWxLWQ?oc=5",
+     "time": "2026-12-31T10:51+09:00"
+    },
+    {
+     "title": "기아, 멕시코서 3년 연속 '모범 고용기업' 선정…윤리·안전·복지 경영 성과 인정",
+     "source": "더구루",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCaVdDM0RCVmd6UzNnb05kLTljc01hdUdJS0RHRnRVUDIwVlktaFRvVzlDMnVnbEIwM25oTUN1SkNJQmp0ZEdpZUhMRjM1ZjlRZnVZWlRBOUViWEh1bjdiZE1ZOA?oc=5",
+     "time": "2026-12-31T10:36+09:00"
+    },
+    {
      "title": "기아 미국에서 텔루라이드·쏘울 계기판 결함으로 9만2940대 리콜",
      "source": "Howl.Link",
      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBfekhBRl9jelZHSlhTVG5ETXAxYU9TeUlQVGw0dGFZMmdlSi15OE4xTVZVZXFLY3FodU5N?oc=5",
      "time": "2026-12-31T10:24+09:00"
+    },
+    {
+     "title": "전남대, 미래모빌리티 산학협력 확대... 청년성장사업 2년 연속 최우수",
+     "source": "뉴스워커",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10ckxaRVhmeWpVem1PUEk0TnBFNGNtYVVwbHZIRWxET1FRUWQwNlZwc2ZxMjVnajBSMkxjaWo3dUZlSy1SNXFCUjh2alVuZ2Y0My1BM0oyb1AxZ05hckswRnpqd1JwMnN5MjJsbFFtSE3SAXRBVV95cUxNbklXVlN2bENoV3h6QkZ2NnYydFVyOFlfMDBxcWdtWGdiRFVTMkJmTXZ4V1VYOGw4amJCYTVoQ3VqRlVyUmJkZjAwQ3lNZm1lWWc5eU45aUZlbFBjc1FMVEpqWnhzMlE0Qy1fNnF0em1lcW5FNQ?oc=5",
+     "time": "2026-12-31T10:05+09:00"
     },
     {
      "title": "[이슈&논란] 속도계·공기압 경고등 간헐 먹통…기아, 美서 텔루라이드·쏘울 9만2940대 '리콜'",
@@ -4628,30 +4646,6 @@
      "source": "울산종합일보",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yNWVHZVBWbDdnMTcxUXQ3d2YzVWR3NUEwbnlGY2hoYUI3RUROaHNqTVFZOVJIM3BXX014WEFPSkRJcWNTbjE0dUF5bkJ3cldMcWVOVVNycm9oVlNNM2VZald4ZC1peGpXdEdKZS1n?oc=5",
      "time": "2026-12-31T09:05+09:00"
-    },
-    {
-     "title": "기아 텔루라이드·쏘울 미국서 또 9만대 리콜…3년 전에도 계기판 결함 리콜",
-     "source": "녹색경제신문",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iaXlhSHVGV3Nkd1EzR2dqWXIyMlBMbUpEdkNUUUtIWmVGWW1VMVRrMi1FaURDXzNlMXBLS3NwMlZqVjRodUtJRTdJU0NFSFl1VVR4UTQwQ0F1cnN0RkpmNERwbTRyLUVn?oc=5",
-     "time": "2026-12-31T08:35+09:00"
-    },
-    {
-     "title": "'롤드컵 우승팀' 디플러스 기아 자체 매각 무산…LCK가 새 주인 찾는다",
-     "source": "파이낸셜포스트",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lMFFRaXpDRGJZb3JMelM1d1E5R3JpV1p4b184dGdIV3l2Tm1sa1J0VkRkS0p1UUkzQlFqZGdHZmxmSE5DLU9CZmlXUUFRcG1pQTlvaGw2ME41ZEhKeVUwSDJIWTlKdXY2TUJ0REhUZm01cF8z?oc=5",
-     "time": "2026-12-31T08:26+09:00"
-    },
-    {
-     "title": "중국산 계기판 결함 기아 텔루라이드·쏘울 美서 9만3천대 리콜",
-     "source": "엠투데이",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xLTNzN1RyZHNqQmNiUVZKYlV2b1Fsb3EtQzd2eWY3anRTTERlTG9DajlsNlpRUDZWOFZpM09ILWZDdHZhM2dlcmw4VnloY0tBcUhzLVljRlpFNlBIWjRsb3J3S0FsUTJzdk41SS0xZw?oc=5",
-     "time": "2026-12-31T08:22+09:00"
-    },
-    {
-     "title": "SK온 서산공장 증설 또 연기…현대차·기아 전기차 생산 늘었는데 왜?",
-     "source": "뉴스1",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMOVJDZF81ZEVEMlp1ZlRFdExhYnZ5VDJva3c5ZHJxb0lXUVdJOC1YM1p1b1Mwck5sMTF2WGt6dXZYQVV3cXZ1YkpBSE5WOGkzelpnVDJRYnktLTJxek9sdlBtYXY?oc=5",
-     "time": "2026-12-31T07:00+09:00"
     }
    ],
    "logo": "data/logos/000270.png"
@@ -4667,6 +4661,18 @@
    "marcap": 41542020562500.0,
    "stats": null,
    "news": [
+    {
+     "title": "3연승 가스공사, 내친김에 5연승 한 번 더?",
+     "source": "매일신문",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqbVVEaU03RE9zdkxoVndpdmZvWFdQY1QwOGZsTjJXRkRRUXhuV3JPMG9LVHhUNmhuRnlCOE11emVYcHdtUVpFV3dsb2poWm1DRkxFeWxBd2xtbnVFWVpoLTFR?oc=5",
+     "time": "2026-12-31T10:59+09:00"
+    },
+    {
+     "title": "현대모비스, 46만 원대 거래 중… 주주총회 소집 공고 발표",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxLXN0aEs4TUJ6WmJKSlB5cGZ3WWxKVnk4SXlCdjc4NWZrZTA5U1ZoTGY0TjFSVERrSjc3UGdGM0R6Ty1jWmpEeEhqMA?oc=5",
+     "time": "2026-12-31T10:29+09:00"
+    },
     {
      "title": "[농구] 한국가스공사, 현대모비스 꺾고 3연승… 이주영·라건아 44점",
      "source": "천지일보",
@@ -4702,18 +4708,6 @@
      "source": "데일리스포츠한국",
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVTUtsU1BQZ3NpNmxHNUxIeVk0U2MwaWthQU56eHlVcThULWNTb2d3MjZBakFFRHZCdWZJeFFDVVhFUDhYa3d3QTNVTnhhNGg5X2xSVDVZb1FVOEhOaTEyWHcxSDZVNUxud0xiUFRTVHcwVU1lZTNRUFhFMNIBf0FVX3lxTE5FZVJ4LTFZb21QaWR0VmlOalhQaVVKY0J1N2Vwd3h6cUtrOW12Tk0xVk5TZmQ1MHRxbWg0ZkdVMWY3TjBrLVk3REtkOVhHbHo1dDBmTGttaTJqYjhSX25TUENTQWlSR3JPNEt2OVN2TWtOUFBnVjdiRnpEM1VicHM?oc=5",
      "time": "2026-12-31T01:14+09:00"
-    },
-    {
-     "title": "‘승승승’ 한국가스공사, 현대모비스 89-81 격파... 2위 삼성 턱밑 추격",
-     "source": "STN SPORTS",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKdG1DNUNIcXdBNlZyVE9mdDkxUlExcTZUZXBqQjA2a3dXYUdtdzJ0ZDMzZXUxVEtJMXdQNjMyd1hBenh3elhCd2lKMmxyUFF3dmtGcmlVekJrcnNaSVZaTU4wNUxOa200bGFGOTE4MA?oc=5",
-     "time": "2026-12-31T00:56+09:00"
-    },
-    {
-     "title": "어린이 교통사고 줄이는 ‘투명 우산’… 해외 15國으로 확대",
-     "source": "조선일보",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTW15NDRhdjBLR09QM3hQNUZWQVVsUXJscV9OMUltdmFtV21ZTXZVemJKby1yMzcycjlhZE1hMy1Ndks1aVoyOG5rcnBGcENqYXFxVVUxWHE2ZXNLbVB6aEVLNWlqb2d6Z2dZLXo5X2M3aEtycmhDU3RZOTFjTWQ2VzRhRGhPNHI2eVBPaUJn?oc=5",
-     "time": "2026-12-31T00:30+09:00"
     }
    ],
    "logo": "data/logos/012330.png"
@@ -4772,10 +4766,10 @@
      "time": "2026-12-30T19:36+09:00"
     },
     {
-     "title": "[인사] HL그룹, 2026년 정기 임원 인사 단행",
-     "source": "마일드경제",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xUkpwNE1DbnJFMXpoUVY0eXlVRTVZaVpNeFRJZDhld1Qwa0ZaaVhUUkxhaDA1dnlDS1ZGaXl5bFRnVTJ3RTBIUFFJOWppc2JsWDh2QkI2Y3UzWVhCbU5iSmJiUDNnczE5VVZN?oc=5",
-     "time": "2026-12-30T17:55+09:00"
+     "title": "HL그룹, 전무 승진 3.5배 늘렸다 … 정몽원 회장 두 딸도 ‘최연소’ 전무로",
+     "source": "뉴데일리 경제",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1hYlJ5N1JrelkybTJFdDNFd2gtYlU5dkFrYWZvYVJBbXVMdGw5VTNoSXZzSDd4UHc5VjdkZDZrZXF0dzdSMERSRnkxM3pub0Q2dzBZUnVGVVVzbDY0WHBuSmRGc255VTVXZGdFOFZNVG9PYVNCV0pyMTRWVdIBgAFBVV95cUxNWDFycDR0QlZoOUd5cnpsdGcwZ3Nydnc4VUY0MlZuRWdQMmVYbFlzdlJRS05UTDA0TkUwYi0wZ0h0ZWRMcEMzRi1MNnFvVWxZTEEwSHZKbHVaSU5TUDJPVWZMT3YwVGxyQ3pSZnlia25Zejg2YUxiNU90NzduSUVibw?oc=5",
+     "time": "2026-12-30T19:04+09:00"
     }
    ],
    "logo": null
@@ -4848,6 +4842,18 @@
    "stats": null,
    "news": [
     {
+     "title": "이관중 서울대 교수, 한국항공우주학회 제40대 회장 취임",
+     "source": "아시아경제",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OUUlDa3oxam9uRTl1S2Q0V2QzOE9CRTNLTEQwenFLOHBSYW1vT3JEMTFHTkVFVUtNUEY5TjU4eWozU0lYeFpPV25LZDVncEJOU1RLdHJSanlSelgzUElHTw?oc=5",
+     "time": "2026-12-31T11:09+09:00"
+    },
+    {
+     "title": "한국항공우주학회 신임 회장에 이관중 서울대 교수",
+     "source": "Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRHZUWDhZeVlOMDFlS2tRNGtHR1BHWUEwanNneE1mSFhTb2VrUzFSYUFpM2dsNll3aF9GR0FiTVpJNF9nS1ZOcldsc001aFk4ZWNvTVFqUW0zQjI1Qnd5a1lyTGJRZU5rNkhMSWFvZkVOVkFkOUZfNHVWM1JjOHNZTW5XRWtxY1llUmJZSdIBoAFBVV95cUxQTVozUzhUcm1PZzV6cWszZHZOZjc4c1c3eENHblZyRXVMdjBuQV9FdlRWTEQtYzFKcGw5ZVNtcXFLdWcwRXVQYUJ1OEdXUk9SMzZKUUE2ZGtKVHVLa0JzM2swdVRVR0NIMGY5SmxVb2Z0SzhmRGtIQ0ozNGJqLWRJSlVITkt4d09Od240R2E5Z0hrRXRaLVNpaXFCYXVrQ0xO?oc=5",
+     "time": "2026-12-31T10:57+09:00"
+    },
+    {
      "title": "한국항공우주 주가 2,200원 하락 후 마감",
      "source": "아시아뉴스통신",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ta3VfQUVMbkVYWW5INmFmNU1kVkl0dmhhdERPNmEzYXd0OEs1SmJPM1daVDZRby1uUEVJRU00X2lXZGliWEU4NHc0RS15WVdzZG5kbzRVOTlEcldocFV5TElEbUphTXNRQ19UXzZFUGJ4ZE9z?oc=5",
@@ -4882,18 +4888,6 @@
      "source": "DongA Science",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zNG9Nd3VrbGVvX3N4Z2s0bWQwQkVyZlhlWHduN05GZ1lvMm1ONFl5enBCbE1rRWp4SGxpa0Y2c3REVDE0SW52bDRzRW94MUItb3FXRg?oc=5",
      "time": "2026-12-29T17:04+09:00"
-    },
-    {
-     "title": "한국항공우주 11만3,500원…보잉 구조물 공급계약 정정",
-     "source": "잡포스트",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wSnZHZ3ptcGZxWmpnUEdJVlVlbmpCVHh1QzRqaU9raW9xMUtYbTZpZi1tZ0gxdDJqVHotX3BSWUcyWXcwaDF5dzgwc19xXy1qMVNVUE56Q0x6V2RYTXY0cW03TzZVN09qYmJKazhR0gFyQVVfeXFMTS1LMHpNLUNuU2xreTVsdnNUSXFkTTdlWjhxbkxQUWQwWUhlTS1ORWphaVpWdW4tVmtrUU5xQTlvZGJaWHl2WHU5bWhHOUdON1pGbXN3blluYXpuVGhaODR5TF83ZmgwQm1kUGdRNTljelJR?oc=5",
-     "time": "2026-12-29T16:25+09:00"
-    },
-    {
-     "title": "‘지구바라기’ 천리안위성 2기, 서로를 포착한 순간",
-     "source": "한겨레",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBILTVjTExBZnREZDBuaGU3M1VienNCemxDOVNWVTlIc282SG5keXRxWnRSYno4OVZkcVB3eHEzMXNHd2pFZzRDQ1J0eWJiWFpGcFZQWmtsN3hLeXVTSExxUUMzaXZzeE40WW40RWxYTy1DQQ?oc=5",
-     "time": "2026-12-29T14:28+09:00"
     }
    ],
    "logo": "data/logos/047810.png"
@@ -4908,56 +4902,7 @@
    "about": "천궁 등 정밀유도무기를 만드는 방산 회사(옛 LIG넥스원).",
    "marcap": 10010000000000.0,
    "stats": null,
-   "news": [
-    {
-     "title": "LIG D&A, KF-21 탑재 '한국판 미티어' 개발 맡는다…1163억 계약",
-     "source": "데일리안",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdmlTcGdXY1NoTVBISDBFQjFjOUpKLXR6bUlyZXFNOWphYnktUE1QeXhjajJScnRYXzRtTENBMWVVbjlZNVZVSFdQRzNONW9JckY4aUZIUEZYM0J6enBhdHlYRkh4eXg3WjFCazFhVlVaY0hIbml3SG9FY2FKVHRhTEJYb2xkUGw1eU44UEJuWE10QlJId0tkYg?oc=5",
-     "time": "2026-12-31T09:31+09:00"
-    },
-    {
-     "title": "[주간 거래소 외국인] AI 열풍에 전력기기까지…효성중공업·HD현대일렉트릭 거센 러브콜",
-     "source": "핀포인트뉴스",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wSDRJMGQ5eVRpNnJYeFFHM29HUHR5emJORjE2Z0YzQ1dIcXBRanB6aVVJbUZNQ04wclRxeHlKMHVpUFcxTm5fbHZOakdrOGtiTkJWRFB1SW45Qlpwa0FaOHZENk8yTHhzZ0hEMVppZWdRY2M?oc=5",
-     "time": "2026-12-31T05:10+09:00"
-    },
-    {
-     "title": "KF-21 장거리 공대공유도탄, LIG D&A가 1163억 원에 개발",
-     "source": "데일리방산",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56aHlqWmg1N3F4Ukg2bFFnZmh2Y3psczRfN3JqR0kwYXlCUXJSU2tPcW5hanVodWNpR2tqTzB4OGxPOW5JVUROWi1jbUhpSzZaSUwwX21lQXd3Y3hURGlXYV82RzJyREdDYjl6OTFUTks?oc=5",
-     "time": "2026-12-30T18:27+09:00"
-    },
-    {
-     "title": "LIG D&A, 장거리 공대공 유도탄 완성품 개발 계약... 1163억원 규모",
-     "source": "Chosunbiz",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTVVSS1VFYXVDRGZxdDU5ck9yZDVId0NDbVIwVHk0VF80Ym9iWHI3Zlh3WV95N0xWcG0wbGVUWnFJSGQ5aUF2MkRyS29zbWlMY2MwTzFyUU1adTFyaE5lRUNDNWEwWHMtVWJBWVhUaWR5ZXc4czNHWnY5YW53VU1yV09GS1TSAZgBQVVfeXFMTjdvM2pPcFJ6cmU5dGdFYnRwTk0wM1RsQUQ4VHZIN3NHWjBVUHptbmdtVVk1eE1SV0s0a2RfME9QNWw0OUVVM3NzNGUwcld6UnVQRW8teGh0MDRUbGk5WDh2VUIzam5LbDJFMlgxQ2laZ3E3aVdnV0JKYmNWTW5kYWdlVHN3ZnFCbERjeDBVanM4X1gzR2Q4bUs?oc=5",
-     "time": "2026-12-30T16:28+09:00"
-    },
-    {
-     "title": "KF-21 ‘한국판 미티어’ 개발 본격화…LIG D&A, 1163억 본계약",
-     "source": "매일경제",
-     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Ca2dpcXdYd0R0UUU3Y3BfOGFpY2hINXFVVFBSc3VZY1R0RzR6QWRsckQtWFE0cnNRc3BsQjh1N0QtTUpZWHc?oc=5",
-     "time": "2026-12-30T16:09+09:00"
-    },
-    {
-     "title": "LIG D&A, KF-21 장거리공대공유도탄 개발 수주…1163억원 규모",
-     "source": "서울경제",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aQkJuQURPSVkzYU5fU2JuUVJZVnNFNl9VRXBMUWI3LVRZZWFTNEJ6WVhOdVdrc1h2Q01oWF9kU29rdHlFNE9ZOFVMbnc4NDJ6UnfSAVNBVV95cUxNRll2OVZramJDX1IwOG1DZU5mZ1RkcjJTMWJoX2V2X09FQi15NnhvVjVXVzRIQlgzNjhjVDVNekFuNlBESHBOb2N3ZlEyZkczVHlrVQ?oc=5",
-     "time": "2026-12-30T15:58+09:00"
-    },
-    {
-     "title": "LIG D&A, 1163억 규모 'KF-21 탑재' 장거리 공대공미사일 개발 수주",
-     "source": "뉴시스",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41RUlxLVhmS2RHU29hVksxSmRkVV92WF8yZUlaUWVKQXhZQ1RsVlhhX1BOeGMwalVYaTBZNVVCbXFmekk4azd5SGZzWHdrVUEwUURPV2ZYR3c1MFotS0lXZtIBeEFVX3lxTE9wUXdRYTd5bVQ3Wk9NZ0N1Y2VjNE1HeFhMVDVkX1k5Y2hFTmZVMG9HM045dGpOY3habTlmNmxvaUdfVlhET3Qtd25NZlM2V2UwMU9IeFVqQWRNWmxCMDN5cVZHVnJsWF9BN2wyZDlXQWtCOVZyRFJGMg?oc=5",
-     "time": "2026-12-30T15:41+09:00"
-    },
-    {
-     "title": "LIG디펜스앤에어로스페이스 45만8,500원…0.66% 올라",
-     "source": "잡포스트",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vVjNYaWVWSV91RmtkUmVYZG96YWF2VkZfSTRtMmFTa0owcTdRS0dHbDhUV3dYMXJPTjJ4S2psUnpZaUJXamZjNVVyNjhuNWxPdUFtNlFhNlh6SWw2QjZlQ3JPTGd4X1IzaEgtX19n0gFyQVVfeXFMUEtROVZLR3ZjSVdjQ2Y2V2lINEd2ZXFETExlbWRsVG1hdzhZMHlsZUgwWE9LZmJIN3M2bDBfa1VFZ29odDJTUE13ZFVuajREZXpCaTd2cml6ZS04bFlyWkN2bTBCZ0tfcjhmWDlmdm90akJR?oc=5",
-     "time": "2026-12-30T14:58+09:00"
-    }
-   ],
+   "news": [],
    "logo": "data/logos/079550.png"
   },
   {
@@ -4970,56 +4915,7 @@
    "about": "K2 전차와 철도차량을 만드는 회사. 폴란드 전차 수출로 방산 대표주가 됐다.",
    "marcap": 8087443911300.0,
    "stats": null,
-   "news": [
-    {
-     "title": "軍, 다족보행로봇 전력화 추진..현대로템·LIG D&A 무인체계 사업 확대 모색",
-     "source": "한국정경신문",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QU0p2Q21DdXh0MjdTR3EweGlIZ2k4RTRkUzctc0ZrZGNiLVQ0QnFYSWZIWkFoVXNzWFBKX0hmbmw1WTZSZVpLeXZpZUJ0TkZsNkE?oc=5",
-     "time": "2026-12-31T08:53+09:00"
-    },
-    {
-     "title": "현대로템 조직개편으로 본 의사결정 속도",
-     "source": "코리아비즈니스리뷰",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTG9ZMHJVdmNKX3EwUmpLQWtIbWJnZUt6aUNFVmNtbUx2YktKSkQtRzVFdHIwNmt1UnU1X09jVWZkMUh1N01rUkhwTlpGNjhGdkFGNmxndnh5Umt5cE9CWlNITldXSWpteDBzdjFpaG1NdDduWmR5Y1ROU28xcFluYkVVcGFYYWhiQ2lHTWZBbXZ1UWN1emZF?oc=5",
-     "time": "2026-12-31T07:28+09:00"
-    },
-    {
-     "title": "현대로템, 해병대용 K2 전차 수주…2030년까지 3729억원 규모 공급",
-     "source": "국제뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaSkxzYzdzdV9uXzhodHJiZGRENnNvSVAyNGl1d3B1VlhaRlA2ZjBWTGhJRE83QUc2VFVHVXRvUXdOMGpDVUJpVG8tdVh2QVI5RzBzbURHNGpJdFl2cHppQ1I4SzRDalgxOVpRcDJR?oc=5",
-     "time": "2026-12-31T00:41+09:00"
-    },
-    {
-     "title": "현대로템, 계열사 현대차증권서 300억원 규모 MMT 매수",
-     "source": "디지털투데이",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aWTgtMWZBUzlqdDhYVlVESVJZcEpFQWROZ0NwV0trMFlGSkpzOEcwZnN2ZERUQXcySjN2SlhzQkh5bVNCWUhLU21Gam5iaE50ZHVXbnFwN2M4ZDF5R2ZjRG9xbURFQ2MyRm1RUmRCMVpJNVFCNDlnajdqVQ?oc=5",
-     "time": "2026-12-30T15:23+09:00"
-    },
-    {
-     "title": "현대로템, 해병대용 K2전차 양산 계약 체결…2030년까지 전력화",
-     "source": "키즈맘",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuOTFfc2p6dll2TE9sMFNDalZkaWxaOHhnLWZMeEVfRjREblQ1WjNSYktOYkpsS19xcUQzejNud3Q0UHR5UWJUTVhUZnRGdFlUclA3OEVfNldXNUFVYndOUGpZR3RhMzV1?oc=5",
-     "time": "2026-12-30T11:37+09:00"
-    },
-    {
-     "title": "현대로템, 해병대 첫 K2 전차 공급···3729억 원 규모 양산 계약 체결",
-     "source": "주간현대",
-     "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1uWmkxWGs1ZVpXUFdHeHBYWjIxVndlTkQtMkV0dVlYaWlqcUR4ckdKbkRWQ2pJR29sc1FfUU5ocGExSE0?oc=5",
-     "time": "2026-12-30T11:21+09:00"
-    },
-    {
-     "title": "230조 철도망 확충에 KTX 세대교체까지…현대로템·일진전기 수혜 기대",
-     "source": "녹색경제신문",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KX2JnTVZaV2hFWmtzM0tWOE5TQUhVcktDRVRTNlh1VjNNbG91S2pMQ2xDcEVueFpLa3Ffc05HdGFvNlM3emo3dnNXTGpULWY1bHlYQ2pUbHBrN3ZjeGFpTzY5SGc3d2JE?oc=5",
-     "time": "2026-12-30T08:31+09:00"
-    },
-    {
-     "title": "슬로바키아 “레오파르트 2A8보다 최소 30% 싸야”…현대로템 K2 다시 검토",
-     "source": "글로벌이코노믹",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTnV0ZEp3NE1lV1p5Z3lJR2F1bktKczdlWkxoc1BQRkZsYVE1RWgtUFpFQXNucm4zaUwzMUplamZ3OVp2TnFZeldjNlVEWFhiNk9PUDVmTE9GT3ZhV2c1RVZILUJodUhGaGhWc1JOYVdDekxETkV5MVRiUGxoODhrbjNkVlFsUQ?oc=5",
-     "time": "2026-12-30T04:15+09:00"
-    }
-   ],
+   "news": [],
    "logo": "data/logos/064350.png"
   },
   {
@@ -5038,6 +4934,12 @@
      "source": "핀포인트뉴스",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zdzhhZ2dSbVVuaVVxSWtHTTJZS3NvSHRBVk5aMWxsM0NzTWFUYjNFOXJiVUlScWlRSVRYMW5PVUZQaVlsZzNKazVET0taQ1VWRHRXMjhZTVdKTzR6c1pkMm92WmowVDlDMEI5aWZ5S1lGWHM?oc=5",
      "time": "2026-12-31T10:31+09:00"
+    },
+    {
+     "title": "[특징주] 한화시스템 장중 2%대 상승 8만1100원 기록",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8wRDBOUVBlTHZIUWtCYWxJUXRMS0t2VEktQllONHdmQjBQdkgwT2tSUDA0cjFWbXg2NWVYbzg4OTNEXzBBdzJmTTdESQ?oc=5",
+     "time": "2026-12-31T10:28+09:00"
     },
     {
      "title": "[코스피·코스닥, 대우건설 삼성SDI HD현대일렉트릭 포스코퓨처엠 삼성물산 한국가스공사 코오롱글로벌 한화시스템 오브젠등 30일 주요공시]",
@@ -5074,12 +4976,6 @@
      "source": "전국뉴스",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BMG93b050amoxMzVGRDRhOGZ6c0lsNnVGSVdzbzVPek5rWjNOQTBBN0RGM3Q3TlFwcW5EQ2szTjlxX19pLTM3dE5aZEtRNERxbGtKUGI5T09DNDV5Q29ZeHk2M01qM1BoUldiYk5mN2U?oc=5",
      "time": "2026-12-30T17:16+09:00"
-    },
-    {
-     "title": "적자 필리조선소, 한화 '방산 형제' 실적서 빠질 듯…투자 부담은 '희비'",
-     "source": "아주경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XUzJ1VjFpRUx5Zlo1MDRoTmx0c29qUG5oWExudC1fMXJBbnFOUU5pMkZRY21UZG11N2xjODNGc192M2V2c3ViMlZ0WHNFYkV0X1hVRGtieW5UZw?oc=5",
-     "time": "2026-12-30T17:00+09:00"
     }
    ],
    "logo": "data/logos/272210.png"
@@ -5095,6 +4991,12 @@
    "marcap": 29494104225000.0,
    "stats": null,
    "news": [
+    {
+     "title": "HD현중, 연말 성과금 5천억원 지급…직영·협력사 3만7천명 대상",
+     "source": "연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MUnBpZFIxa2FpS0ZUeFFtNkQzdHJ4TnBiaVJhZ2xpWEdWa0FOZGtId1VRRmJDSXVfbTA4dlNNbWlnc0ozT3RJYWo3Y2JrSTJ1czFmc3Y3SFlGRGvSAWBBVV95cUxPTjNnNmM1ZUczRGFPR3ZaeGVtQTh3WEg4OGZNVVMtSXpkb3Y3QzlaT29DbVpDdVdwbUVjTUx4dGxRallsNmNMOWRoWWlXOEF1TmRkTGhsUnpqT0xJOFc4YWw?oc=5",
+     "time": "2026-12-31T11:05+09:00"
+    },
     {
      "title": "HD현대중 노사, AI·로봇 도입 공동 대응…고용안정 특별협약 체결",
      "source": "해사신문",
@@ -5136,12 +5038,6 @@
      "source": "매일노동뉴스",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PWllsb2w1YkU5UEV4YmlvNnB3dTlHSm16ejZEMXNIbExiNS1uNW9obDBCVlk1b3I3eFdFU1BBNmF1VjN5XzVHNkd5SUJySktpWlc3LVI1RFpqMHJndWtqc3E0aVFENThuV2RxOTlMcG4?oc=5",
      "time": "2026-12-31T07:44+09:00"
-    },
-    {
-     "title": "조선주 혼조…한화오션 0.5%대 오르고 HD현대중공업·대한조선 내려",
-     "source": "CBC뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjT3hNWUtaU0w3YjZtRWNqVDhBZFdCRzVNS09WblZtdlZjZXdoY3JrUHNsTXVzMDROLXVfWjdzcjRNOHdvZ090SFl6dkZPSXRNVXdvQUh4TVVNLTN4MTgwcnFSVUJINVNr?oc=5",
-     "time": "2026-12-31T06:40+09:00"
     }
    ],
    "logo": "data/logos/329180.png"
@@ -5220,6 +5116,24 @@
    "stats": null,
    "news": [
     {
+     "title": "한화오션, 12월 31일 휴장…전날 0.57% 상승",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zNGFxZ3hQXzJmVHdTMUl4RWpoak02RG1qRXBCYjdwVUlsa0VtX1ZqaTJuN29ZcFF3VVFGZTR5WDF5bVRkYmNrUmtXOA?oc=5",
+     "time": "2026-12-31T10:56+09:00"
+    },
+    {
+     "title": "해 넘기는 조선업계 원청교섭…성과급 등 여전히 넘지 못한 벽",
+     "source": "더팩트",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuVWp3aXUzRmtCbVVTVURZMl9NVUJkWVBfQnBhQVNwakhCMXF1cV81V09MMS1lU045OTR4S0ZHamkycWk4ZHRWQ2lWc2stNWc2a1VtTXk0SVRwQdIBVEFVX3lxTE5UVlZ0a04tX1pjeHhpMXN3a2lxMDVpZFdlYlR0X1czMDd3cDZGTVh1bUNMR3JWaHdXSm1YMF9yYnlOS0NINFRrOTUxb2JycGg4NUhWTg?oc=5",
+     "time": "2026-12-31T10:44+09:00"
+    },
+    {
+     "title": "[특징주] 한화오션 53,000원에 거래, 관련 공시 및 이슈 동향",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pV1p5SWtOWlZaUERFZ09kSnQyTHZncC04LWtKck5uQXc2QlRDZ3laZG00WmNzaERycTB4T3FMd0hXcUV1bFlIcVVmaw?oc=5",
+     "time": "2026-12-31T10:28+09:00"
+    },
+    {
      "title": "한화오션, 하청노조와 원청교섭 해 넘긴다…교섭 의제 이견 여전",
      "source": "핀포인트뉴스",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zcmQ3aUJoSTBDWW1VeTJwMUtpcjVid1RCRmVaX0dKWmRpQVVFazNvWE5Oei1XWWhrdWVGNktiR2liVXpCYlAtM1VkNTgxZl9lYllVSzREeHBrT3BUMmYxNnVPaFZQOWM2b0VxY05uMWRlUnM?oc=5",
@@ -5238,34 +5152,16 @@
      "time": "2026-12-31T08:00+09:00"
     },
     {
-     "title": "한화오션 맹추격에도…삼성중공업, 수주 2위 탈환 눈앞",
-     "source": "조세일보",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Dc0dvY0t6d2VlUmptUVFsampGTjBfenZvbl9BS3VfRWgxeG9ocEFDcmVQeElNT2Z3WWlwejVGZEItR1JDT3VEZUlKV1VoX2Q2RnlXczduUmZNQ3ctNnQ0?oc=5",
-     "time": "2026-12-31T07:00+09:00"
-    },
-    {
      "title": "폐열로 전력 만들고 적재공간 확보···한화오션 친환경 선박 승부수",
      "source": "뉴스웨이",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BYVNjdUJCUDc4eER3QVRoaF90OF8zRVR2SXVMWWVFQ1V6QnRxa0Y4NmlCdG9scmZPUjU3R0dnYTNMLTJDNHVIRnJkRzFvUzZBTWV4ZmFrR0M0cnpaQ3VUTEUwTExfQWNaVFE?oc=5",
      "time": "2026-12-31T07:00+09:00"
     },
     {
-     "title": "조선주 혼조…한화오션 0.5%대 오르고 HD현대중공업·대한조선 내려",
-     "source": "CBC뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjT3hNWUtaU0w3YjZtRWNqVDhBZFdCRzVNS09WblZtdlZjZXdoY3JrUHNsTXVzMDROLXVfWjdzcjRNOHdvZ090SFl6dkZPSXRNVXdvQUh4TVVNLTN4MTgwcnFSVUJINVNr?oc=5",
-     "time": "2026-12-31T06:40+09:00"
-    },
-    {
-     "title": "방사청, 3600t급 호위함 '전남함' 인도",
-     "source": "디일렉",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yRk9aWjlJX25iZzE1Y1FjUHpkM3VaUmRzTkR0QWNTNTFLVGpUUFE0SUdwbG5udVA2d1pKLWxiY3F2Mm9oQnpxR01OU3VYYlJrbDJRSWg1ZVZCdWFnM3JxTUxpeGIzdw?oc=5",
-     "time": "2026-12-31T06:10+09:00"
-    },
-    {
-     "title": "한화 '희망2027 나눔캠페인' 이웃돕기성금 40억원 기탁",
-     "source": "마일드경제",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kZGhNbGxYY3I4a1ZibEpCcEozMmFCUkJLaGhoQThZRHV4c0JyejBkX20tcVlkLVBrcEJhYlFIMXdsYlFJYmRrQjBMWmhJNW9XVVdZWDl5X2d0QTlpVTRzUFN4RlNnZUVpZGRv?oc=5",
-     "time": "2026-12-30T21:12+09:00"
+     "title": "한화오션 맹추격에도…삼성중공업, 수주 2위 탈환 눈앞",
+     "source": "조세일보",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Dc0dvY0t6d2VlUmptUVFsampGTjBfenZvbl9BS3VfRWgxeG9ocEFDcmVQeElNT2Z3WWlwejVGZEItR1JDT3VEZUlKV1VoX2Q2RnlXczduUmZNQ3ctNnQ0?oc=5",
+     "time": "2026-12-31T07:00+09:00"
     }
    ],
    "logo": null
@@ -5281,6 +5177,18 @@
    "marcap": 13587705934610.0,
    "stats": null,
    "news": [
+    {
+     "title": "싱가포르도 대형 FLNG 시장 진출 … 글로벌 수주 경쟁 격화",
+     "source": "뉴데일리 경제",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nV2dxRWctZUZ4ZHZLNXZyYkVtLXZCQ0xlemRpUU9sV2x5MGg1YWc3ZkVLSlhqcU1sSzNnTl9SeHNyTUh4UldjRWhyemprRWVsQ1hyLTI2TDBqM1dTOEdab1lUc1VVS1JhM3JWa1llcVROVjJ0aTFWMHRSNNIBgAFBVV95cUxQZ0JuR08wNnFXT28yaWFvdTVDYzZoRWt2dFVfXzNIamVNYnp1OWU2WVBSZE9BVHNzemlHR1NaY2lZZnRLUmctTnpEVnJRZjlJUjZhbURBQ1BndF9qUW9qZlZhM2tUcjY3SkNRYjJTOXNDbVFUZWt5Snk1alpQc2VUNw?oc=5",
+     "time": "2026-12-31T10:47+09:00"
+    },
+    {
+     "title": "[특징주] 삼성중공업, 1만 5,910원에 거래되며 소폭 상승",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5BSGRaTUQ2b2xKbllhc2VDNkFqclBIZjlRb2p5WVZlWFhHNVVvcmI1QkUzWWJjOGh2SkF3NUtVTUR0VFNXX2tXRU5mMA?oc=5",
+     "time": "2026-12-31T10:28+09:00"
+    },
     {
      "title": "삼성중공업 30일 0.25% 상승…1만5,910원 마감",
      "source": "재경일보",
@@ -5306,28 +5214,16 @@
      "time": "2026-12-31T07:00+09:00"
     },
     {
+     "title": "LNG선 왕좌 지킨 K조선…2027년 핵심 ‘선가’",
+     "source": "ER 이코노믹리뷰",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YSVE4TlRJeG12QW1BZzFPcGlwcEgtSHM2bW00THB2MlQtZDdtWGZ1bFZGb0p5aFJYODIzbnplTVQ2d2xINkFDYU1BTWg4WjNKZ21aTXRUdDZLbVpzV1dSUXVYV2h4cWdTNzBYNw?oc=5",
+     "time": "2026-12-30T16:51+09:00"
+    },
+    {
      "title": "삼성중공업 주가 40원 상승 후 장마감",
      "source": "아시아뉴스통신",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54TEVZSklDYUNxZHRYNGFVRlF6cWkwbU5kLWFEeXUwS2Z0czlKemFzMTYzeUp4YndfVWhIOGNlT3hIMlphYWw5bTl0Q3FXcUJMbVUycTRnbVlseUtIS2NRaWYzTTRLNi1Cb0dsa2lWa0lqajRY?oc=5",
      "time": "2026-12-30T16:19+09:00"
-    },
-    {
-     "title": "삼성중공업, FLNG 경쟁력 앞세워 성장 가속…내년 영업익 2조 시대 열까",
-     "source": "1코노미뉴스",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fb3BwTGdBckdRVm9BcVZSbV8tRUhkYkZGR29ycExaMHhfaE94bTZBN3lDSDZPbWhieERJa29KNEtQNUtLZmhvaDRtblBza1VzUkJONmMzbGstOEdfMk1FMEwwdUUzSmFkOVJ6dkZRS3k?oc=5",
-     "time": "2026-12-30T14:05+09:00"
-    },
-    {
-     "title": "삼성중공업 주가 하락 중",
-     "source": "아시아뉴스통신",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZZUxSbkJ1SzBFTHA5ZGxfWE9rSDRFRHlWRHAtZ0JOU3pBZFh5eW1nLVJobk43RDRQMWI3TnE5RmdUWjNZRzVxWnRVVE84Y0phaDZlR01TLUFNVWhZelFHbHQzclhpSE94ZW16NmZEQkdpNnVU?oc=5",
-     "time": "2026-12-30T09:38+09:00"
-    },
-    {
-     "title": "호실적에도 주가 쉰 조선 3사···상선 수주 질주한 삼성중공업",
-     "source": "뉴스프리존",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lU1lPc1RVdFRDNzBDU1hRU2JvdDdQeGhRRlRJUzRUTGU0QVdnVXNZTGREaldGeURZTU5sZFRKOUptZ1ZtYkRueXYzUUhKdnIwM3ZUUVBpdnF3SGtid1hPeGxFZkgwbjM3N05lX1g0REdWYzTSAXdBVV95cUxNTkdCb2dtdmNMMTJvdEhBZnNXS2o4YU5jODhoYnpORzI2aVVUUm1mbTJ4M2FaNkxkdkFfWUtxYTF3V25BWkRUTW9nM1V2eTVKWmxzRFpaTVcxZXl1VFhlS2lsUkVnd3VXUE5tYmtDOHNQMGozUFlMRQ?oc=5",
-     "time": "2026-12-30T08:53+09:00"
     }
    ],
    "logo": null
@@ -5343,6 +5239,12 @@
    "marcap": 2528448402600.0,
    "stats": null,
    "news": [
+    {
+     "title": "[인사이트] 韓 엔진업계, 中 조선 증설이 만든 구조적 쇼티지 수혜",
+     "source": "파이낸스스코프",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3UGRvOHM0dnpUMGFlWjZDdVJBTzhzLS1OOTNmU3VjVlJTTFlCTjVGaGYwMlFYeHJ3eXhWeXg5cEtYZGNNT2syV2lMYXZCYkkxN0dsZDVvekhJaUJmMzVRQTZiNlpHbmdHX2c?oc=5",
+     "time": "2026-12-31T11:10+09:00"
+    },
     {
      "title": "[여의도 투자본부 2부] 와이씨 vs 한화엔진 vs 오이솔루션 vs 아크릴, 공략법은?",
      "source": "머니투데이",
@@ -5372,7 +5274,7 @@
     {
      "title": "EU, 체코 원전 지원 승인…두산에너빌리티 반등했지만 시공사 선정 남았다",
      "source": "한국공공정책신문",
-     "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE0ybGpwcEFVN200UlVlSlRUZ3J0TkkxZXJZS2VMUmczY1FaYkItQ1R5WWdzWVFtUkZqdVZJcFNoMXliOU0?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE53ZXc5NGxjY2RsVDkwWTdFWGE1NXQ2dHdrLURmUkVYT3Q2emc0ck5CZUR5Nm1FWXNIRmxIbEZTdkFpbDR3?oc=5",
      "time": "2026-12-31T09:40+09:00"
     },
     {
@@ -5432,22 +5334,34 @@
    "stats": null,
    "news": [
     {
+     "title": "한전, 특허 등록 3년 새 2.5배…전력기술 수출로",
+     "source": "에너지안전신문",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5aXN5WEtqTmdzcUVwRnRQa1RJX24yemtfd0ZGRklSUTZyOGNpcUk1UnQ3WDlISlNCMmdqUGw2LURud3RxeUFRaFNGZVpmNG9rcnVMUmx3Y2s5eVpZU3lyX3VtTlE?oc=5",
+     "time": "2026-12-31T10:56+09:00"
+    },
+    {
+     "title": "한국전력, 공기업 유일 '지식재산 투자 선도기관' 선정",
+     "source": "로이슈",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4ybExRRDUwLUgwSEtrdUJoUFg0UGtQckRwZmxCRFc2RFNvVE9nZ2JNVjhkUGg4VWtLOGV5QUZmTTBvUmpieWVicVZvazUxVUx1NUpNbm81blA4OS1sSUZ3eEUxZjE1V1diclZiLUVYbDVmZTlOQXJuR0Fn?oc=5",
+     "time": "2026-12-31T10:47+09:00"
+    },
+    {
      "title": "한전, 공기업 유일 ‘지식재산 투자 선도기관’…“미래 전력산업 핵심기술 확보 박차”",
      "source": "ER 이코노믹리뷰",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aNHZLNVdTeDZ0NjhVWllCbXU1RkkxaGJtUzZxbEdlUG5vdlY3MFdLOUY3T2llWDl6UXBOb1ptcE9DUXpmT3FPbHd1SW1zeFNwMlFIQjk1a2FzSjFJSzFybFFvc0lMbjZzQlU3aw?oc=5",
      "time": "2026-12-31T10:27+09:00"
     },
     {
+     "title": "한전, 지식재산투자 선도기관으로 뽑혀…특허 6600건 등록",
+     "source": "뉴스락",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBab2gyUUxrT0E0ZTJLbnRZM0J6bk5ObWpmbHFlQmJ6Y0VmdWJ4UFhzUURhUXlhR0ZKbFRqOWJEVE9WNWRBZ2F0Z2pIRzRXaEtqOXEyNjRRRHkyZFpoN2ZLaVpDOFgzd3FnaHpobA?oc=5",
+     "time": "2026-12-31T10:24+09:00"
+    },
+    {
      "title": "한국중부발전, ‘2026년도 커뮤니티솔라 사업’최종 선정",
      "source": "에너지코리아뉴스",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhQVhYam9tQ1Y0TmthN3I5a2IwOE9QMVN0R21GNFE1ZnFDam1VRmpocjV2YmhydzM2cENPZ3g1bHZqc3FscjNMTXFJNUFLek12SlZuaEk3VnlrZktfMmUyRVg2T04zeVFEeWxLRXdPZ08?oc=5",
      "time": "2026-12-31T10:23+09:00"
-    },
-    {
-     "title": "한전, 공기업 유일 '지식재산 투자 선도기관' 선정",
-     "source": "일간투데이",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03VUdvaXY0Y0hXVnViRFh5d0NVZWpuWUpvZjNoRGxBc2thRlJvbDZIU0ZLTEMzTEo5OWNOWWlHb3QzbFlTejVETzVXUnN4MHpWbUxIb3NEWHc0YkU3ZWpMb3ZBZDJjVnNuQkhn?oc=5",
-     "time": "2026-12-31T10:19+09:00"
     },
     {
      "title": "[배구] 한국전력, OK저축은행 제압하고 4연승 질주",
@@ -5462,22 +5376,10 @@
      "time": "2026-12-31T10:13+09:00"
     },
     {
-     "title": "한전, 지속적 연구개발 통한 우수 특허 다수확보…‘지식재산 투자 선도기관’ 영예",
-     "source": "에너지플랫폼뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FR2wxcHJXV2NTb1ZxOUV4UE80UVdyMDVpcHl5T3JYb2JTWWxZOERkUVItX1Vlb1dGQUZKTENGdHF5dTlOd2lScFAxVS1xTWI0SmR4ZWR3X2YxaUlJVlRUelFISFJ2enFGT0RuNjN30gFwQVVfeXFMTVdRUndQUXdyT3Y1dFUyVE5TLTdtQlRFVUtDSGd2WWhzVWNrT0V2ZVhaOFd1aVZqdzU1Yzh0eTI2TXVfelJvcE4xeHFXcUxXcE1Edk0yeU44czhMZER6SDFrSGRDY3R3Z2w3a0dOb3VHVg?oc=5",
-     "time": "2026-12-31T09:08+09:00"
-    },
-    {
-     "title": "IBK기업은행, 정관장 꺾고 2연패 탈출…한국전력은 4연승 선두 수성",
-     "source": "매일일보",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sLUN0T0RWcVhYdVFFX05lTmtaUHpPbkZ5NldZMlFkLUVOWTAySlJka20xaml1cnFpcXE1aUVFZUZHVjlHT01pWFVaYVY0SzljdzU0V2VlUXFoM2hiX1RlX3IxbE4?oc=5",
-     "time": "2026-12-31T08:50+09:00"
-    },
-    {
-     "title": "(2027 신년메시지) 유병언 한국전력기기사업협동조합 이사장 “조합원사 든든한 울타리이자 혁신의 동반자로”",
-     "source": "전기신문",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vdnk4NVFJTFAyLUlRRHpHVWpzMnJZcEp2dkVGcDNVTHVIVXptWXZCQy12d2NrYnJVQVVIby1UMlBDZU93d2RIVEppY3ktVWQ3ajYwVmp3bF82akJpSXZweEN2OGg0dmJfQkUzN9IBcEFVX3lxTE05ZmMxZG40bFF3LTNEQlc5QWtyOXJvRDlDVzc1M3huWGpZUHhJeTk2MVFiRGxGT3VOVXRVWjJzZjBYVkJsVXpwb1A1RFpXNm51SGRuNE9Tem9aWlR0TU1aeHVKT3pobVNGQThObjJjVVc?oc=5",
-     "time": "2026-12-31T08:40+09:00"
+     "title": "한전KDN, 중소기업 6개사에 배전 특허 5건 무상 이전",
+     "source": "일간투데이",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81NjBlQ0g1X3lJUEVhTzd0RmN4SmZnWHRvcVRtV2syVzBldGZfemZMUWV5SUg1Zm91Ukd6aDN5eUREOVppTUhPQkM0UzRveUNtMzhDVU9GLUxQQmp4VmwzZW5RLXJIMnY5cDc0?oc=5",
+     "time": "2026-12-31T10:12+09:00"
     }
    ],
    "logo": "data/logos/015760.png"
@@ -5494,52 +5396,52 @@
    "stats": null,
    "news": [
     {
+     "title": "[위클리오늘] 현대건설 힐스테이트 브랜드 필름 '파라오의 비밀' 공개···장항준 연출·김의성 주연",
+     "source": "위클리오늘",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWb3phVVpSdXlNeVI5LWlOT2xuZWRSNjRiY19DMmtJNHNYbU9PT2RwU3FuMTFDdGNzOVZZbGpwdjZEalRJU1FhdFM1UkNMQWI2b0FvTTBJaW5XS0htUUFTTHhZRk5IWGdxTnk3SEdR?oc=5",
+     "time": "2026-12-31T11:13+09:00"
+    },
+    {
+     "title": "[건설브리핑] BS한양, 96MW급 고흥 BESS 상업운전 돌입 외",
+     "source": "서울파이낸스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsbmNnWUE5RHZ0VnliUHY1dkNnRDI1Z2c3amYtbElseVlhalpqNVAxdGtjR05idkJzS0tvQ2gwSXM3N09lNXZYNU4ybDcxeFpCZWYtSkZDdHFMeWkzNFVFdndJY21rN1NRc1E?oc=5",
+     "time": "2026-12-31T11:00+09:00"
+    },
+    {
+     "title": "현대건설, 2027 안전품질 전략회의 개최",
+     "source": "한국주택경제신문",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlMXFsVVJmUXpuZVByNFZMSjhjZVJhcmMya19tY0liTGtWY2QtbTZDUmQtSXBUSTJkaHJGU3lmeFpCY1RKdng3YU1VSFpYbFZkVzhsTFZQOXNVY04ydTVTY2c5ekdwMG1j?oc=5",
+     "time": "2026-12-31T10:59+09:00"
+    },
+    {
+     "title": "“파라오도 집이 없구나” 짠내 폭발···현대건설, ‘파라오의 비밀’ 필름 공개",
+     "source": "캠페인 인사이트",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ra3dxd0swN2I2UVNwOFh6LXQyT2Nsbm9VbHAtWDBQY0NuaHpwYjdoZW9vNzF4ZDYwd2p1QnBET1diYmRmN3ozUVh4YWZBSUdyTG1vdVdyVGR3NExWSFNWVFZQaFVialhaekYwRkxQbUtmQThR?oc=5",
+     "time": "2026-12-31T10:51+09:00"
+    },
+    {
+     "title": "[굿모닝! 31일 건설업계 소식] BS한양·현대엔지니어링·롯데건설·현대건설·대우건설·포스코이앤씨",
+     "source": "굿모닝경제",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9obmRTUFBuY09YM0g3aDdRNDZYbjJTU3RGZTduRFd4dVlSMUFjUkNPNlRYR21HeTdoOXFvWF9TV2JLQnlyX1VZd0hJY0hiWFhqU3VVdXFIeV9JOTdJTWp5bDFTR2tVdDY2Wm9ZRQ?oc=5",
+     "time": "2026-12-31T10:46+09:00"
+    },
+    {
+     "title": "현대건설, 힐스테이트 신규 브랜드 필름 ‘파라오의 비밀’ 공개",
+     "source": "팝콘뉴스",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45czdpSEJBOFNhVGxZclBpMFo2bzZFSThIRVg3czV1LWFPRGtYWlpISGZuVXo4cmZuQ0JUaFFzZkFhdDlGVl8xcWpxdFZFd29tNElZeDRSX0M2WUoyMzQyOHVsWFFQUEp0OTZab3ltb9IBckFVX3lxTE5BVXR6WEJWOTdaMUZCT1BlbnFFLUdGTVUxZEg1LUFxanJpYV9NUWNLTTZUbUJyWkZiZW1WNUptSWFjTEpFYllkanRjS21JT2VIVERCRXo5LXF0U0R1eUhnc0pFcEM1eFZrWGtEOTZPQi05dw?oc=5",
+     "time": "2026-12-31T10:36+09:00"
+    },
+    {
+     "title": "'파라오도 결국 집이 필요했다'···현대건설 힐스테이트, 20주년 광고에 장항준·김의성 투입",
+     "source": "스마트비즈",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yMExnUi1xdDZYSXdtbWUxZXNaZXVGZElyVm91eFRwcXNaV3UzTWJ3QWl6MUxyMWtkcktsV3NYZEhjR0FieUlfWkp6aUJSdEFlbmowa2pWYUJVdTNzZzJOTVM2bUItQUpXcHpfbA?oc=5",
+     "time": "2026-12-31T10:36+09:00"
+    },
+    {
      "title": "현대건설, 힐스테이트 20주년 브랜드 필름 ‘파라오의 비밀’ 공개",
      "source": "인더뉴스",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FdFpYMldTbDc5TFQxdm1peEM0VkNFeFB0U2x5WTVCREVNQWxndExZVDdGcDFRUkh5eEVLUVJ3czk1WXM2OGFoSm1feVJ4aXlHMlBaa2V0TmFZQlRvdnJ3SGo1RXU?oc=5",
      "time": "2026-12-31T10:29+09:00"
-    },
-    {
-     "title": "올해 정비사업 15개사 수주액 83조 '역대 최대'…현대·삼성이 30조",
-     "source": "뉴시스",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91RTJrNzhGU0I1eG5Lb2Q2UjZyU2dLSTIxb2lYZnBLd3ZmWXZOLTYwclpOZ0Mxa3NkQ1hwcE9UWW5wMnJoUUxLTTlYTVQzcnhTU2xNWnJtdWdYN0NSdWRENNIBeEFVX3lxTFAwVkpVWmFIZXhtdlk5SzNIMEN5R1pWWXVJRmpwQ3Fpbl9HamF5TlZFOEc0QXk5M3o4TVktSmVQSEdnVlFWX3M1NjFHcWViNTNnNmNXTTBsbW5iTHh5d1VqcEZQVXN1THdKbl9IeGJEY1RSQWctVUpsSQ?oc=5",
-     "time": "2026-12-31T10:18+09:00"
-    },
-    {
-     "title": "[연말기획 / K-건설전략③] 호실적에도 대표 바뀐 건설사···조직 안정·사업 쇄신에 방점(끝)",
-     "source": "서울파이낸스",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NWFFkWk9CaU9lXzhqZXlxOU9QVnAwODhOSjFpV05YRWZLcWZNQUhJZEpxT1UtaXRwSHBHd1R1b2djdDJnOWFTYk5sMms0Y1NDQmtIakdLYTlkZTZ3Rkg0SktfUU5KZks0a0E?oc=5",
-     "time": "2026-12-31T10:00+09:00"
-    },
-    {
-     "title": "현대건설, 국내 전 현장 공사 멈추고 안전 점검",
-     "source": "FETV",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRNFZhaWNxQ3FTZmxKX2tudkF3cG5VUUlkSHR3YUZJbGZ4S1NKNno3a0FMNzFYYTlteVhHdXl4UzQ2Z2F1UGYyaGpvemtxRUVnQzhJQ2NLNTFVMm1UV0dsbzdDTlBUang5?oc=5",
-     "time": "2026-12-31T09:54+09:00"
-    },
-    {
-     "title": "‘기록의 여왕’ 황연주 31일 은퇴식",
-     "source": "전국매일신문",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSUzdtQWFPaVJYcldndHJYT0FXRlZsblNLUHg0NldDUnFMTU1Yc25JZkhQU0p5Tk13enZXM0E4SVhxNGtPVXJiSXoybzM4a2hXN1d1dkE3eFpCV0VuOVhyM2g4eHVEWXc2TUM4T3Jn?oc=5",
-     "time": "2026-12-31T09:53+09:00"
-    },
-    {
-     "title": "\"집 찾는 파라오\"…현대건설, 힐스테이트 새 브랜드 필름 선보여",
-     "source": "서울타임즈뉴스",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QdXlsMVpNelBYN3BNc0d2VS02d2hYc3RBWnFXY2NvVmw0djFnZUc3bUhfQTRkT2Zla1Y0bUhPSndpSE1qTlJVRk9IZS1vTk5WdWNrdU5wSk1kUnp1QlNUYnNLTTRfcmxMd0JN?oc=5",
-     "time": "2026-12-31T09:42+09:00"
-    },
-    {
-     "title": "현대건설 힐스테이트, 장항준·김의성 손잡고 이색 브랜드 필름 선보여",
-     "source": "워크투데이",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WNE44RkdJUjR4S1hKWldCZFg5d0ZnZ3NaNVJwRVdmZzNQQkwzLVhtWWNJcHRCUDFqRi1QRFYwQkk4eWVXbmV3dXNXMkJCSEpiemR1RmFSc3hRNW1mU3hZRUlVZ0dmNFB4VmpMTQ?oc=5",
-     "time": "2026-12-31T09:40+09:00"
-    },
-    {
-     "title": "현대건설, 안전·품질 조직 전면 쇄신 나선다",
-     "source": "디스커버리뉴스(DISCOVERYNEWS)",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tSjU1bnMwYWNDT1E0d0xiVU5wRnZfN0RNcl96SWlKSVhwRFVtSVVSZFJHNDZxc2FzZE9RNXRFbkdlWFZ0SEV5M1czRXcwSnZQSWFuaUlIeWI4Yy01YTd3dnExNWt4VUd3RGd6dXhXMVJZQQ?oc=5",
-     "time": "2026-12-31T09:23+09:00"
     }
    ],
    "logo": "data/logos/000720.png"
@@ -5584,12 +5486,6 @@
      "source": "국토매일",
      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU0F4R0h0Znh3RUd2UDFGV2Y5bElTaGM5SC1OQVlqN1pMdThuVWdjeWtIdVdsenNhRkhram0zNkN3ZTFEYjJKNmJuME1RSE1Gcm5paW1aQnBQTEZOd3A4QVJyTjllaVBGd2phSGEyTms5SFRja3lhbkl2VjF4TTBlckpSSE5zVHpFbU8yWXFkVHk4MGdzT3Qxa1pacUJBUy0zcnMxLThGLWxtVHJ6VFd5VFhwMDdjcFVOTk16dUo5dG1qUkRTdmJRd0Iwcw?oc=5",
      "time": "2026-12-28T17:23+09:00"
-    },
-    {
-     "title": "한수원·한전기술 임원 지원했던 양이원영, 환경보전원장 취임",
-     "source": "뉴스1",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52elAzdGdmVWV3REZFMTVvWGlsc0NsSWdOSGNhMzdZdmFYd19iQVM2WTZsaVo5cjNqWnZ2OXpQaFJ3M0xSV2puMS10R0Z4MUg1N1lHRENPOEhhU2s?oc=5",
-     "time": "2026-12-28T11:22+09:00"
     }
    ],
    "logo": "data/logos/052690.png"
@@ -5946,9 +5842,9 @@
     },
     {
      "title": "[여의도 투자본부 2부] 대명에너지 vs 나노신소재 vs SK이터닉스 vs 디티에스, 공략법은?",
-     "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IQVlxLTZmaGJyc3Z3aDIzVkxYS29takZXX2xfcTlRWXpjYVI1NmlEUEJPdUpPU0xIc3cycHlfYnhuZEJjcGZUTlJFakdSWnBtREFpQ2tDZGNlWFZlQnFwSjA0UklKZmJG0gFuQVVfeXFMTktYa3FrdkJoWFJzbml1T0pkc0FLazdBOUlxa3ZNTUNQZlhTMHVGY0JReHNLY0R5YWlVSFhfb0NFVkNKc1VSTVNLZ3JfYzR0R1Q3c0Q3LVM0S2plUks5N2E1UXZzMTJtazVWMEM4UFE?oc=5",
-     "time": "2026-12-30T07:32+09:00"
+     "source": "MTN 머니투데이방송",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CNDR4dXUtVk9lUVlIVVYzQ1ZQNFI5TzdQNk5HTXlEelFycmVTZDZvWkFCLWh2Yld6WkJDTlo3ek1xZHY4SllncklLejNMa2ZzcWdxN2FNaEFheVBJQ25J?oc=5",
+     "time": "2026-12-30T07:28+09:00"
     },
     {
      "title": "한화솔루션 20%대·HD현대에너지솔루션 28%대 상승…신재생에너지 관련주 전반 강세",
@@ -6001,6 +5897,18 @@
    "stats": null,
    "news": [
     {
+     "title": "몸집 키우는 삼성바이오…관건은 수주",
+     "source": "중소기업신문",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQazJoUW1VMVBqZjh1UHVzRkNiYV95OWd4R2VYeGhCMjFvMTcyc2VrcUVRQTFvcjA3TllkeGhvOUx3STk0SGRpaHpKTkxqRW92Ym96NmwyYjh2aE5ub2NyNGFRTDZLVHBycFh0Rg?oc=5",
+     "time": "2026-12-31T11:22+09:00"
+    },
+    {
+     "title": "두 차례 파업에도 임금 인상률 6.2%…삼성바이오 노조가 얻은 것은?",
+     "source": "코메디닷컴",
+     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBLX0lVTGlBRERQakJFOXFtU2IzWVVnUk9scmVIXzgtZ0pSZUp4VEdZeG1VN2ZZUE16U3VFNDRZUzFjQQ?oc=5",
+     "time": "2026-12-31T11:11+09:00"
+    },
+    {
      "title": "[핀포인트 줌인] 빅파마의 단골기업…삼성바이오로직스가 쌓은 신뢰",
      "source": "핀포인트뉴스",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOS2xZRWZudEJiRGY2VjRLVU1rajByS3NXVUUyX1VWZjBNc2gwaUdiX1NGdGlScFpPM2JscFdIdG5rYzdvZkVuc1FmTEpMWlJGVTNfVERLUzJOZ1pTQTZiM1hkRFd2SUJ4dDZaUklTaVh1MDg?oc=5",
@@ -6035,18 +5943,6 @@
      "source": "알파경제",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCS0pVVWxPSmk0V21fMmtOdGdOU0F6Y0NLN0VDUWYwZkcybmZTekFXZGtsT2FMTlp1SnVKR2hCRGhreW55UHp3LTVEbmFPcXRQd25hZFNUMW14UmhsMm52QXhYeFlEVkdHOGg5Y0Fn?oc=5",
      "time": "2026-12-31T08:49+09:00"
-    },
-    {
-     "title": "삼성바이오로직스, 길었던 노사 갈등 끝…임금 6.2%인상 합의 ’가결’ By FinancialPost",
-     "source": "Investing.com 한국어",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94WXNUWEZQbGhhRTF4ZEtrd1dGWUVGS21HVVd2S19veHprLTBDSnpWMEdxeHNNTkRzZ0ZrVjBiaHBMemh5aWJQTF9MOVdnZU9YMXZMRnJhZGR2TEh0d0xqWDd3ZE1IRmZuSEoxa1FlMGI?oc=5",
-     "time": "2026-12-31T08:28+09:00"
-    },
-    {
-     "title": "삼성바이오로직스 노사, ‘갈등의 1년’ 마침표 찍나…노조 80.61% 임단협 찬성",
-     "source": "메디컬투데이",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxVEdvSUxFRkJDdDZXbE1oSmNfaDRPb2l6ekkwRjVJOTRCSlpJWGU3MDh2TjJSMG9yVzZISElYVXpkbzE4TXViRVUyUDRRZTRlOWRqcUVvaDJKb3BnbnJJUndHcDVqOUh6M3NBVQ?oc=5",
-     "time": "2026-12-31T08:03+09:00"
     }
    ],
    "logo": "data/logos/207940.png"
@@ -6087,15 +5983,15 @@
      "time": "2026-12-31T08:37+09:00"
     },
     {
-     "title": "셀트리온이 먼저 손잡았던 美 라니, 中 이노벤트와 ‘먹는 항체’ 계약",
-     "source": "팜이데일리",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zZ25sQWYyYzZCWVVFdmMyME5UY09GVGgzeXEtZFkwSTBFYjgxLTloNGw1ZHlfZ05nVWJBdzdKNlZwQTZqWUE5SlBnU1pkd3ZtR0pwdDcyLTdhS1FzVE1vM09zLUNfWmRBMWliNHln?oc=5",
-     "time": "2026-12-31T07:00+09:00"
-    },
-    {
      "title": "셀트리온 '베그젤마', 젠맙 난소암 ADC 글로벌 3상 약물 등록",
      "source": "메디코파마",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZT3FzQzdxMlA5LWJTRS15VTloQ3RudzZBdm5KRHhHNW1EMFVwLVFpQ21faG9nVFNZSEduM1Nid3VCLUw1NERJbk5ma2NZTEtUc1hOc21hR3k3bnFmeDVuaVFrbGdlcXUxei1FVWNDNGdtUQ?oc=5",
+     "time": "2026-12-31T07:00+09:00"
+    },
+    {
+     "title": "셀트리온이 먼저 손잡았던 美 라니, 中 이노벤트와 ‘먹는 항체’ 계약",
+     "source": "팜이데일리",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zZ25sQWYyYzZCWVVFdmMyME5UY09GVGgzeXEtZFkwSTBFYjgxLTloNGw1ZHlfZ05nVWJBdzdKNlZwQTZqWUE5SlBnU1pkd3ZtR0pwdDcyLTdhS1FzVE1vM09zLUNfWmRBMWliNHln?oc=5",
      "time": "2026-12-31T07:00+09:00"
     },
     {
@@ -6125,6 +6021,30 @@
    "stats": null,
    "news": [
     {
+     "title": "유한양행, AI 신약개발 플랫폼 ‘유니버스’ 내년 상반기 구축",
+     "source": "의학신문",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mcE1sdFUzdzFUX0lhU3NNdk8zS3d5bzFZYnhjVHd4bE5nYlM1VWFKZzhHMDZJaTBwbHp3OVpzekFOYWV3RmJhVUFCcHhFazNTb3Z2Uk01YzBoeVBqOXUxNXBoYkhidGcyc2c?oc=5",
+     "time": "2026-12-31T11:11+09:00"
+    },
+    {
+     "title": "대웅그룹, 부사장 4인 인사...유한양행 임효영 영입",
+     "source": "의협신문",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE15WG5RdFNWWFBoRmdIQXc3d0tOZlB0aXFfZWhhOHFIRHBtTXZlOTJHRGx6ZTlHZXlVSTRuN0ZaTVRCZDV1bkdmc0tWN3M2aEM2OVNzbUgxWl9vcmQzbVpJeUpqOV9sWGtRb1d6cUdWaGRzQQ?oc=5",
+     "time": "2026-12-31T11:00+09:00"
+    },
+    {
+     "title": "유한양행 출신 신약개발 전문가 영입... 대웅, 임원진 재정비",
+     "source": "인사이트",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56emZOSzFjcmdUSTdQbkhMckR3T2RMSFN2OGI0RWxQU0M2ZERXVm5HbWVxNTJrMkFEY0pCUzQ5cjFGZ28wa2c1Rkk1YVdPdw?oc=5",
+     "time": "2026-12-31T10:41+09:00"
+    },
+    {
+     "title": "대웅제약도 R&D 전문가 전진 배치…유한양행 출신 임효영 영입",
+     "source": "코메디닷컴",
+     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE50dG1jOThjMm1HTlVwN1Zydl9lcWUtT2FrOC1wMzIxLWxLOW5LRFJrTWxTZHRZT3RZYl9HQ0ptWDM2dw?oc=5",
+     "time": "2026-12-31T10:13+09:00"
+    },
+    {
      "title": "유한양행, 내년 상반기 AI 신약개발 플랫폼 ‘유니버스’ 구축 목표",
      "source": "서울경제TV",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PMlRlRXpDbThYdkV2Zm5sWVZKclN4Sl9iaEhyY2g0NktRaktGTTdzT2txa3doeW5Od3drWmxvZl9JYUVSblAxMjR6cVUzQXhtWmtjVk1JNlJ6NzU5VzdFMW9fQ1o?oc=5",
@@ -6147,30 +6067,6 @@
      "source": "헤럴드경제",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBZjRpWW53dktBUmRReDA4V2RRb285bktRZnZ0WGpFa3AyVWZTR2FqUTJfeTYtRWJRanpabHhHaTREbDJobm5YSktobHV1TU9QblNNUDFn?oc=5",
      "time": "2026-12-31T09:15+09:00"
-    },
-    {
-     "title": "“후보물질 수천 개 동시 평가”…유한양행, 내년 상반기 AI 신약개발 플랫폼 구축",
-     "source": "더퍼블릭",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0SDFyeWlPdEhPUFIxZmtfcnlocEdiSTlYSzkwSzFzekpjMEdlUmRZUi15NWN2aHJwanp6a3gyc3BJU0lyUV9Mb2JXRVc0dGFPSlN4QzN2b2U1V1g2TWtUN21MZE9NS3FLT3Qw0gFvQVVfeXFMUERLR1pHREJrYTZVNHZVOTl5bFgwMTh4SF91VUFSeDN3emhUcE10Z09zQ2hKd1FzektoQkhIczBWSzREam5oX2tEaHNqc05nTjRDNW0zNW1FcGdLSzdrNkZnMHMzemcxT1BFMTRPaGpj?oc=5",
-     "time": "2026-12-31T09:13+09:00"
-    },
-    {
-     "title": "대웅제약, 유한양행 출신 임효영 영입…부사장급 4명 인사 단행",
-     "source": "뉴스1",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1halItX3F6bkdMMlVnY2NhRjAxRnVCa3BRWUc2bTlYLWZ0dW5sT04zdmtfMjNZRWpNVDNFSnZEVnpudmdJNkpROWtEM2FrUUlfOEhYUVY1OGlrbDh1YmF4Ng?oc=5",
-     "time": "2026-12-31T09:07+09:00"
-    },
-    {
-     "title": "대웅제약 신임 개발본부장에 임효영 전 유한양행 부사장",
-     "source": "연합뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXVmVlVWJ0dFQxdHNJV2F0Mjc5cmRXSFE4cU03RzdqUWVmXzZVTTFJZFp2RmxfUGkwN2RQZzlaNmRkdWtYV1V5dFBJSFFpRG9sSFgyMERQU0l6QjTSAWBBVV95cUxNeFk1RzFPR21VOGIxRmlMYnZZRXRtaVhnU2xwSFM1M3Q5Q1M2dmhDTnROd0JMLS1jbmxaZk1pbHVZTW5KMENncVpfU0VHYmgwdW5LbEhSM3lkSlJjRjFmWUo?oc=5",
-     "time": "2026-12-31T08:43+09:00"
-    },
-    {
-     "title": "유한양행 \"자체 AI 신약 플랫폼 구축…내년 상반기 완료\"",
-     "source": "데일리팜",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41WG51VS1JOHV5X290N29ZbnplZ2JrMF9nUTRqTGNvd2FiWHpRUHVhR1JxNXp1bThNd0xtODlvMlhLLVpOUGl0NUFyYV9ZamdKZkxINmVB?oc=5",
-     "time": "2026-12-31T08:05+09:00"
     }
    ],
    "logo": null
@@ -6186,6 +6082,12 @@
    "marcap": 7134337075000.0,
    "stats": null,
    "news": [
+    {
+     "title": "제약바이오 시총 10조 클럽 ‘2곳→3곳→5곳→4곳’...에이비엘 1년 만에 탈락",
+     "source": "메디팜스투데이",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlTXlZMk00VUNkYmJCSFkybXBuaG5xTzlnYTNuQV96MWNlLXd6V0Z3WmxPbUtxNUZoZkpQdTczdG5FWXRmVmFmc1ZlNW16a2FTSGNqcWRBV0hhbG1UbXJVRk1qUjB3RTJFTXgwTGZhQQ?oc=5",
+     "time": "2026-12-31T10:56+09:00"
+    },
     {
      "title": "韓 제약 톱5, 4곳 추락…셀트리온만 실적 방어",
      "source": "OBC 뉴스",
@@ -6217,12 +6119,6 @@
      "time": "2026-12-30T06:20+09:00"
     },
     {
-     "title": "신약 1.1조 승부수 띄운 이동훈… SK바이오팜 새 성장축 시험대",
-     "source": "아시아투데이",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lRDg1X1FxQ3I0aUxrcG53V0RHOHlKc0ZKLVByRUUxNmF2VUppOGdKbkd6SnZMOEVoc3ZTU2ZoTTFjRXdnOUtudHpYWnFTLXJjVFhCclF1eFFFWVBUYllrMU9XcXFoY3BJQVpmNVJR?oc=5",
-     "time": "2026-12-29T17:37+09:00"
-    },
-    {
      "title": "최태원의 30년 바이오 뚝심, 장녀 최윤정이 AI로 꽃피울까",
      "source": "히트뉴스",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1ZVpWbWZtY2RDc1ZqcVh4bFEzdlkzSzdMQVltbWhJanN0bFJlMWFHb09PY0JLaVhFY3B0MnhvTG53Mk9mMnByNURzaWFIc2V4OENFMXFEd0JMdmNZeG4zMHZJYzNaLUY3Zldn?oc=5",
@@ -6242,6 +6138,12 @@
    "marcap": 13251249786600.0,
    "stats": null,
    "news": [
+    {
+     "title": "제약바이오 시총 10조 클럽 ‘2곳→3곳→5곳→4곳’...에이비엘 1년 만에 탈락",
+     "source": "메디팜스투데이",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlTXlZMk00VUNkYmJCSFkybXBuaG5xTzlnYTNuQV96MWNlLXd6V0Z3WmxPbUtxNUZoZkpQdTczdG5FWXRmVmFmc1ZlNW16a2FTSGNqcWRBV0hhbG1UbXJVRk1qUjB3RTJFTXgwTGZhQQ?oc=5",
+     "time": "2026-12-31T10:56+09:00"
+    },
     {
      "title": "최대 6조원 기술수출에도 주가 45%↓···알테오젠, 새해엔 웃을까",
      "source": "뉴스웨이",
@@ -6283,12 +6185,6 @@
      "source": "아시아뉴스통신",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lT3BxT2xLSGlLZ1BnV0EyUXpjRm9TSzNILVBVMDJCQXlXMEpRY082Q2tqVjdIME5uWl80cThhWDlUb2tHY1hTNWhHdThYNzVjVTdiZmcyYjFCc2N1Q1V1OEF3U1A0Z0o1MWlhc2xGYVhEZmRw?oc=5",
      "time": "2026-12-30T09:27+09:00"
-    },
-    {
-     "title": "체면 구긴 제약바이오 시총 탑5…올해 유일한 승자는 셀트리온",
-     "source": "연합인포맥스",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LOFZEamI3cmlfN19ucy01Ui1VWTctTjFyRENNN2lmNG5xMmszbjAyd0paeEJKRjhHOWdkQk5SajQ0aTJXaGlPcGVHV25YYlNvNENTSkNtc0ZNb0hYTFlOaTlvVlRmVGg0QUVpX0JzdHc?oc=5",
-     "time": "2026-12-30T08:58+09:00"
     }
    ],
    "logo": "data/logos/196170.png"
@@ -6305,16 +6201,22 @@
    "stats": null,
    "news": [
     {
+     "title": "고물가에 금리까지 부담… KB금융·신한지주 눈여겨 봐라",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mNU9jdTQ1aDFXWTJnUFVGQ2VlR2tjaXZReFctaHRuNExxcW12cDBGazlZMmZBNGd3LUJmY091X1d3c0drYTlWbHloVWpEYkhMaUlKOW5PSDVCbjVNWUlpaEQwVlBzMVpvWlN2a2pDeTNyVmc?oc=5",
+     "time": "2026-12-31T11:10+09:00"
+    },
+    {
+     "title": "빗썸, 삼성증권서 KB증권으로 주관사 교체한다…IPO 속도",
+     "source": "인베스트조선",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1R1oyQ0hmajNBM18wSWM1UER4cWdCWDVzY3kteWtNdm1MYUI3c3lHMVdVSnVKTzVnQzhCeHB1aEoyVUtUU2p1ajE5Q2x4bEtGaXNvOHEtLW5rdTlEbGlva0FRcExxQ3hqNXBqTHEtWWRwUQ?oc=5",
+     "time": "2026-12-31T10:51+09:00"
+    },
+    {
      "title": "KB스타뱅킹 월이용자 1395만명…서기원號 '리딩 플랫폼' 전환 과제",
      "source": "한스경제",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xRjFDeGZWbEFJSnNNQWVCVzdBSFlUWGdpRmNpLTlPWjNCaUs4d2RxZ21yUmVfOVd5ZjM4VXBrWThrSTJaRm1sajFIN2xWa20zQU8ybVoyY2dST3NGNzVNbmR0LXBOSzZxazYw0gFvQVVfeXFMTjFxYlJuMjZCWmQtUk5SakVudHdjeEEyYmUxWTVYUDVDRC1yd1ZTclhxRnlLMDVUWFp2TFkxb1gtQS0yQllEeEw1OEhSU1RUVXdhNDNHemc3dVh0cktObzlwU0RZYUU2UUp4bFA0eG8w?oc=5",
      "time": "2026-12-31T10:03+09:00"
-    },
-    {
-     "title": "KB국민카드, ‘KB PRIME 체크카드’ 출시",
-     "source": "라이센스뉴스",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HakRISDg4b3FBNWhpUWZKX1VfNWJ3bzZRaXZSN3JxS3BnTTVTMFRTMlhlZjVsSllPNGs4X0NaQ01QSlppaHJnZmtpbzAtdGVGaFVfUnhNczJHSnZwTjRTb3ZfcDZ3RlBicmdz?oc=5",
-     "time": "2026-12-31T09:11+09:00"
     },
     {
      "title": "4대 금융, 자금 공급 넘어 기업 성장에 힘 싣는다",
@@ -6345,12 +6247,6 @@
      "source": "파이낸셜뉴스",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UWk51VmlwdHd5dXJSUUVpWHR0N1pKS0N6TVE4N2ppSjhtNzBGa1ExNTJqYjA3bGpESGtZd3I0eV90WHlORUtiRWc3R1d1TjdvQUx2OHNkdC1mZw?oc=5",
      "time": "2026-12-30T18:17+09:00"
-    },
-    {
-     "title": "골드만삭스 최선호 종목 KB금융, 외국인 투심 잡을까",
-     "source": "아시아투데이",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FWDZ3bDhia0RKazdXMk1OT3dYeEFHM2NvNFFXM0ZOd0s4YVMxV2lCVmhmanRsTEpZQVFRbWl3dTJUeVJ1TFJqOXZUek51dHZxc2Y5djEyWExpRUNBdFFvbk1LUDMzWXlrVlFOelNB?oc=5",
-     "time": "2026-12-30T17:50+09:00"
     }
    ],
    "logo": "data/logos/105560.png"
@@ -6366,6 +6262,18 @@
    "marcap": 40041864039500.0,
    "stats": null,
    "news": [
+    {
+     "title": "신한금융, 지주·은행에 최고포용금융책임자 지정",
+     "source": "헤럴드경제",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBadDVRWUlzd3lQTm1CdEtSY2ZMeDN6NXVZYkhmQzRzZmtDWXpoSGdta3o1bFR0UkZUQW44cjZ0dkpVY2ptbjM0UnBsc0NEZEhpelZmWWZR?oc=5",
+     "time": "2026-12-31T11:24+09:00"
+    },
+    {
+     "title": "고물가에 금리까지 부담… KB금융·신한지주 눈여겨 봐라",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mNU9jdTQ1aDFXWTJnUFVGQ2VlR2tjaXZReFctaHRuNExxcW12cDBGazlZMmZBNGd3LUJmY091X1d3c0drYTlWbHloVWpEYkhMaUlKOW5PSDVCbjVNWUlpaEQwVlBzMVpvWlN2a2pDeTNyVmc?oc=5",
+     "time": "2026-12-31T11:10+09:00"
+    },
     {
      "title": "신한금융, 지주·은행 최고포용금융책임자 지정",
      "source": "연합뉴스",
@@ -6397,22 +6305,10 @@
      "time": "2026-12-30T16:20+09:00"
     },
     {
-     "title": "신한지주 주가 1,200원 하락 후 장마감",
-     "source": "아시아뉴스통신",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14THlFUzJsV2ZmVEVQeW1sNm5zemJwbE1pcEtCQzNmY2ItNHFhdHBlcTlyMUJSWkZBckN6dW92S1hLVUV3dUJSOTBjMnphQ010TTJVV25SWmJvUFNxS1A2WmE5OW1uQW96Z0thU3NsSnJrejIw?oc=5",
-     "time": "2026-12-30T16:18+09:00"
-    },
-    {
      "title": "신한지주 8만6,200원…오후 1.71% 하락",
      "source": "잡포스트",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rOG5iNlRHTUhaMnV0RUtyWlNJUzZjWjFEcGtMWnJUWks4Z1pibGdOa3RJYVotdlpxdnFPMExiTVNYbDhCNzhRQWxZRGtJdnNZRGpiQkhORmJETEEtVEZkWWlEclUyT1hQTnFxWkxB0gFyQVVfeXFMT2lPWTFyWE00UV9MUmg4VHZEWklZZXFjTlFUY0pqN1Z0ZnhtU29DS2xnR2dVcXZoZmg0cU53emh3a3NuMDhRQXlmM3IwUE9PTjBaV1NxOHJLLV83Y2c1bGU2NndZelE3c01jUGJWTFJLMkJB?oc=5",
      "time": "2026-12-30T15:32+09:00"
-    },
-    {
-     "title": "“생산적 금융 목표는 넘겼다”...금융지주, 내년 ‘기업금융’ 격돌",
-     "source": "에너지경제신문",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KU0xhOS1uVWdvSEs0SmM3NXNmWDdOeDI5T0tCV0dOOU9jRWhhWlJSRnZEN1AyR1RTYWxpNjZoRU4xR2lOTWRfbEcweDFKUEFBREgzMU9VOVdlcEE?oc=5",
-     "time": "2026-12-29T21:19+09:00"
     }
    ],
    "logo": "data/logos/055550.png"
@@ -6553,6 +6449,12 @@
    "stats": null,
    "news": [
     {
+     "title": "네이버파이낸셜 IPO 불투명해지자… 미래에셋 8000억 투자금 회수에도 '빨간불‘",
+     "source": "비즈한국",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxRF90eldhLWlyaWprQXBHMGdDc3hXY1Y1c2dxOFRFUnR6cVBpMVlKWm51T0lMWmRYaHl1TWlrMEN5WEVGUmpiaTh3Mkh1QmxqblBOQzQxdnZtcmxhUUd2SDl0YUxaNENETmhpcVJFUDFHNE9XNkRzN2NPTQ?oc=5",
+     "time": "2026-12-31T11:25+09:00"
+    },
+    {
      "title": "미래에셋증권, IPO 상장 후보 15곳 확보해 업계 1위 등극",
      "source": "데이터투자",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UUWdveTBpRGtjQk9tVGVkUFdfYmZkMWFmWWVwVmRKTEUydVNJckVabDctSWhyZDRtT3YwUVlrX1RJYlJaZ3UwSmthT2Yxa183d0RGYkRTSWl3OGJxQzMycWRDeE1tMlNCckxXcUx6RE42eGs?oc=5",
@@ -6593,12 +6495,6 @@
      "source": "웹이코노미",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TZi0yYmdNVDdNZW9sMjhXUkhfQjVoV2NBQmloZWNhQlNhdkRWZkdiM19jSFVjblV5Qk1Vazc2SGFValRHQW03ZjNzU0hfQlZTY095WDBoQ1dJc3BKU2JESjlaWk14RDAzV1l3V3ZWdno1Zw?oc=5",
      "time": "2026-12-30T23:18+09:00"
-    },
-    {
-     "title": "미래에셋증권 '스마트머니', 구독자 300만명·누적 조회수 4억8000만회 돌파",
-     "source": "퍼블릭뉴스통신",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zemR6Ykp0X2pDa29yRzFHUmtsU2RPU0swdERyOXB2cFdwNTdkNVJNNzdHTjVQb1RqTV9hS0JXQks4ZVNCNVd1UWZ1S19iT0xBS3Z1TUpYNTB4eHhDazdTZlNyeWtQTU85eXZZ?oc=5",
-     "time": "2026-12-30T23:13+09:00"
     }
    ],
    "logo": "data/logos/006800.png"
@@ -6677,52 +6573,52 @@
    "stats": null,
    "news": [
     {
-     "title": "카카오게임즈, 농학교 학생 80명 뮤지컬 관람 후원…임직원이 자막 제작",
-     "source": "뉴스퀘스트",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wVVVUb0xDcjA1ZHZObENOZzFWaHFIUU9KZ09OOVJva3B0LUZZakFlaVpsbDdRaWU3YndLZkxXZ3hYLVY2dlZTS0U5UXNnTmNlTlRtcjN5VHBpN2hrYXJoU2stS2l0T0NFVEFmWkdSYw?oc=5",
-     "time": "2026-12-31T10:38+09:00"
+     "title": "[격변 2026] 확장 택한 네이버·체질 바꾸는 카카오…종착지는 'AI'",
+     "source": "데일리안",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOR2RvSWxJTms0M0hrblVHTjlVbGlFS1NlZEI0UTc5aVRNYmZrYlNPMWlHd3FjVURuUEZHOHlOWlZmSE9fNlZKTTdxem96VjFyNDdGYVBBYVJhdmdWMkJUTzB4dFZiRFVKRVk3Q081S0VRbVIxR2UtMEExcm8wV0ZBbXBzQnM2alhrZW8wWkFaVzZJY2xjTWFwQkxLN1NnMEdEUEwwbDI4RkJnNVZ5aUhsT2MwNmtsTDE4aGxDbV90RFNBd3c1TE8zUi1TUEV2V2t3c0xlQkczSnpzdS1HUmRaMG5XQUpHam1FQy1Cag?oc=5",
+     "time": "2026-12-31T11:07+09:00"
     },
     {
-     "title": "인적분할 앞둔 카카오, 내년 영업이익 42.4% 성장 전망",
-     "source": "파이낸셜뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NNGx6R2R0N0praGZFMUl6TXBKYnJwZnlFMnJHYldscGpuRE9uUzBMZGQwMjJrb1JzbGhhaV96NmMxaGpVNE56eklid1VDUDlQTXp0b2kyYjJDQQ?oc=5",
-     "time": "2026-12-31T10:32+09:00"
+     "title": "카카오 'AI 기업' 거듭난다…가이드라인부터 손질",
+     "source": "파이낸셜포스트",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ScllxMHJaMDhibEVETnNwWHg3SThabl9sMHJUVDJkQTlocXJxaHB6Tk55ZnVjYzNPYk1ZMjctaVZ2QTFYNlg3bHBaSGZOak5iVDNHaGg3UDE2RUN5M183c0h6R0NUNWJWQi1lVFM4VjIzcEQ0?oc=5",
+     "time": "2026-12-31T11:03+09:00"
     },
     {
-     "title": "카카오게임즈, 청각장애인 학생 위한 뮤지컬 '레베카' 관람 후원",
-     "source": "아이뉴스24",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HdEQ3MFNKcVBPWWlkYW9NLWxIWkdpUWFEa1lmMDN6QmRYaFp4am5CS3hqaFEzMVpyX0RIZkRaLW5HZVREVXJEbGdINA?oc=5",
-     "time": "2026-12-31T10:31+09:00"
+     "title": "카카오게임즈, 청각장애 학생 뮤지컬 ‘레베카’ 관람 지원",
+     "source": "뉴스투데이",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zYTVnSVFsVncxd3RYRGtNVW5XQlBROG54V2VFZEpFaWMzb1FKbF9QVTQtZExId1RYN3FDRkdsX2puUWhhME9OSU5vOU5kUDhlZzF5LUNqdzhYa0IxSUE?oc=5",
+     "time": "2026-12-31T11:03+09:00"
     },
     {
-     "title": "카카오, ‘프로젝트 단골’ 지원 확대…소상공인 온라인 매출 3.7배 ↑",
-     "source": "테크월드",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LYkVJSHFDX1R2YmU2WnFBWVJreUV3TkxkQnlJTElKWUktUjlLY1JYZkFRQmp0ZHIyVXVXcGwyVGlSWTRHY2pPV1VkR1BsTEFxOWh2SkJtd3VBWVA3Sk9obEp4N2FHd3hT?oc=5",
-     "time": "2026-12-31T10:30+09:00"
+     "title": "카카오 프로젝트 단골 동네 가게를 전국구로 키웠다",
+     "source": "ER 이코노믹리뷰",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsNmtkYmg0RWtNNTNjRFc0MkFVajdHWVVEVS1nelFlSnZVTzBjX1F6cWdBSVlLTnFEOU1ELXk5MDdoaWN1ZHpxM3JKdU9VY1oySzRVS09xd2k4S3RGYU5ZLWhJVkFveFBSZmpENQ?oc=5",
+     "time": "2026-12-31T11:00+09:00"
     },
     {
-     "title": "카카오, AI 에이전트 결제·데이터 삭제 전 '사람 승인' 받는 윤리 원칙 마련",
-     "source": "라이센스뉴스",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGUS1yNG9RTGNidnJGdERNNWU4UHE4S196THVlOU1ELWUwblZkOTZ4M24tWV9oY0NqSjdPX2Jfb1A2bHVYQTZKUnFjRmVlTl9yMkVzRThzY3k2V2VBalNVQldWWnRnMWlnYUsw?oc=5",
-     "time": "2026-12-31T10:30+09:00"
+     "title": "카카오, AI가 결제·계약시 사전 승인 필수…윤리 보고서 발간",
+     "source": "서울경제TV",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQZHBHOTNZY2ljdmpnb2h2VXhqS2RtRzJOSkVDNUstQ2NVelJpOUtNVFVycDh2VnNGcVhzcWZYVGpzU2lrRkVBeWVkYmpXUGY5RG9uYXhJLWtZX3pUZV9tcWVFbWs?oc=5",
+     "time": "2026-12-31T10:59+09:00"
     },
     {
-     "title": "카카오게임즈, 청각장애인 학생 위한 뮤지컬 레베카 관람 지원",
-     "source": "베타뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EVy1JZVQtRFpwWGJPYjN2YTBjcjFtalVMcVFRWUh0UXJPOG1zZEVpell5YzItMU1sM0VJcVg5VW9vRzJidXJzNHhXZ0ZLcVY3b0xQZHhzRnpvWmZKVDh2elVHcjQ?oc=5",
-     "time": "2026-12-31T10:28+09:00"
+     "title": "카카오, AI 에이전트에 사용자 승인 의무화…기술윤리 원칙 개편",
+     "source": "이투데이",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54aXJNU0dTMEMydjBYVTdLUWxJM09lUFE3bERpRFhGNmNvZ3BwUHVZSkpwbGtGSmpKcDRRQVhNTmZYRlFiQ000RWwtQXB2d1JXT2FJSQ?oc=5",
+     "time": "2026-12-31T10:55+09:00"
     },
     {
-     "title": "네이버·카카오·구글 등 7개사 불공정약관 시정…개인정보 유출 책임 강화",
-     "source": "kjtimes",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91aUYzSGJqOE5DQU9wR29RazhhNUdNVTFzV1dtdmVraklMTVNld0MzZ1kteS1HWHJWUE9QVnhVNjctSVZkYzB0eUZPZUR3NlNsemhEd2dkSUx2MlZoTzFV?oc=5",
-     "time": "2026-12-31T10:26+09:00"
+     "title": "\"AI가 맡기지 않은 일까지 하진 않았나\"…카카오, 새 윤리 기준 적용",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rVXJyYUMycXU3ZG5LRks5blNjTVRVR2NydXczWG4xVENvSDNjNnlLNWFDTW5CdFNIWFJQNFBzQ0NadUFZVGtaSl85UUpidGU0aTRrMWZhVVJsTl9PUWx3XzRNNDdyTDjSAWxBVV95cUxPeTlZeXZEREV6aDBXREFDWFR0VldSSTRVeGVyREY1eHl2SlRHT3hTVjRWR2x1MFRrTzVrcXZoNHBxb2x3VzhxRVhvNmNKRGlwdVFqR2dSTlJVQWFwNTV6OVhvdklkVlZnSk0tQUQ?oc=5",
+     "time": "2026-12-31T10:53+09:00"
     },
     {
-     "title": "카페24 쇼핑몰 카카오싱크 연동 방법: 시작 전 준비, 팝업 안의 선택, 완료 뒤 점검",
-     "source": "오픈애즈",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YdzNPOUF4ZlBzOXdhYUU0YXkxNGlRNm9SSWcwRkpiUGR0QkZ2RmJhQ21HWDlFUkJVUHNpYjRzTENyX09NV2ZRZHNlY2prMDJEMUkxSUxXY01kamJsMUtjWFpHS3d0cEFuRi0wbktB?oc=5",
-     "time": "2026-12-31T10:23+09:00"
+     "title": "카카오, ‘카카오 그룹 AI·기술윤리 보고서’ 발간…신규 AI 윤리 원칙 마련",
+     "source": "인더뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80OFpIbmtXbDBXOHlzR0ZxNXA3S1BveGx2YlI2WDYyUFk2NXVmc3ZHX1VDaVlvUDIwX0FHYlJkRTVJNlk5eDZERjdObkpIenNxM1Z3ZXNXY01jZkx1a3ZRUWl3aXg?oc=5",
+     "time": "2026-12-31T10:51+09:00"
     }
    ],
    "logo": "data/logos/035720.png"
@@ -6738,6 +6634,12 @@
    "marcap": 9528614127500.0,
    "stats": null,
    "news": [
+    {
+     "title": "게임에 2억 썼는데 반년 만에 '안녕'…국회까지 간 게이머들의 호소 [위클리버프너프]",
+     "source": "조세일보",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VWEdpS2lRczlxQWRQaVhrUUZydHU1UnQwc0JSX04zNWJjcDFNa2xoOTNrSVJ2Q1hQNHNpbUVwSUdkX3BxbDZ6LVlvOEpYY3NTUW1EUUEyZHU1SjdyekhwYURURmcyNzFuSFROcU84VUZLeVdB?oc=5",
+     "time": "2026-12-31T11:05+09:00"
+    },
     {
      "title": "[모닝 리포트] 코스피 23% 오를 때 인터넷株 40% 급락…게임株도 부진",
      "source": "뉴스핌",
@@ -6779,12 +6681,6 @@
      "source": "파이낸셜뉴스",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TSkZ3Rk5ncV9hQ1lKdnZYYmRaSmxFLThRc2cxWk84cGxVV1RqYzF3ampMNHAtNjctb01jeVVBMVZva054QmNLYmFvR0RWTFU2TlFUQmJjTzZwQQ?oc=5",
      "time": "2026-12-30T18:08+09:00"
-    },
-    {
-     "title": "크래프톤, 日 ADK 인수가 7516억 확정…당초보다 412억 늘어",
-     "source": "팝콘뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14cl9UNGhoLWxEY3NxbkE3QVE0dGlQLVNFSTAyQVhwZ2Job1NXSU9PY2ZySjI1M2U1VzRPVVRUTHVKMUhudG12ZkNOU1RFZVVOUjJIdDZOU0U0ajhUYjVIV04yemR2VkdUTnVYcnF30gFyQVVfeXFMT2ZJOUxaZmo0MWpKcFdKcjNOYnNsdEt6STNkVnktYmJkRDdKLWI3MzNvRFJiWEFYd3kzLWUxQjFWZ0lkU3BBelRTbHFLRWRWN0x1aXpIQjFJZXpUdVJqNW9XY3NxY3NBVzFZRnJGRXl4VVhn?oc=5",
-     "time": "2026-12-30T17:52+09:00"
     }
    ],
    "logo": "data/logos/259960.png"
@@ -6800,6 +6696,30 @@
    "marcap": 2667989884000.0,
    "stats": null,
    "news": [
+    {
+     "title": "넷마블 '일곱 개의 대죄: Origin', 신규 영웅 추가...스토리·전투 콘텐츠 확장",
+     "source": "이코노미사이언스",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1EbDA3SC1HX2VYQ1MyYlhVTVJPSlBMRjk3OEk2MEZwTEJzemx5dFZpcVp5U3M1cU5mOEZaUXBYYXdSOW9QcERnOUV1R0dGMExZbW5LNENQaEFwZ3U4c3JZZkdIWjRjYzdOUVpQS0J5TQ?oc=5",
+     "time": "2026-12-31T11:13+09:00"
+    },
+    {
+     "title": "넷마블 ‘일곱 개의 대죄: Origin’ 3.0 업데이트…멜리오다스, 체력 소모해 암흑 공격력 높인다",
+     "source": "창업일보",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OZm95Mk9ZMkFjR2Rkd3NhcFdQaV90ejMzekJ3ZmxXNmEwRk91czNmME44SS0yeTctZDBvbUlQem1YS1B5a0xqVlF0X21TWU9uRHhwMjhSazVtbWpYVGVTNDlXUEpsZ1pS?oc=5",
+     "time": "2026-12-31T11:10+09:00"
+    },
+    {
+     "title": "넷마블, ‘일곱 개의 대죄: Origin’ 신년 업데이트… '어설트 모드' 멜리오다스 등장",
+     "source": "디지털포스트",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yRmowUmY0Wld5UGdYM25VdXZHZ01yUWFJSExCRmwzdGdhcjJLcUJUYUFUVXhrZHlsRG1icnBkNEpvMGFzMUd5R0NNdXMtZTg3dGVSRzhfX2lYVDRrVTVsNDYtbENzWVp4SjRn?oc=5",
+     "time": "2026-12-31T10:50+09:00"
+    },
+    {
+     "title": "넷마블, ‘칠대죄 오리진’ 전투 개편 업데이트",
+     "source": "이뉴스투데이",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CLUI4b25aVVNRZTQwaXJLeFg4bkVydjFFNmZQeWloaFhXRGh3VEZQUnh3SFZ6U0NsT0ZXYUFja0t5NkVuQWhRb0JjVjBReW1ld2Nrdk9KamUxYS1jVkFTcUhDZjdUSUdMYXozR1Itb3fSAXRBVV95cUxOMENyZklqUlJxaG9FaGd0c0lCd2RkdmFHcnlmVWptTVppUzVIV3RsNTQ0cWFiTjU4SlR5QWRtRkJxU29iTzRYT052aUR2Q055b25UcG9UTktwMkRHSFlhSFNUeW5BN2Y2TUp5RVpSU1FhUlJfNQ?oc=5",
+     "time": "2026-12-31T10:39+09:00"
+    },
     {
      "title": "넷마블 '일곱 개의 대죄: 오리진' 3.0 버전 '뜻밖의 만남' 업데이트",
      "source": "뉴스포스트",
@@ -6823,30 +6743,6 @@
      "source": "전국뉴스",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjYVpUb1BhWVcwRExORFpBSnRhbzlOaFFIZ3gxRnZHX3hiWnV3Y2RBNUZsZUxUOGtxUVhad0tLcFk2OTM1SXppdW4yWEFnUUpGa2pOT0lBZEFtbEI3ZG9BYnB6WVBnR1NXeTJuNzh1WTA?oc=5",
      "time": "2026-12-31T10:20+09:00"
-    },
-    {
-     "title": "[뉴스워커_넷마블] 일곱 개의 대죄: Origin에 신규 영웅·지역 추가",
-     "source": "뉴스워커",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90THVOcExYRlo0Zm9tMnI4a0NLMU5MMHBkcGZkVWI3bEtWbnJSSWt6SEQxcWlRR3lvTHZDby1pTTlKNTh2SFdOYWplZFUyNUxYNzE4TVZ1bFBMYjNPZ0xSSEtNVXNiRldPS0ZVM1VlNmrSAXRBVV95cUxQRVdBZ0laUGxmT2lTTjRYZUZCS2Z6RV9lZVU0dS1lenVOTlJaVHZzVnNya0MwZ203R3VxNS0yTzZGSVFRQXVhMGU4UGxXRlJ6SFRrVnB4YlB3dHdzaU9IN3NBaEl6ZTlzS29SMzhDakJyN2s2Tw?oc=5",
-     "time": "2026-12-31T10:13+09:00"
-    },
-    {
-     "title": "넷마블 '일곱 개의 대죄 : 오리진' 새 영웅 업데이트",
-     "source": "더게임스",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ldmpuSTFmdmhidXF5WHdPTVZVeTY0T1pYNGU0SVJoTzdjbDhiUER4SlkwWTZRdEc2cGdINXFDbV9mOUR0QjFrTVRwUnhZT2MybUFfWUhMcE9PVEFzb1o5N091SW1UcTlMRVBCaQ?oc=5",
-     "time": "2026-12-31T10:12+09:00"
-    },
-    {
-     "title": "넷마블 칠대죄 오리진 멜리오다스로 연말 승부수",
-     "source": "ER 이코노믹리뷰",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MTmxYMm05YXY5YW5HRXJoY0hQb0g0NzFGSmVTTnh2a3FHT2t6U0ZHQzBJZFZVUjhVcE94QzVSSHBBMzR2TWtqMzhnNzJVeHpBdFpjODVXSnRlSkVzM0Z0R2dfOW1SV1dFcEV2dg?oc=5",
-     "time": "2026-12-31T10:10+09:00"
-    },
-    {
-     "title": "넷마블, ‘일곱 개의 대죄: Origin’ 연말연시 대규모 업데이트 실시",
-     "source": "Korea IT Times",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xZFBpZWtHdk9pdDRreHl4dXY2a05qYkEzSm1wVXB6RzNtaEdhcW9IMU1Ic3g3bXhPV19OaVRBZU1lQkhRTVhKY1BDZUpEVkxrX0wzUW9PeHVwR0kyTm4zTklwXzZyZjB0YWNZZmtUZ2I?oc=5",
-     "time": "2026-12-31T10:06+09:00"
     }
    ],
    "logo": "data/logos/251270.png"
@@ -7131,7 +7027,7 @@
    ]
   }
  ],
- "usdkrw": 1333.34,
+ "usdkrw": 1331.11,
  "ma_kinds": [
   "돌파",
   "골든크로스",
