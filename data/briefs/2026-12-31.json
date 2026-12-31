@@ -426,6 +426,132 @@
    ],
    "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
    "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
+  },
+  "close": {
+   "slot": "close",
+   "label": "18:00 한국장 마감",
+   "collected_at": "2026-12-31T18:40+09:00",
+   "notes": [
+    "주도 업종·종목 표가 장중 자료와 똑같아서(자료 멈춤) 뺐음"
+   ],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5177.8,
+     "chg": -1.16,
+     "date": "2026-12-30",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "코스닥",
+     "value": 779.11,
+     "chg": 2.27,
+     "date": "2026-12-30",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1331.13,
+     "chg": 0.04,
+     "date": "2026-12-31"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "[인도 특징주] 사이버 공격 위협에 IT 지출 증가…인포시스가 TCS 제쳐",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kZ0x4b0ZMTWVoc3RwNEVjM1VRRVJxN1F2LUNKeWs4MEU2dkdPaDN0a3VHR05tTW9mZGhJNHMzZlB3NWgxM2JkUnBWY2ltbTRKVnZYRDlPTm5JUkNS?oc=5",
+     "time": "2026-12-31T18:18+09:00"
+    },
+    {
+     "title": "[인도 특징주] 딕슨, 中과 합작 투자 무산...디스플레이 사업 목표는 유지",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9raGk4NGgtbUpGR1NrbGVqSlFzYlNyMlM2UU1qOU45Qy1uQWM2TFkxZkIyaUw4S1NyTG5NQndxUTR6S0RVS2MtY3gxX3JlTU1uUjZNNFl3ZnNENlJu?oc=5",
+     "time": "2026-12-31T17:07+09:00"
+    },
+    {
+     "title": "[ETF 특징주] 올해 S&P500 압도한 SCHD…내년엔 VOO 반격?",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyaEZfX0wta1dUZGtQMFBnaFNvVm5jaVNydkdQamR3YmpESXpYcWMzQjY1SFhqd0VNTGVyb1hVSXR6Z0RiME04XzdVYVhpR0F4MEl2a0o1VzZRdDJ4?oc=5",
+     "time": "2026-12-31T16:25+09:00"
+    },
+    {
+     "title": "[ETF 특징주] 사상 최대 2.1조달러 몰린 2026년 미 ETF 시장 승자는",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oU1VVT0FrdnNxNW1Wc1lmR19NN2FSbWJlRkg5OEQxWkVINko1U1FIUFlYQ1d1QUNqUE5LNEJ6eVRlQVFoekt3cEZoUWtHZDZkbWVmUlotU2pfZ01a?oc=5",
+     "time": "2026-12-31T16:12+09:00"
+    },
+    {
+     "title": "[유럽 특징주] \"VIC는 젖 짜는 소\"…고개 숙인 구찌 모기업 수장",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE84UzNNUmt5ZXA4SExqRTBIMUExdTFaRjRfa1ZIXzBhNFFKNXBBOHhldGNqM1dtV1l3dy1BT1BpeEtpZ1pEcDg0Z3ZDQVhyRXZnMTU2cktRSy1ha3Nk?oc=5",
+     "time": "2026-12-31T14:26+09:00"
+    },
+    {
+     "title": "[유럽 특징주] 남아공 더반항 민영화 '삐걱' 머스크 적체 심화 불만",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yMnF1M2NpYTNKclVMUzhVZXRieHcyNzFWTWVyaTNfQVEwMG85ME1nTEdyQUxBN2d0VDV6V0h4SFpMWl9jX3FjeU5XRTZaLURXc2NnVTd4TnNScU9N?oc=5",
+     "time": "2026-12-31T14:10+09:00"
+    },
+    {
+     "title": "[미국 특징주] 이자 지원에 공짜 가전까지…주택건설사 출혈 경쟁",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81akJxc0I4SjA0WUdaSUYtRTRwb2Z2RGVFTkZrU29waWRkakJTZFEyY0VTREF0OC1tbkZyYW84MTZOZnFicmxENXY3TDdsMXZhaVl0TDdITnNuXzNW?oc=5",
+     "time": "2026-12-31T14:00+09:00"
+    },
+    {
+     "title": "[유럽 특징주] 앵글로아메리칸, 칠레 광산 유출에 1억달러 긴급 지원",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WUWh6ejN4akI5VHVwb0R5cTNZb1JHZ1pWdWF1cWVzVUlQdWl0bE51ZEdaaG05TlNDWE1wRkpKWHl1T0VtR25sbHFucXpRd2R5NUFjWFFmVUY2S3BN?oc=5",
+     "time": "2026-12-31T13:53+09:00"
+    },
+    {
+     "title": "[미국 특징주] 빅딜 싸움 결말은 주가 하락…미디어株, 4년래 최악",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSVGduTDZGd1QxMTdUOXNsS25JY2cyXzYybHRTRGdqLUY3T2tlZlp1M2ZXZWQwWjNSaDZ4cDdtVWFyTFlCUVdTMU9vako4bHBsS3ptRUdhQzJtRFB5?oc=5",
+     "time": "2026-12-31T13:04+09:00"
+    },
+    {
+     "title": "[유럽 특징주] LVMH, 에르메스 상속인과 '사라진 주식' 분쟁 마침표",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mdENuUC1mQnZock5tbHNud3kzbS15Y0hkaDZiaERPZFBYeTJHblM0dzBnVFdKd011bjYzYkYybEdDdWN2MlI0bHRsanYyRzZtcXgxQmdlVVZIZmh3?oc=5",
+     "time": "2026-12-31T13:03+09:00"
+    },
+    {
+     "title": "2026년 증시 폐장…코스피 5,177.80 하락·코스닥 779.11 상승 마감",
+     "source": "뉴스21 통신",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fbXMyUHNFXzZkTWZpZHFyUFZoX2tjVDdnNHk5QnNFbGdVUHA0dFR5d2lUcHFVLThrZ2NkcTdmSFRPSjB6c3hYR0t3dUNDUVo0TkRaeWl3?oc=5",
+     "time": "2026-12-31T12:51+09:00"
+    },
+    {
+     "title": "[증시결산] 코스피 9000 찍고 5177 마감…개미 울린 '롤러코스터' 증시",
+     "source": "미디어인뉴스",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lZ2JwZ2lnX0NQUDk4VldsanlTOFROLVlaanUxY2hGZW42TW9abGlkdVVrY3V4NmhHMF9FM19VOFFVUm5WYjFUN0g3bkV0RklUNGhmT1NoU2xHcVBDRWpMUTZZZklrWG1uUU5idHV3?oc=5",
+     "time": "2026-12-31T10:44+09:00"
+    },
+    {
+     "title": "코스피, 반도체 부진 속 5177선 마감…코스닥은 상승",
+     "source": "기독일보",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4WFdHazBEMlNMd2FEQlplRUV2YnJVbmRwWUgtT0dPWk9QQkJHLUFtN0JhcF83ZlNld1JRWXJsbUtLZmtGX09VNGNSVGFFckFOaDhTZFRuNNIBXEFVX3lxTE9ZeTRiVWRsRHFVeTY4NWtXNXowR0Y3dXp1TlRacE9SZER2dzJWYjZqYi1FaU5ObElNUUp6d2dWQUQtcFNYREtXUUctUnBsZHd5MUo3S251Yzg1b2tJ?oc=5",
+     "time": "2026-12-31T10:29+09:00"
+    },
+    {
+     "title": "코스피 5177.80으로 올해 거래 마감…연간 22.9% 상승",
+     "source": "서울경제",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmLXY3dVIwQTQ0T3VQcUlIMjZNNGhxazRXMi1YWkFHaG9FWXJDTWV3UjVENXRvM0hiMmFKSXU2WGFURWNJVnp2WWVpaExXVF8xcUHSAVNBVV95cUxPcWdrNkVvSzVMN0J3bWdNTUNjR2JrUV9iZ1BQQ1A0WG1XTXJrNEVzUmNraC1kNy1XZjFNZVdVSldJcDJDVDdGMWZKeWYyZGR1WjZxZw?oc=5",
+     "time": "2026-12-31T09:40+09:00"
+    },
+    {
+     "title": "9천 선 돌파했던 코스피, 올해 마지막 날 5,177.80으로 마감",
+     "source": "내외뉴스통신",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tXzhOTzZFMmcyV2JrVjZGUHQteS1DeE5kek90bXA0SXZTMTkzanVVNFN5YmNWYlAtVF9Ednp1ZTBFVWx0UGhEWjZOTXROVmhpYXAwU1pPY09LLUZGRklOMUJRTVFUU1M5Z25XcNIBcEFVX3lxTFBJbUVrNkxCZHBfWnBZWEwwdnRVdTZFeXlPVjdtWklxcm95YmplX1NNYzVWeVV4QVdEektkcWVyQXRmel85S0VkU2FyTEdnU21CcUF3clRaUEM4LTNZbUhRdXRPUGIwZHk2eHNSWDRPbEQ?oc=5",
+     "time": "2026-12-31T09:24+09:00"
+    }
+   ],
+   "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
+   "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
   }
  }
 }
