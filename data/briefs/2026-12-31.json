@@ -128,7 +128,7 @@
   "mid": {
    "slot": "mid",
    "label": "장중 한국장",
-   "collected_at": "2026-12-31T12:32+09:00",
+   "collected_at": "2026-12-31T12:53+09:00",
    "notes": [],
    "indices": [
     {
@@ -149,8 +149,8 @@
     },
     {
      "name": "달러 환율",
-     "value": 1328.7,
-     "chg": -0.14,
+     "value": 1329.13,
+     "chg": -0.11,
      "date": "2026-12-31"
     }
    ],
@@ -196,12 +196,6 @@
      "source": "https://www.newscenterkorea.com/",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE84blFIVFQxUTlocEwzTjcxaDFEbkQwY2xET0xpaUZiYS1BWVoybm1BbFozVVZLTUxHck8wVmJsUGdXdlJPUzBxdzlkTW4yOTBWT3dfVnlielN6VGtrNU95N2FjSk1hazVERTB4VUdMRDBzQQ?oc=5",
      "time": "2026-12-30T18:55+09:00"
-    },
-    {
-     "title": "30일, 외국인 코스닥에서 에코프로(+7.34%), 태성(+7.01%) 등 순매수",
-     "source": "한국경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mSmZ6YTNBMDY5MUFDcjM2Y1NqY1R5ZFBZay1BWG5kNjBKd1ZjSkxUamtRVTlyWFMxOGhHbGpvVkVEVEZUVS01bWtiVXdkU1g5cGR5QXdFLUR6UQ?oc=5",
-     "time": "2026-12-30T18:35+09:00"
     }
    ],
    "strong_sectors": [
