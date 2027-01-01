@@ -414,6 +414,114 @@
    ],
    "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
    "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
+  },
+  "close": {
+   "slot": "close",
+   "label": "18:00 한국장 마감",
+   "collected_at": "2027-01-01T18:39+09:00",
+   "notes": [
+    "주도 업종·종목 표가 장중 자료와 똑같아서(자료 멈춤) 뺐음"
+   ],
+   "indices": [
+    {
+     "name": "코스피",
+     "value": 5177.8,
+     "chg": -1.16,
+     "date": "2026-12-30",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "코스닥",
+     "value": 779.11,
+     "chg": 2.27,
+     "date": "2026-12-30",
+     "src": "네이버",
+     "status": "CLOSE"
+    },
+    {
+     "name": "달러 환율",
+     "value": 1326.8,
+     "chg": -0.51,
+     "date": "2027-01-01"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "코스피 5,177.80 마감… 올해 22.9% 올라 주요 20개국 가운데 1위",
+     "source": "이뉴스코리아",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13QjRKS2Z0UUpiZGExbGJhZ0pUQ1NzVy0xaEpfRGRmR3JvSHpvNlVwR2wxdEtUdGRkOHFsbjJHYWJVRzRSZ0hsTjBoOUMxbjg?oc=5",
+     "time": "2027-01-01T09:47+09:00"
+    },
+    {
+     "title": "코스피 22.9% 상승한 5177선 마감…코스닥은 15.8% 하락",
+     "source": "FETV",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rVXZJeVdNYjVFSHg0YkxyelRxNko3S2hVX1cwUmlvNjhxcG83UmZxTGFxRmNiY2NmS21iTTBsY1hEdGtTTUtqYTlYT1IwSTlCTE11bnc2U3N0bTdoX2FWLTZ5emtzLWxF?oc=5",
+     "time": "2027-01-01T08:00+09:00"
+    },
+    {
+     "title": "[오늘장특징주]M7, 데이터도그, 앤스로픽 外",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMXBpeTA3NUZPbmMtdkdtTWIzQWg1YWVBT2hqcXNZTWtwa1RhaG9kR296cWMxYUxNekRjSmlVUU5FemVXdnZmeVdoRURDdnhnX1RpbTl4UXRZNV9NcWo2LV9xZkxSNVJ3N0toSU9hUk00MHFCTFlHMUxBVWZva1VOcA?oc=5",
+     "time": "2027-01-01T07:47+09:00"
+    },
+    {
+     "title": "[美특징주]데이터도그, 자격 증명 유출 사고에 1%↓… 연간 수익률은 58% ‘선방’",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOG1Sc0cxN1NWYjVqc01QM0M2MXFxYXlEaXlXeEJCQWZvTXFDRnV4Z0ZENHRsY3IxV2R4TFFlRF9OU0RZSTFQQXNQd2tRQk5TMnBna3hCbTRQaWlUZGtCWTFweENiWnZ2MmJxU2xkNXBRQ3BfVjdsaUc5R2lTLVZ4Mg?oc=5",
+     "time": "2027-01-01T07:39+09:00"
+    },
+    {
+     "title": "[美특징주]애플·아마존 빼고 줄줄이 하락…M7, S&P 500 수익률 '하회'",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcDRvelVZeFBTLVlRVjFLSnMyNG85cEJBSXEzS3pKcDBNZC1ZeVNIMGNrcDg3Q3g2SEEtdkNrSy1za05KbFRxRWt0Q2tLOHhfcHJDRDZMR3ZuV1R3NTNSLTktcURpMlhUazhRVmMtVjMxNzFnaFhKUGFLU3ZEUkhaQw?oc=5",
+     "time": "2027-01-01T07:31+09:00"
+    },
+    {
+     "title": "[美특징주]에어비앤비, 유가 급등에 여행수요 둔화 우려…주가 2%↓",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMzhja19iM1lTakVlaW1BaFhnWjhNdlFtTDF2ZTliZFJtT2QzbFlrM1pHa0NCblU2MHlsQUo1ZTAxYkFwZFJMMTRMOEQxNzRWUV9FWU5WN3RrNzB4U0N2VjUzY1dHRjRoOTdfdVhXVmtiU29xSllIMmxpZHVjTlpzcw?oc=5",
+     "time": "2027-01-01T06:32+09:00"
+    },
+    {
+     "title": "[美특징주]엔비디아, 올해 주가 28% 하락…시총 1조3000억달러 증발",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTTh3dk0zamhlbjNQeW1wenJCMlYwOThRdlhpdGp0T3pHVXRFSjEwVWNicHppbmg4cmVybGRKbVBtamUzTXNOTzM1YVRYbTBrOWlRMS1VbmZMZURWR2w3ZjVhdWNCMnhBd3gtMHprUDRVSXdfeTk0bnNFTnkyOU9tbw?oc=5",
+     "time": "2027-01-01T06:30+09:00"
+    },
+    {
+     "title": "[美특징주]로빈후드, 가상자산 거래량 부진에 실적 전망 하향…주가 약보합",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaXA4M1dlaHltTHFRel9rbEk0cVZkQTgza2VScU1PTjdmemlNSEdlM1Z1Vk4tVVBUcmdTam5XTzdQclUtYU5kei13VlVCZEJfT2oyN0tDT2szeFVDclowMGRIcXVTeV83YVJ4VU45U00wekdGdXRrUmdfaks1aXFSQg?oc=5",
+     "time": "2027-01-01T06:29+09:00"
+    },
+    {
+     "title": "[美증시 특징주] 나스닥 대형주중 스페이스X·테슬라만 강세…앤트로픽 갈등 완화",
+     "source": "미디어펜",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OQndJVlZMRWRGVUxuQlV0VERBYmtSNV9sTnd2b0R3ZkNGQ1pPUTh1RmRFMjUzc0haNW1DaXpnX2VTV09DbVhfdFVxYWM3cEd0WTJKVtIBWEFVX3lxTE8yNFQ2Z004MUJ2alRsYVlSb0lXNm80QU5ncEVVeXBsa0o0YkhRN05jSmp3eURFYUN3aThtaTdORXFqdnFkNTU1ajROekdxZ1lfRThwOXpCTEc?oc=5",
+     "time": "2027-01-01T06:22+09:00"
+    },
+    {
+     "title": "[美증시 특징주] 앤트로픽 급락…해킹·AI개발 속도 둔화론·경쟁 격화 우려",
+     "source": "미디어펜",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16Yld2ZFVuNWlNb1R4aThRbW1IeDFDUHRuMXE4MVpxaXAtWjV0RGZpZXZIZV9pb2t1MkxkeUZxLWt5d0dNanVvZktkMHZFWHl1bFRBbNIBWEFVX3lxTE5Mc09WNmd6RTFublhEZDdab2FZUklvZXNiWnBuakFNX1d4OHJ6dGtXY19BcEZ3cHFrdzlobDJOQTdKUFl5bldWWE96NW1CajBjSEFUVFAycFA?oc=5",
+     "time": "2027-01-01T06:16+09:00"
+    },
+    {
+     "title": "[美특징주]애널로그디바이시스, 美 반도체 생산시설 인수에도 주가 하락",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWFdSdmVOM3JKbjFUN0ZNMkt4cVVDdE9IYzlwcHh0S2t4ZUhCZTdrWm80b0p5b3V6N0FZWlJwbnRmZW1vU1VNSzJjYXBEV2RYWlRiY3dXY0xGRG1NemlSVDBJNm80VmJkeFB2RWhiVzBlTTQxR2RuTHpwbk9IcXN6eA?oc=5",
+     "time": "2027-01-01T05:44+09:00"
+    },
+    {
+     "title": "[美특징주]귀금속株, 금·은 가격 반등에 주가 동반 강세",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaWI4dkFCNzVWNlhGa00zWXBOdk93N0E5ajRsV2FpSElfVll5UjF2Smd6ZVRqMkJkeWFNd0VhQ2liejJFM3VqYklad1ktR3RESFpKZ25TSFlIWUpuNmNxSXVFVW1wcXNZYTM2VDBZWS1lUEZxVkNLQi14NkRLQnYzdQ?oc=5",
+     "time": "2027-01-01T05:42+09:00"
+    }
+   ],
+   "src": "네이버 업종별 시세 (장 마감 뒤엔 넥스트레이드 시간외 가격이 섞일 수 있음)",
+   "hot_rule": "등락률 +5%↑ · 거래대금 300억↑ · 몸통 +4%↑ 양봉 · 고가 근처 마감(하루 범위 상위 30%)"
   }
  }
 }
