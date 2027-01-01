@@ -128,7 +128,7 @@
   "mid": {
    "slot": "mid",
    "label": "장중 한국장",
-   "collected_at": "2027-01-01T15:34+09:00",
+   "collected_at": "2027-01-01T16:42+09:00",
    "notes": [],
    "indices": [
     {
@@ -155,6 +155,18 @@
     }
    ],
    "headlines": [
+    {
+     "title": "삼전닉스에 물린 개미…외국인은 고점 전에 팔았다",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY1M3TnhCaVhrRzNmRVlxRkJBMnRVQWhnLUxQZ3ZreG9LaktYdHQ3UWJwa3p5VHNoY1pmZDI5c2pueUlwb1FidC00R0tieDZsTkt2TjFmaVE1WGhNc01OY0Nfc2tGX19YOUtONEI4MlpNbE90MGJHR2dKTi1sY09CZg?oc=5",
+     "time": "2027-01-01T15:43+09:00"
+    },
+    {
+     "title": "집 나간 외국인, 새해엔 돌아올까…연말 ‘팔자’ 주춤, 코스피 반등 기대↑ [투자360]",
+     "source": "헤럴드경제",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DTkhscFEzYnlFQnNtbE81NER4eE40dUlCcHFTSWkwWDNPejM1NC01RDJmNmlpc19lSkVGMk1BQ0lCU2J1NXBSRkxaZDlvaTNRLUdIeDF3?oc=5",
+     "time": "2027-01-01T11:03+09:00"
+    },
     {
      "title": "외국인 ‘팔자’ 잦아든 코스피…올해는 돌아올까",
      "source": "부산일보",
